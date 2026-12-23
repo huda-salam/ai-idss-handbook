@@ -2,7 +2,7 @@
 
 > **Canonical Home:** [Chapter 8: Translating Advisory Needs into Solution Briefs (The W5H1 Framework)](/chapters/chapter-08/)  
 > **Quick-Reference Companion:** [Pocket Card 5: W5H1 Solution Brief Field Card](/playbook/w5h1-solution-brief-card)  
-> **Usage Rule:** Complete this 1–3 page brief **before** commissioning internal IT, issuing a vendor RFP, or launching an AI pilot. Keep every field **strictly technology-neutral**—define *what decision, behaviors, guardrails, and acceptance proof* are required, **never** software code, database engines, or LLM model names.
+> **Usage Rule:** Complete this 1–3 page brief **before** commissioning internal IT, issuing a vendor RFP, or launching an AI pilot. Keep every field **strictly technology-neutral**—define *what decision, behaviors, guardrails, and testable acceptance proof* are required, **never** software code, database engines, or LLM model names. *(Note: The W5H1 Solution Brief is this handbook's practical executive synthesis, not a formal ISO or IIBA standard.)*
 
 ---
 
@@ -10,8 +10,9 @@
 
 - **Solution Brief ID:** `SB-[DOMAIN]-[NNN]`
 - **Capability Title:** `[e.g., Portfolio Early Warning Intelligence / Pre-Investment VDR Diligence]`
-- **Prepared By:** `[Strategy & Intelligence Advisor]`
-- **Accountable Executive Sponsor (`A`):** `[Investment Director / IC Chair — single named human]`
+- **Prepared By (`R` — Author & Coordinator):** `[Strategy & Intelligence Advisor]`
+- **Commercial Sponsor (`A` — Capital / Adoption Gate):** `[Investment Director / IC Chair — single named human]`
+- **Legal / Compliance Gate (`A` — Privacy, External-AI & NDA Purge Gate):** `[General Counsel / Chief Compliance Officer — separate named human]`
 - **Materiality Tier:** `[Tier 1 (HOTL) / Tier 2 (Advisor HITL) / Tier 3 (Regional Director / IC HITL)]`
 - **Lifecycle Stage:** `[Strategic Posture / Pre-Investment / Post-Investment / Governance]`
 - **Date & Version:** `[YYYY-MM-DD | v1.0]`
@@ -33,24 +34,26 @@
 - **Decision-Outcome Success Criteria (No Vanity Usage Metrics):**
   - `[Criterion 1 — e.g., Earlier warning lead time before covenant breach]`
   - `[Criterion 2 — e.g., Reduction in pre-IC factual rework cycles]`
-  - `[Criterion 3 — e.g., 100% numeric reproducibility against audited financial models]`
+  - `[Criterion 3 — e.g., Deterministic brief outputs match audited financial model within sponsor-agreed rounding tolerances (OD-05) on all replay test cases]`
 
 ---
 
 ## Tier 2 — Functional Solution & Transition Requirements *(Co-Authored Bridge)*
 
-### 3. WHO — Users, Contributors, Accountability & Access Boundaries
+### 3. WHO — Users, Contributors, Gate-Separated RACI & Access Boundaries
 - **Primary Decision Consumers:** `[Investment Director, IC Members, Strategy Advisor]`
-- **Input, Verification & Challenge Roles:**
+- **Execution, Verification & Challenge Roles:**
+  - **Strategy & Intelligence Advisor (`R`):** `[Drafts W5H1 brief, runs epistemic & ENABLER audits, coordinates Risk/Legal/IT reviews]`
   - **Analysts (`R`):** `[Verify extracted claims against primary sources]`
-  - **Independent Risk Challenger (`C`):** `[Validate stress logic, thresholds, and premortems]`
-  - **Legal & Compliance (`A` for Legal/Privacy Gates):** `[Approve external-AI permission, NDA rules, and purge certification]`
-- **Single Accountable Decision Owner (`A`):** `[Named human executive — never AI or a vendor]`
+  - **Independent Risk Challenger (`C`):** `[Validates stress logic, thresholds, and premortems]`
+- **Gate-Separated Human Accountability (Strictly One `A` per Specific Gate — Never AI or a Vendor):**
+  - **Commercial / Capital Decision Gate (`A`):** `[Named Investment Director / IC Chair]`
+  - **Statutory Privacy, External-AI & NDA Purge Gate (`A`):** `[Named Legal / Compliance Officer]`
 - **Access & Segregation Boundaries:** `[Which teams may view which deals/portfolios; who is strictly excluded]`
 
 ### 4. WHERE — Workflow Context, Confidentiality Tier & Regulatory Scope
 - **Exact Workflow Insertion Point:** `[e.g., Pre-IC Underwriting Stage 2–3 / Monthly Portfolio Review]`
-- **Geographic & Regulatory Jurisdictions:** `[e.g., ASEAN / Indonesia (OJK, UU PDP) / Singapore (MAS, PDPA) / Hong Kong (HKMA)]`
+- **Geographic & Regulatory Scope:** `[Distinguish applicable binding privacy/financial laws (e.g., Indonesia UU PDP, Singapore PDPA), financial supervisory guidance (e.g., OJK, MAS, HKMA), and voluntary frameworks (e.g., ASEAN AI Guide) per jurisdiction]`
 - **Data Classification Tier (Ch. 10):** `[Tier 1 Public / Tier 2 Internal / Tier 3 Deal-Confidential / Tier 4 Restricted & MNPI]`
 - **External-AI & NDA Boundary:** `[Default External-AI Egress = DENIED unless explicitly cleared in writing by Legal; specify NDA purge window]`
 
@@ -68,12 +71,12 @@
 - **Epistemic & Citation Discipline (Ch. 2):** `[Every material Fact traces to exact document, version, and page/timestamp; explicit Fact / Assumption / Unknown separation; contradictions surfaced rather than averaged.]`
 - **Staleness & Missing-Data Behavior:** `[Expired or missing feeds must display STALE / UNKNOWN — never a silent Green or fabricated estimate.]`
 - **Alert-Fatigue & Actionability Guardrail (Ch. 6):** `[e.g., Composite >=2 corroborating signals for routine alerts; acute shocks bypass via 3-Bullet Flash Alert; zero FYI-only alerts.]`
-- **Mandatory Acceptance Tests (Must Pass Before Live Use):**
-  1. `[Reproducibility: 100% deterministic math match within agreed rounding tolerance]`
-  2. `[Provenance: Every cited Fact verified against exact source document/version]`
-  3. `[Security & Privacy: Zero unauthorized cross-deal/cross-user visibility + verified NDA purge]`
-  4. `[Staleness: Automatic STALE / UNKNOWN flagging verified on outdated test inputs]`
-  5. `[Executive Usefulness: Investment Director confirms outputs are clear, non-redundant, and decision-ready]`
+- **Mandatory Testable Acceptance Criteria (Must Pass Before Live Use):**
+  1. `[Calculation Integrity (AT-01): Deterministic outputs match reference underwriting/stress fixtures within sponsor-agreed rounding tolerances (OD-05) across all replay test cases]`
+  2. `[Provenance: Every cited Fact verified against exact source document, version, and page/timestamp]`
+  3. `[Security & Privacy: Zero unauthorized cross-deal/cross-user visibility on negative access tests + certified NDA purge]`
+  4. `[Staleness: Automatic STALE / UNKNOWN flagging verified on expired test inputs]`
+  5. `[Executive Usefulness (AT-08): Investment Director confirms outputs are clear, non-redundant, and decision-ready]`
 
 ---
 
