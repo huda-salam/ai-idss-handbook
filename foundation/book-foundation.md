@@ -1,73 +1,81 @@
 # Book Foundation — AI-IDSS Handbook
 
-> Status: **Confirmed (11 Chapters / 5 Parts per [Decision Record 0002](/decisions/0002-core-business-and-macro-micro-expansion); academically deepened in place per [Decision Record 0003](/decisions/0003-v2-academic-and-decision-science-deepening))** — English-only canonical edition with Asia Regional + International governance scope.
+> **Book Identity:** *AI-IDSS Strategy & Intelligence Advisor for the Investment Director*  
+> **Status:** **Confirmed — Current Recorded Release: [Release v2.0](/releases/release-v2.0)** (11 Chapters / 5 Parts per [Decision Record 0002](/decisions/0002-core-business-and-macro-micro-expansion); academically deepened in place per [Decision Record 0003](/decisions/0003-v2-academic-and-decision-science-deepening); strategically aligned with [AI-IDSS Strategic North Star](/foundation/ai-idss-strategic-north-star)) — English-only canonical edition with Asia Regional + International governance scope.  
+> *Note: Task 12 ([Editorial Alignment Audit](/reviews/task-12-editorial-alignment-audit)) proposes a future 12-chapter executive-first architecture; that proposal remains a **recommendation pending explicit author approval** and has not altered the canonical 11-chapter Release v2.0 structure.*
 
 ## 1. Book Thesis
 
 ### Central problem
-In regional investment organizations, the speed of AI-assisted analysis far outpaces the institutional discipline required to verify evidence, link economic reality to model assumptions, communicate uncertainty, and assign decision accountability. This gap produces two classic failures: *blind reliance* (trusting brittle model outputs) or *executive dismissal* (ignoring valuable signals buried in technical jargon).
+In regional investment organizations, the speed of AI-assisted analysis far outpaces the institutional discipline required to frame the right decision, verify evidence, link economic reality to model assumptions, communicate uncertainty, specify required tools clearly, and assign human accountability. This gap produces three recurring executive failures: *blind reliance* (trusting fluent but brittle model outputs), *executive dismissal* (ignoring valuable signals buried in technical jargon), and the *business–technology translation gap* (commissioning generic AI demos disconnected from real investment decisions).
 
 ### Thesis
-The strategic advantage of an AI-IDSS in investment and capital industries comes from the quality of its **epistemic translation, economic grounding, and decision governance layer**—the advisor's ability to connect macro-micro economic mechanics and investment workflows with auditable AI reasoning, explicit boundaries, and human accountability.
+The strategic advantage of an AI-IDSS in investment and capital industries comes from the quality of its **Intelligent Advisory, epistemic translation, economic grounding, and decision governance layer**—enabling the Investment Director and Strategy Advisor to connect macro-micro economic mechanics and investment workflows with auditable AI-assisted reasoning, technology-neutral **W5H1 Solution Briefs**, explicit evidence boundaries, and non-transferable human accountability.
 
 ### Why the thesis matters
-Investing purely in AI models without grounding them in investment economics and advisory discipline increases misallocation and reputational risk as automation scales.
+Treating AI-IDSS as a software-buying or model-building exercise—without grounding it in strategic intelligence, investment economics, and human advisory discipline—increases capital misallocation, alert fatigue, and regulatory exposure as AI scales.
 
 ### Limits of the thesis
-Applies to medium-to-long-horizon strategic and tactical investment decisions with material stakes and high uncertainty. It does not apply to microsecond execution (HFT) or low-risk deterministic workflows.
+Applies to medium-to-long-horizon strategic, tactical, and portfolio investment decisions with material stakes and high uncertainty. It does not apply to microsecond algorithmic execution (HFT) or low-risk deterministic back-office workflows. This handbook teaches readers how to **define, evaluate, and govern** AI-IDSS capabilities—not how to write software code, design databases, or implement APIs.
 
 ## 2. Audience and Reader Outcomes
 
 ### Primary audience
-*Special Assistant to the Regional Director – AI-IDSS Strategy & Intelligence Advisor*, acting as the bridge between Regional Leadership / Investment Committees and Data / AI / Research teams.
+1. **Investment Director** *(Regional Directors, Investment Committee Chairs, Senior Capital Allocators)* — owns investment mandate, risk appetite, final capital/portfolio decisions (`A`), solution commissioning, and governance oversight.
+2. **AI-IDSS Strategy & Intelligence Advisor** *(Special Assistant to the Regional Director / Strategic Advisory Lead)* — acts as the epistemic, commercial, and translation bridge between Regional Leadership / Investment Committees and Analysts, Risk, Legal, and IT/Vendors.
+3. **Investment Decision-Makers** *(IC Members, Portfolio Heads, Deal Principals)* — exercise independent challenge and execute capital allocation, active ownership, and exits under human accountability.
 
-### Secondary audience
-- **Executive readers:** need fast synthesis, capital implications, macro-micro context, red flags, and clear decision options.
-- **Technical readers:** need data contracts, economic parameter mappings, model boundaries, evaluation criteria, and guardrail specifications.
+### Supporting audience
+- **Investment Analysts:** prepare verified evidence registers, financial models, and diligence inputs aligned with the handbook's epistemic standards.
+- **Risk & Compliance Professionals *(including Legal Counsel)*:** govern independent model challenge, regulatory/privacy compliance, external-AI permission policy, and NDA purge controls.
+- **IT Departments:** receive technology-neutral **W5H1 Solution Briefs** and supporting technical handover references (`references/technical-reference-index.md`) to design, secure, and operate systems.
+- **External Technology Vendors & AI Solution Providers:** respond to W5H1 Solution Briefs and acceptance criteria under strict governance and auditability boundaries.
 
 ### Reader outcomes
 Readers will be able to:
-1. Differentiate BI, predictive analytics, GenAI, and AI-IDSS by decision function and risk profile.
-2. Tag every material claim with its canonical epistemic status (*Fact / Assumption / Evidence / Inference / Interpretation / Judgment / Recommendation / Unknown*), update beliefs from explicit base rates, and decide which `Unknown`s are worth resolving (Value of Information).
+1. Differentiate AI-IDSS from ordinary chatbots, reporting systems, BI dashboards, predictive analytics, and conventional DSS by decision function, human authority boundary, and risk profile.
+2. Tag every material claim with its canonical epistemic status (*Fact / Assumption / Evidence / Inference / Interpretation / Judgment / Recommendation / Unknown*), apply practical uncertainty discipline, and prioritize only decision-changing `Unknown`s (Value of Information).
 2a. Frame a strategic investment question with explicit objectives, hard constraints, and a risk budget before analysis begins, then generate and compare genuinely distinct alternatives without false scoring precision.
-3. Specify high-level AI-IDSS architecture and minimum data-readiness gates.
-4. Translate country macroeconomics, sovereign risk, and sector microeconomics into concrete AI-IDSS data feeds, valuation parameters, and early warning thresholds.
-5. Map AI-IDSS capabilities directly onto pre-investment underwriting (sourcing, screening, valuation) and post-investment lifecycle management (portfolio monitoring, value creation, restructuring, exit).
-6. Produce executive decision memos and early warning indicators ready for leadership review.
-7. Design decision rights, override protocols, red-team reviews, and a 90-day rollout before major capital commitments.
+3. Evaluate AI-IDSS solution proposals and minimum data-readiness/confidentiality gates at the executive level—and translate intelligence or decision-support needs into technology-neutral **W5H1 Solution Briefs** (separating *Business/Decision*, *Functional*, and *Technical* requirements) without designing code.
+4. Translate country macroeconomics, sovereign risk, regulatory/geopolitical shifts, and sector microeconomics into concrete intelligence requirements, valuation parameters, and early warning thresholds.
+5. Map AI-IDSS capabilities directly onto pre-investment underwriting (sourcing, screening, diligence, valuation, structuring) and post-investment lifecycle management (portfolio telemetry, value creation, restructuring, exit).
+6. Produce high-signal **Intelligent Advisory** outputs—1–2 page executive decision memos and calibrated early warning indicators—ready for leadership review without alert fatigue.
+7. Design non-transferable human decision rights (`A`), meaningful HITL override protocols, red-team premortems, and an outcome-measured 90-day capability rollout before major capital commitments.
 
 ## 3. Core Questions
 
-| # | Core Question | Knowledge Domains |
+| # | Core Question | Capability & Knowledge Domains |
 |---|---|---|
-| Q1 | What separates AI-IDSS from BI dashboards and generative AI in investment decisions? | D1 (Advisory & Strategy), D3 (AI-IDSS Architecture) |
-| Q2 | How do we enforce evidence discipline and separate signals, inference, and judgment? | D2 (Epistemic Discipline & Evidence) |
-| Q3 | What minimum technical architecture and data governance controls make AI-IDSS production-ready? | D3 (AI-IDSS Architecture), D4 (Data Governance & Security) |
-| Q4 | How do country macroeconomics and sector microeconomics transmit into investment risk and AI-IDSS signals? | D7 (Macro-Micro Economics & Signal Transmission) |
-| Q5 | How does the investment core business operate across pre-investment underwriting and post-investment value creation/exit—and where does AI-IDSS fit at each stage? | D8 (Investment Value Chain: Pre- & Post-Investment) |
-| Q6 | How do we package uncertainty and trade-offs into executive briefs? | D5 (Executive Communication & Early Warning) |
-| Q7 | Where do human vs. AI authority boundaries sit, and how do we handle failures and drift? | D6 (Governance, HITL & Risk Resilience) |
+| Q1 | What is AI-IDSS and Intelligent Advisory, what separates AI-IDSS from chatbots, BI dashboards, and conventional DSS, and what remains exclusively human-owned? | Domain 5 (Intelligent Advisory), Domain 3 (Decision Intelligence) / D1 |
+| Q2 | How do we enforce evidence discipline, institutional memory, and practical uncertainty so fluent AI outputs never masquerade as settled facts? | Domain 6 (Knowledge & Evidence Management), Domain 3 / D2 |
+| Q3 | How do the Investment Director and Advisor translate an intelligence need into a W5H1 Solution Brief—and what conceptual architectural and data-governance boundaries must they verify in IT or vendor proposals? | Domain 5 (Intelligent Advisory), Domain 6, Domain 7 / D3, D4 *(ENABLER)* |
+| Q4 | How do country macroeconomics, regulatory/geopolitical shifts, and sector microeconomics transmit into investment risk, foresight scenarios, and AI-IDSS signals? | Domain 1 (Strategic Intelligence), Domain 4 (Risk Intelligence & Foresight) / D7 |
+| Q5 | How does the investment core business operate across pre-investment underwriting and post-investment value creation, restructuring, and exit—and where does AI-IDSS fit at each stage? | Domain 2 (Investment Intelligence) / D8 |
+| Q6 | How do we package alternatives, uncertainty, and trade-offs into executive Decision Memos and calibrated Early Warning Systems without alert fatigue? | Domain 5 (Intelligent Advisory), Domain 3, Domain 4 / D5 |
+| Q7 | Where do human vs. AI authority boundaries sit, how do we defend against bias and regime shifts, and how do we launch and govern the capability incrementally? | Domain 7 (Governance, Accountability & Human Oversight), Domain 4 / D6 |
 
-## 4. Knowledge Domains
+## 4. Knowledge & Capability Domains
 
-| Domain | Purpose | Core concepts | Evidence needs | Dependencies |
+The Strategic North Star ([`foundation/ai-idss-strategic-north-star.md`](/foundation/ai-idss-strategic-north-star)) organizes AI-IDSS capability into **seven complementary domains** across three functional tiers. The table below maps these seven North Star domains directly onto the repository's original domain IDs (`D1`–`D8`) to preserve full traceability:
+
+| North Star Capability Domain | Legacy Domain ID(s) | Purpose | Core Concepts | Primary Outputs |
 |---|---|---|---|---|
-| **D1 — Advisory Mandate, Strategic Framing & Decision Science** | Define the advisor mandate, frame decisions, and structure alternatives and trade-offs | Advisor Mandate, 6-Stage Decision Lifecycle, Decision Framing Charter, Strategy Generation Table, Dominance & Trade-Off Protocol | Decision analysis (Howard; Keeney & Raiffa; Spetzler et al.) & Chief of Staff practice | — |
-| **D2 — Epistemic Discipline & Probabilistic Reasoning** | Prevent overclaiming and calibrate uncertainty | Claim Typing, Analytical Sub-Layer, Evidence Boundary, VoI Triage, Bayesian Updating, Calibration (Brier), Risk vs. Deep Uncertainty, ACH, Source Grading | Book OS Epistemic Model, intelligence tradecraft, decision theory, forecasting research | D1 |
-| **D3 — AI-IDSS Architecture** | Explain how decision-support systems work technically | Data Pipeline, RAG vs Reasoning vs Action, Model Layers, Scenario Engine | Official architecture docs & industry standards | D1, D2 |
-| **D4 — Data Governance & Security** | Protect signal integrity, confidentiality, and auditability | Data Lineage, Freshness, Bias, Confidentiality, Access Control | AI/data governance standards (NIST, ISO, target regs) | D3 |
-| **D7 — Macro-Micro Economics & Signal Transmission** | Connect country macro indicators and industry structure to valuation and IDSS triggers | Sovereign Risk / CRP / Lambda ($\lambda$), Leading Macro Indicators, Noise-to-Signal Ratio, Five Forces & Pricing Power, Transmission Matrix, PIRs, Feedback Loops & Delays, Scenario Planning, Strategic Interaction | IMF macro-crisis EWS literature, Damodaran, Porter, system dynamics (Sterman), scenario planning (Schoemaker), game theory (Schelling) | D2, D3, D4 |
-| **D8 — Investment Value Chain** | Explain core investment mechanics across deal sourcing, underwriting, portfolio management, restructuring, and exit | Deal Funnel, WACC/DCF/Multiples, IRR/MOIC/DPI, Covenant Monitoring, Value Creation, Exit Readiness, Real Options, Winner's Curse, Adverse Selection, Reference Class Forecasting, Portfolio Risk Budget & CVaR | Corporate finance, structural credit (Merton), real options (Dixit & Pindyck), auction theory (Milgrom & Weber), agency theory, behavioral finance | D1, D7 |
-| **D5 — Executive Communication** | Translate analytics into executive action | Decision Memo, Early Warning Indicator, Trade-off Matrix, Red Flag | Executive communication & board-memo standards | D1, D2, D7, D8 |
-| **D6 — Governance, HITL & Resilience** | Control operational risk and maintain long-term reliability | Human-in-the-Loop, RACI Decision Rights, Calibrated Decision Record, Red-Teaming, Drift/Regime Shift, Decision Noise, Explanation-Induced Over-Reliance | Published model-failure cases, risk frameworks, human-AI collaboration research | D2, D3, D4, D8 |
+| **1. Strategic Intelligence** | **D7** *(macro/external)* | Track country macro regimes, sovereign/FX risk, regulatory shifts, and competitive dynamics | Leading Macro Indicators (KLR), CRP & $\lambda$, Five Forces, PIRs, Horizon Scanning, Strategic Interaction | Country/Sector Posture Briefs, Regulatory Watchlists, PIRs |
+| **2. Investment Intelligence** | **D8** | Ground AI-IDSS in pre-investment underwriting and post-investment active ownership | Deal Funnel, DCF/WACC/Multiples, IRR/MOIC/DPI, Reference Class, Real Options, Winner's Curse, Covenant Telemetry, Value Creation, Restructuring, Exit | Opportunity Triage Cards, Underwriting Audits, Portfolio & Exit Scorecards |
+| **3. Decision Intelligence** | **D1** *(framing)* + **D2** *(uncertainty)* | Frame decisions, generate distinct options, compare trade-offs, and triage unknowns | Decision Framing Charter, 6-Stage Decision Lifecycle, VoI Triage, Practical Uncertainty & Calibration, Strategy Generation Table, Dominance & Trade-Off Frontier | Framing Charters, Prioritized Info-Gap Lists, Multi-Option Trade-Off Matrices |
+| **4. Risk Intelligence & Foresight** | **D7** *(scenarios/loops)* + **D6** *(resilience)* | Anticipate vulnerabilities, systemic contagion, regime shifts, and thesis break-points | Scenario Planning, Causal Feedback Loops, Early Warning Indicators (EWI/PPV), Portfolio Tail Risk, Drift vs. Regime Shift, Red-Teaming & Premortems | Scenario Stress Views, Tiered EWS Contracts, Red-Team & Premortem Reports |
+| **5. Intelligent Advisory** *(Executive Interface)* | **D1** *(mandate)* + **D5** | Synthesize intelligence into unbiased executive counsel and commission solutions via W5H1 | Advisor Mandate (Epistemic Bridge), Anti-Advocacy Decision Memo, Crisis Flash Alert, **W5H1 Solution Translation Framework** (*Business / Functional / Technical* tiers) | 1–2 Page Executive Decision Memos, 3-Bullet Flash Alerts, **W5H1 Solution Briefs** |
+| **6. Knowledge & Evidence Management** *(Foundation)* | **D2** *(epistemic)* + **D4** *(data/memory)* | Enforce provenance, confidentiality, data quality, and institutional memory across cycles | 8 Claim Types, Evidence Boundary, ACH, Source Grading, BCBS 239 Hygiene, Signal Traps, 4-Tier Confidentiality, Cross-Border Privacy, Institutional Memory | Epistemic Audits, Verified Evidence Registers, Data Readiness & Confidentiality Gates |
+| **7. Governance, Accountability & Human Oversight** *(Foundation)* | **D3** *(enabler boundaries)* + **D6** *(HITL/rollout)* | Ensure human authority, safe AI capability boundaries, and sustainable rollout | Conceptual 3-Layer & 4-Function Separation *(ENABLER)*, HITL/HOTL Gates, RACI Decision Rights, Override Protocol, Calibrated Decision Record, 90-Day Rollout & Outcome KPIs | Signed RACI, Decision Records, Vendor/IT Audit Checks, Outcome KPI Dashboards |
 
 ## 5. Conceptual Model
 
 ### Entities
-- **Executive Decision** (target regional capital allocation, risk, or strategic choice)
-- **Advisor** (epistemic and commercial bridge and protocol steward)
-- **AI-IDSS Stack** (Data/Evidence Layer → Analytic/Reasoning Layer → Advisory/Interface Layer)
-- **Economic & Business Engine** (Country Macro → Sector Micro → Pre-Investment Underwriting → Post-Investment Portfolio & Exit)
+- **Executive Decision** (target regional capital allocation, risk, or strategic choice owned by a named human `A`)
+- **Investment Director & Strategy Advisor** (decision owner and Intelligent Advisory bridge)
+- **W5H1 Solution Brief** (technology-neutral translation of intelligence/decision needs for IT, vendors, or AI providers)
+- **AI-IDSS Capability Stack** (Governed Evidence & Memory → Deterministic Analysis & Grounded AI Reasoning → Advisory Framing & Human Gates)
+- **Economic & Investment Engine** (Strategic/Macro-Micro Context → Pre-Investment Underwriting → Post-Investment Portfolio, Restructuring & Exit)
 - **Claim / Evidence Record** (verified knowledge unit with explicit validity boundaries)
 - **Guardrail & Escalation Gate** (rule defining when execution pauses or escalates to humans)
 
@@ -76,52 +84,55 @@ Readers will be able to:
 [Stage 0: Strategic Framing] ──► (Strategic Question, Objectives, Hard Constraints, Risk Budget, PIRs)
         │
         ▼
-Macro/Micro & Deal Data (Internal + External)
+Strategic, Macro/Micro & Deal Intelligence (Internal + External)
         │
         ▼
-[Data & Governance Layer] ──► (Lineage, Freshness, Access Control)
+[Knowledge & Evidence Management] ──► (Provenance, Freshness, 4-Tier Confidentiality, Institutional Memory)
         │
         ▼
-[AI-IDSS Reasoning Layer] ──► (Macro Signals, Valuation/Scenario Engine, RAG, EWS)
+[AI-IDSS Capability Layer] ──► (Deterministic Financial/Stress Engines, Grounded Synthesis, Scenario & EWS)
         │
         ▼
-[Investment & Epistemic Translation Layer (Advisor)] ──► (Fact vs Inference vs Unknown, Unit Economics, Trade-offs)
+[Intelligent Advisory Layer (Advisor)] ──► (Fact vs Assumption vs Unknown, Distinct Options, Trade-offs, W5H1 Briefs)
         │
         ▼
-[Executive Decision & HITL Gate] ──► (Approve / Override / Defer / Red-Team)
+[Executive Decision & HITL Gate (Investment Director A)] ──► (Approve / Re-Price / Override / Defer / Pass)
         │
         ▼
-[Calibrated Decision Record & Portfolio Feedback Loop] ──► (Forecast Bands, Brier Scores, Override Outcomes → Stage 0)
+[Calibrated Decision Record & Institutional Feedback Loop] ──► (Assumptions, Outcomes, Overrides → Stage 0)
 ```
 
 ### Boundaries
-This model separates **computation and synthesis** (AI-IDSS layers) from **decision accountability** (human leadership). AI is never the final owner of a strategic capital decision.
+This model separates **intelligence, computation, and synthesis** (AI-IDSS capabilities) from **decision accountability** (human leadership), and separates **executive capability definition** (CORE/ENABLER) from **software implementation** (HANDOVER to IT, vendors, and AI providers). AI is never the final owner of a strategic capital decision.
 
-## 6. Book Architecture (11 Chapters / 5 Parts)
+## 6. Book Architecture (Current Recorded Release v2.0 — 11 Chapters / 5 Parts)
 
-| Part / Chapter | Purpose | Core question | Canonical concepts | Dependencies |
-|---|---|---|---|---|
-| **Part I — Mandate, Framing & Reasoning Discipline** | | | | |
-| Ch. 1: The Advisor Mandate & Investment Decision Architecture | Establish the advisor role, AI-IDSS taxonomy, and decision framing | Q1 | Advisor Mandate, AI-IDSS Taxonomy, 6-Stage Decision Lifecycle, Decision Framing Charter | — |
-| Ch. 2: Epistemic Discipline, Probabilistic Reasoning & Evidence Boundaries | Build a rigorous language for truth, probability, and uncertainty | Q2 | Claim Typing, Analytical Sub-Layer, VoI Triage, Bayesian Updating & Calibration, Risk vs. Deep Uncertainty, ACH, Source Grading, Evidence Boundary | Ch. 1 |
-| **Part II — Technical Architecture & Data** | | | | |
-| Ch. 3: Anatomy of an AI-IDSS | Explain technical components and processing flow | Q3 | Layered Stack × 6 Functions, RAG vs Reasoning, Scenario Engine, Decision-Science Engine, Hybrid Entity Graph, Orchestrator Contract | Ch. 1, Ch. 2 |
-| Ch. 4: Data Governance, Signal Quality & Security | Ensure integrity, confidentiality, and audit readiness | Q3 | Data Lineage, PROV-DM Provenance, Entity Ontology, Signal Freshness, Reference-Class Store, Confidentiality Gate | Ch. 2, Ch. 3 |
-| **Part III — Core Business: Macro-Micro Economics & Investment Mechanics in Asia** | | | | |
-| Ch. 5: Country Macroeconomics, Sector Microeconomics & AI-IDSS Signal Transmission | Link country macro indicators, sovereign risk, and industry structure directly to AI-IDSS feeds, valuation shocks, and EWS triggers | Q4 | Leading Macro Indicators (Noise-to-Signal), CRP & Company $\lambda$, Five Forces & Pricing Power, Macro-Micro Transmission Matrix | Ch. 2, Ch. 3, Ch. 4 |
-| Ch. 6: Investment Economics, Deal Sourcing & Underwriting (Pre-Investment) | Explain how investment teams source, screen, value, and structure deals—and where AI-IDSS accelerates vs. endangers underwriting | Q5 | Deal Funnel, DCF/WACC/Multiples, IRR/MOIC/Risk-Adjusted Return, Reference Class Forecasting, Real Options, Winner's Curse, Adverse Selection Screening, AI Underwriting Guardrails | Ch. 1, Ch. 2, Ch. 5 |
-| Ch. 7: Portfolio Management, Value Creation, Restructuring & Exit (Post-Investment) | Cover post-close operational tracking, covenant early warnings, distressed restructuring, and exit readiness | Q5 | Portfolio KPI Telemetry, Covenant Triggers, Portfolio Risk Budget & CVaR, Value Creation Levers, Restructuring Bargaining, Exit Readiness | Ch. 4, Ch. 5, Ch. 6 |
-| **Part IV — Executive Operations & Governance** | | | | |
-| Ch. 8: Decision Memos & Early Warning Systems | Convert signals into fast decision instruments | Q6 | Decision Memo, Strategy Generation Table, Dominance & Trade-Off Protocol, Early Warning Indicator (Bayesian PPV), Red Flag | Ch. 2, Ch. 3, Ch. 5–7 |
-| Ch. 9: Human-in-the-Loop & Decision Accountability | Govern decision rights, overrides, and audit trails | Q7 | HITL Gate, Decision Rights (RACI), Calibrated Decision Record, Override Value-Add | Ch. 1, Ch. 4, Ch. 6–8 |
-| **Part V — Risk Resilience & Execution** | | | | |
-| Ch. 10: Red-Teaming, Failure Modes & Cognitive Bias | Stress-test systems before major capital commitments | Q7 | Automation Bias, Regime Shift, Decision Noise & Hygiene, Explanation-Induced Over-Reliance, Red-Team Protocol | Ch. 2, Ch. 3, Ch. 5, Ch. 9 |
-| Ch. 11: The 90-Day Roadmap, Evaluation & Maintenance | Connect concepts to execution and outcome metrics | Q1–Q7 | 90-Day Roadmap, Outcome Metrics, Living Playbook | Ch. 1–10 |
+*Editorial Classification (`CORE / ENABLER / HANDOVER`): Chapters 1–2 and 5–11 are primarily **CORE**; Chapters 3–4 are **ENABLER** (with detailed software/interface specifications repositioned to [`references/technical-reference-index.md`](/references/technical-reference-index)). A proposed 12-chapter executive-first architecture from Task 12 remains pending explicit author approval.*
+
+| Part / Chapter | Class | Purpose | Core question | Canonical concepts | Dependencies |
+|---|---|---|---|---|---|
+| **Part I — Mandate, Framing & Reasoning Discipline** | | | | | |
+| Ch. 1: The Advisor Mandate & Investment Decision Architecture | CORE | Establish the advisor role, AI-IDSS taxonomy, and decision framing | Q1 | Advisor Mandate, AI-IDSS Taxonomy, 6-Stage Decision Lifecycle, Decision Framing Charter | — |
+| Ch. 2: Epistemic Discipline, Probabilistic Reasoning & Evidence Boundaries | CORE | Build a rigorous language for truth, probability, and uncertainty | Q2 | Claim Typing, Analytical Sub-Layer, VoI Triage, Bayesian Updating & Calibration, Risk vs. Deep Uncertainty, ACH, Source Grading, Evidence Boundary | Ch. 1 |
+| **Part II — Technical Architecture & Data** | | | | | |
+| Ch. 3: Anatomy of an AI-IDSS | ENABLER | Explain conceptual AI-IDSS building blocks for solution evaluation | Q3 | Layered Stack × 6 Functions, RAG vs Reasoning, Scenario Engine, Decision-Science Engine, Hybrid Entity Graph, Orchestrator Contract | Ch. 1, Ch. 2 |
+| Ch. 4: Data Governance, Signal Quality & Security | ENABLER | Ensure integrity, confidentiality, and audit readiness | Q3 | Data Lineage, PROV-DM Provenance, Entity Ontology, Signal Freshness, Reference-Class Store, Confidentiality Gate | Ch. 2, Ch. 3 |
+| **Part III — Core Business: Macro-Micro Economics & Investment Mechanics in Asia** | | | | | |
+| Ch. 5: Country Macroeconomics, Sector Microeconomics & AI-IDSS Signal Transmission | CORE | Link country macro indicators, sovereign risk, and industry structure directly to AI-IDSS feeds, valuation shocks, and EWS triggers | Q4 | Leading Macro Indicators (Noise-to-Signal), CRP & Company $\lambda$, Five Forces & Pricing Power, Macro-Micro Transmission Matrix | Ch. 2, Ch. 3, Ch. 4 |
+| Ch. 6: Investment Economics, Deal Sourcing & Underwriting (Pre-Investment) | CORE | Explain how investment teams source, screen, value, and structure deals—and where AI-IDSS accelerates vs. endangers underwriting | Q5 | Deal Funnel, DCF/WACC/Multiples, IRR/MOIC/Risk-Adjusted Return, Reference Class Forecasting, Real Options, Winner's Curse, Adverse Selection Screening, AI Underwriting Guardrails | Ch. 1, Ch. 2, Ch. 5 |
+| Ch. 7: Portfolio Management, Value Creation, Restructuring & Exit (Post-Investment) | CORE | Cover post-close operational tracking, covenant early warnings, distressed restructuring, and exit readiness | Q5 | Portfolio KPI Telemetry, Covenant Triggers, Portfolio Risk Budget & CVaR, Value Creation Levers, Restructuring Bargaining, Exit Readiness | Ch. 4, Ch. 5, Ch. 6 |
+| **Part IV — Executive Operations & Governance** | | | | | |
+| Ch. 8: Decision Memos & Early Warning Systems | CORE | Convert signals into fast decision instruments | Q6 | Decision Memo, Strategy Generation Table, Dominance & Trade-Off Protocol, Early Warning Indicator (Bayesian PPV), Red Flag | Ch. 2, Ch. 3, Ch. 5–7 |
+| Ch. 9: Human-in-the-Loop & Decision Accountability | CORE | Govern decision rights, overrides, and audit trails | Q7 | HITL Gate, Decision Rights (RACI), Calibrated Decision Record, Override Value-Add | Ch. 1, Ch. 4, Ch. 6–8 |
+| **Part V — Risk Resilience & Execution** | | | | | |
+| Ch. 10: Red-Teaming, Failure Modes & Cognitive Bias | CORE | Stress-test systems before major capital commitments | Q7 | Automation Bias, Regime Shift, Decision Noise & Hygiene, Explanation-Induced Over-Reliance, Red-Team Protocol | Ch. 2, Ch. 3, Ch. 5, Ch. 9 |
+| Ch. 11: The 90-Day Roadmap, Evaluation & Maintenance | CORE | Connect concepts to execution and outcome metrics | Q1–Q7 | 90-Day Roadmap, Outcome Metrics, Living Playbook | Ch. 1–10 |
 
 ## 7. Cross-Chapter Dependencies
 
 | Source concept / claim | Canonical home | Used by | Risk |
 |---|---|---|---|
+| AI-IDSS Identity, Intelligent Advisory, W5H1 & CORE/ENABLER/HANDOVER | Strategic North Star (`foundation/ai-idss-strategic-north-star.md`) | All chapters & handover packs | Software-engineering drift if technical details displace advisory framing |
 | AI-IDSS vs BI vs GenAI definition | Ch. 1 | Ch. 3, Ch. 6, Ch. 8, Ch. 11 | Terminology drift if redefined downstream |
 | Claim Typing & Evidence Boundary | Ch. 2 | All chapters | Blurring facts and inference inside memo examples |
 | Data Lineage & Confidentiality Gate | Ch. 4 | Ch. 5, Ch. 6, Ch. 7, Ch. 9, Ch. 10 | Technical designs bypassing privacy or freshness boundaries |
@@ -133,7 +144,10 @@ This model separates **computation and synthesis** (AI-IDSS layers) from **decis
 
 | Term | Canonical meaning | Scope | Not meaning | Canonical home |
 |---|---|---|---|---|
-| **AI-IDSS** | AI-enabled decision support system combining data, analytical/reasoning models, and human decision interfaces | Strategic/tactical investment decisions | Not a generic chatbot or unsupervised auto-trader | Ch. 1 |
+| **AI-IDSS** | Institutionalized AI-enabled intelligence and decision-support capability combining governed evidence, analytical models, foresight, and human advisory workflows | Strategic, tactical & portfolio investment decisions | Not a generic chatbot, software stack, or unsupervised auto-trader | Strategic North Star / Ch. 1 |
+| **Intelligent Advisory** | Human-led discipline translating intelligence, models, and AI synthesis into clear, unbiased, decision-ready executive counsel | Boardroom & IC advisory | Not automated slide generation or unchallenged deal advocacy | Strategic North Star |
+| **W5H1 Solution Brief** | Technology-neutral specification (*What, Why, Who, Where, When, How*) translating an executive intelligence need for IT, vendors, or AI providers | Commissioning & evaluating capabilities | Not software code, database schema, or API design | Strategic North Star |
+| **CORE / ENABLER / HANDOVER** | Editorial classification separating essential executive advisory knowledge (CORE), conceptual tech/data literacy (ENABLER), and IT/vendor specs (HANDOVER) | Entire repository | Not a deletion rule for technical artifacts | Strategic North Star |
 | **Evidence Boundary** | Explicit limit stating what the evidence establishes and what it does not | All claims & memos | Not merely a bibliography | Ch. 2 |
 | **Country Risk Premium (CRP) & $\lambda$** | Incremental equity return demanded for sovereign/country risk, scaled by a company's operational exposure ($\lambda$) rather than headquarters location alone | Cross-border valuation & macro-shock modeling | Not a flat country surcharge applied identically to exporters and domestic firms | Ch. 5 |
 | **Noise-to-Signal Ratio** | Ratio of false alarms to true crisis detections in an early-warning indicator | Macro EWS calibration | Not a measure of point-forecast accuracy | Ch. 5 |
@@ -162,7 +176,7 @@ This model separates **computation and synthesis** (AI-IDSS layers) from **decis
 ## 10. Quality Strategy
 
 Each chapter passes staged Book OS Quality Gates:
-1. Structural integrity (answers its assigned core question?)
+1. Structural integrity (answers its assigned core question and respects `CORE / ENABLER / HANDOVER` boundaries?)
 2. Conceptual correctness (*mechanism before judgment* satisfied?)
 3. Evidence verification (no unsupported claims?)
 4. Terminology consistency (matches `Terminology Foundation`?)
@@ -171,33 +185,33 @@ Each chapter passes staged Book OS Quality Gates:
 
 ## 11. Retrieval Strategy
 
-Readers enter via four paths:
+Readers enter via five paths:
 1. **Learning path:** sequentially Ch. 1 → Ch. 11.
-2. **Question-first:** start from Q1–Q7 to the owning chapter.
-3. **Artifact-first:** jump straight to *Macro-Micro Transmission Matrix* (Ch. 5), *Underwriting & Portfolio Checklists* (Ch. 6–7), *Decision Memo* (Ch. 8), *HITL/RACI* (Ch. 9), or *Red-Team Protocol* (Ch. 10).
-4. **Red-flag-first:** enter from failure symptoms (*overconfidence*, *data staleness*, *lagging GDP trap*, *automation bias*) to preventive controls.
+2. **Role-based path:** via `START-HERE.md` (repository root) or the [Strategic North Star](/foundation/ai-idss-strategic-north-star) for Investment Directors, Strategy Advisors, Contributors, or IT/Vendors.
+3. **Question-first:** start from Q1–Q7 to the owning chapter.
+4. **Artifact-first:** jump straight to *W5H1 Solution Brief* (Strategic North Star), *Macro-Micro Transmission Matrix* (Ch. 5), *Underwriting & Portfolio Checklists* (Ch. 6–7), *Decision Memo* (Ch. 8), *HITL/RACI* (Ch. 9), or *Red-Team Protocol* (Ch. 10).
+5. **Technical handover path:** IT/vendor stakeholders enter via [`references/technical-reference-index.md`](/references/technical-reference-index) outside the primary narrative.
 
 ## 12. Foundation Decisions
 
 | Decision | Options | Chosen approach | Reason | Trade-offs | What would change it |
 |---|---|---|---|---|---|
-| Chapter structure | 8 chapters / 4 Parts vs. 11 chapters / 5 Parts (with Core Business Part III) | **11 chapters / 5 Parts** (per ADR 0002) | Bridges technical AI-IDSS architecture to real macro-micro economics and the investment value chain | Adds 3 substantive chapters before executive operations | Only if handbook scope were restricted purely to IT governance |
-| Sequence | Technical-first vs. Mandate & Epistemic-first | **Mandate & Epistemic-first (Part I)** | Prevents building tech architecture without a clear decision problem | Technical readers wait until Part II for stack details | Not recommended to invert |
+| Chapter structure | 8 chapters / 4 Parts vs. 11 chapters / 5 Parts (with Core Business Part III) | **11 chapters / 5 Parts** (per ADR 0002; *12-chapter executive-first proposal from Task 12 pending author approval*) | Bridges technical AI-IDSS architecture to real macro-micro economics and the investment value chain | Adds 3 substantive chapters before executive operations | Explicit author approval of Task 12's proposed 12-chapter architecture via future ADR 0004 |
+| Sequence | Technical-first vs. Mandate & Epistemic-first | **Mandate & Epistemic-first (Part I)** | Prevents building tech architecture without a clear decision problem | Part II (Ch. 3–4) currently still precedes Part III (Ch. 5–7) | Approval of Task 12 executive-first re-sequencing |
 | Language | Bilingual (ID+EN) vs. English only | **English only** | Explicit author decision (`2026-12-22`); single canonical layer without translation drift | Non-English readers require external translation if needed | Author later requests a translated edition |
-| v2.0 academic deepening | 11 chapters deepened in place vs. new 12th chapter | **11 chapters deepened in place** (ADR 0003) | Concepts sit where the Investment Director applies them; zero URL churn | Some chapters grow longer | Only if a dedicated decision-science course edition is requested |
+| v2.0 academic deepening | 11 chapters deepened in place vs. new 12th chapter | **11 chapters deepened in place** (ADR 0003) | Concepts sit where the Investment Director applies them; zero URL churn | Some chapters grow longer | Only if a future ADR authorizes restructuring |
+| Technical artifact boundary | Mix specs in book vs. separate Technical Reference / Handover index | **Separate Handover Index** (`references/technical-reference-index.md`) | Preserves Task 10/11 & v2.1 rigor without letting software engineering hijack the executive handbook | Requires maintaining two clear navigation tracks | Only if technical specs are later moved to a separate engineering repo |
 
 ## 13. Foundation Gate
 
-- [x] Thesis is clear
-- [x] Audience is clear
+- [x] Strategic North Star established (`foundation/ai-idss-strategic-north-star.md`)
+- [x] Thesis is clear and aligned with Intelligent Advisory & W5H1
+- [x] Primary Audience (Investment Director + Strategy Advisor) and Supporting Audiences are clear
 - [x] Reader outcomes are observable
 - [x] Core questions are stable enough
-- [x] Knowledge domains are identified (D1–D8)
+- [x] Seven North Star capability domains mapped cleanly to D1–D8
 - [x] Conceptual model is coherent
-- [x] Expanded 11-chapter architecture is justified (ADR 0002)
+- [x] Current 11-chapter Release v2.0 architecture preserved pending author decision on Task 12 proposal
 - [x] Canonical terminology is identified
-- [x] Evidence strategy exists
-- [x] Quality strategy exists
-- [x] Retrieval strategy exists
-- [x] Major unknowns are explicit
-- [x] v2.0 decision-science, probabilistic, and strategic-interaction concepts have single canonical owners (ADR 0003)
+- [x] Evidence, Quality, and Retrieval strategies exist
+- [x] Technical Handover artifacts clearly separated from primary executive narrative

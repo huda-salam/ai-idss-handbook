@@ -3,56 +3,76 @@ layout: home
 
 hero:
   name: AI-IDSS Handbook
-  text: The Playbook for Executive Advisors
-  tagline: A technical and non-technical guidebook for the Special Assistant to the Regional Director – AI-IDSS Strategy & Intelligence Advisor across Asia's investment and capital markets.
+  text: AI-IDSS Strategy & Intelligence Advisor for the Investment Director
+  tagline: An executive intelligence, decision-support, and governance handbook for Investment Directors and Strategy & Intelligence Advisors — teaching how to define intelligence needs, strengthen judgment, commission solutions via W5H1, and govern AI safely without writing code.
   actions:
     - theme: brand
-      text: Start Reading Chapter 1
+      text: Read the Strategic North Star
+      link: /foundation/ai-idss-strategic-north-star
+    - theme: alt
+      text: Start Chapter 1
       link: /chapters/chapter-01/
     - theme: alt
-      text: Open Pocket Playbook (v1.1)
+      text: Open Pocket Playbook (v2.0)
       link: /playbook/
 
 features:
   - icon: 🧭
-    title: Epistemic Bridge
-    details: Connects AI-IDSS technical architecture to regional executive decision reasoning without overclaiming.
-  - icon: 🧱
-    title: Evidence Discipline
-    details: Explicitly separates Fact, Assumption, Evidence, Inference, Interpretation, Judgment, Recommendation, and Unknown.
-  - icon: 🌏
-    title: Asia & Global Governance
-    details: Grounded in NIST AI RMF, ISO/IEC 42001, EU AI Act, ASEAN, Indonesia OJK/UU PDP, MAS FEAT, HKMA ART, Japan FSA/METI, Korea, and China.
-  - icon: 📈
-    title: Macro-Micro & Core Investment
-    details: Translates country macro signals, CRP/λ, industry pricing power, underwriting, and portfolio covenants directly into AI-IDSS layers.
-  - icon: 🏗️
-    title: Layered Architecture
-    details: Maps the Data/Evidence Layer, Analytic/Reasoning Layer, and Advisory/HITL Gate for auditability.
+    title: What AI-IDSS Is — And Is Not
+    details: An institutionalized intelligence and decision-support capability for high-stakes capital choices — not a generic chatbot, static BI dashboard, or software coding manual.
+  - icon: 🎯
+    title: Built for the Investment Director
+    details: Solves signal poverty, lagging quarterly visibility, deal-advocacy bias, portfolio silo blindness, and institutional amnesia under unambiguous human accountability.
+  - icon: 🧠
+    title: Intelligent Advisory
+    details: The human-led discipline that turns raw intelligence and AI synthesis into unbiased Decision Memos, calibrated Early Warning Systems, and boardroom challenge.
+  - icon: 🏛️
+    title: Seven Capability Domains
+    details: Integrates Strategic Intelligence, Investment Intelligence, Decision Intelligence, Risk Intelligence & Foresight, Intelligent Advisory, Knowledge & Evidence Management, and Governance & Human Oversight.
+  - icon: 📋
+    title: Capability vs. Technology (W5H1)
+    details: Separates Business/Decision and Functional requirements (W5H1 Solution Briefs) from Technical Implementation — technical building belongs to IT, vendors, and AI providers.
   - icon: 🛡️
-    title: HITL, Red-Team & 90-Day Execution
-    details: Executive Decision Memos, Early Warning Systems, RACI Accountability, Red-Team Premortems, and Outcome-Based 90-Day Rollout.
+    title: CORE / ENABLER / HANDOVER
+    details: Keeps the primary book focused on executive judgment (CORE) and conceptual evaluation (ENABLER), while indexing IT/vendor handover specs cleanly in a separate Technical Reference Index.
 
 ---
 
-## Release v1.0 — Complete Handbook (All 11 Chapters / 5 Parts)
+## Why an Investment Director Needs AI-IDSS & Intelligent Advisory
 
-This repository is locked to **English only** with **Asia Regional + International** governance scope, spanning **11 Chapters / 5 Parts** per [Decision Record 0002](/decisions/0002-core-business-and-macro-micro-expansion). See [Release Record v1.0](/releases/release-v1.0) and [Review 011](/reviews/review-011-chapter-11-and-release) for full verification details.
+Investment offices rarely fail from a shortage of slides, dashboards, or generative AI summaries. They fail when **analytical speed outruns evidence discipline, economic grounding, and human accountability**.
 
-| Stage | Status | Primary Document |
+This handbook equips the **Investment Director** and **AI-IDSS Strategy & Intelligence Advisor** to:
+- **Define** what intelligence is needed before commissioning analysis or tools (*Stage 0 Framing & PIRs*).
+- **Separate** verified facts, assumptions, inferences, and decision-changing unknowns (*Epistemic Discipline & VoI*).
+- **Ground** every signal in macro-micro economics and pre-/post-investment reality (*CRP/λ, underwriting, portfolio telemetry, restructuring, exit*).
+- **Commission & Evaluate** required tools through technology-neutral **W5H1 Solution Briefs** — without designing software code, databases, or APIs.
+- **Govern** AI-enabled advisory under non-transferable human authority (`A`), meaningful HITL gates, red-team premortems, and outcome-based evaluation.
+
+---
+
+## Seven Capability Domains
+
+| Functional Tier | Capability Domains | Practical Executive Outputs |
 |---|---|---|
-| Book Intake & Foundation | Confirmed (11 Ch / 5 Parts) | [Book Foundation](/foundation/book-foundation) |
-| Knowledge Architecture | Updated (ADR 0002) | [Canonical Ownership](/foundation/architecture) |
-| Regulatory & Standards Research | Verified (Dec 2026) | [Asia & International Governance Landscape](/research/regulatory-and-standards-landscape) |
-| **Part I — Chapter 1** | **v2.0 (QA Pass)** | [Chapter 1: The Advisor Mandate & Investment Decision Architecture](/chapters/chapter-01/) |
-| **Part I — Chapter 2** | **v2.0 (QA Pass)** | [Chapter 2: Epistemic Discipline & Evidence Boundaries](/chapters/chapter-02/) |
-| **Part II — Chapter 3** | **v2.0 (QA Pass)** | [Chapter 3: Anatomy of an AI-IDSS](/chapters/chapter-03/) |
-| **Part II — Chapter 4** | **v2.0 (QA Pass)** | [Chapter 4: Data Governance, Signal Quality & Security](/chapters/chapter-04/) |
-| **Part III — Chapter 5** | **v2.1 (QA Pass)** | [Chapter 5: Country Macroeconomics, Sector Microeconomics & AI-IDSS Signal Transmission](/chapters/chapter-05/) |
-| **Part III — Chapter 6** | **v2.0 (QA Pass)** | [Chapter 6: Investment Economics, Deal Sourcing & Underwriting (Pre-Investment)](/chapters/chapter-06/) |
-| **Part III — Chapter 7** | **v2.0 (QA Pass)** | [Chapter 7: Portfolio Management, Value Creation, Restructuring & Exit (Post-Investment)](/chapters/chapter-07/) |
-| **Part IV — Chapter 8** | **v2.0 (QA Pass)** | [Chapter 8: Decision Memos & Early Warning Systems](/chapters/chapter-08/) |
-| **Part IV — Chapter 9** | **v2.0 (QA Pass)** | [Chapter 9: Human-in-the-Loop & Decision Accountability](/chapters/chapter-09/) |
-| **Part V — Chapter 10** | **v2.0 (QA Pass)** | [Chapter 10: Red-Teaming, Failure Modes & Cognitive Bias](/chapters/chapter-10/) |
-| **Part V — Chapter 11** | **v2.0 (QA Pass — Complete)** | [Chapter 11: The 90-Day Roadmap, Evaluation & Maintenance](/chapters/chapter-11/) |
-| **v1.1 Companion** | **v1.1 (Build Verified)** | [Executive Pocket Playbook](/playbook/) · [Release v1.1 Notes](/releases/release-v1.1) |
+| **Executive Interface** | **Intelligent Advisory** | 1–2 Page Decision Memos, 3-Bullet Flash Alerts, IC Challenge Briefs, **W5H1 Solution Briefs** |
+| **Core Intelligence & Judgment** | **Strategic Intelligence** · **Investment Intelligence** · **Decision Intelligence** · **Risk Intelligence & Foresight** | Country/Sector Posture Briefs, Underwriting & Portfolio Audits, Multi-Option Trade-Off Tables, Tiered EWS & Premortem Reports |
+| **Foundational Discipline & Memory** | **Knowledge & Evidence Management** · **Governance, Accountability & Human Oversight** | Epistemic Audits, Confidentiality & Institutional Memory Rules, RACI, HITL Gates & Calibrated Decision Records |
+
+---
+
+## Navigate the Handbook (Current Recorded Release: v2.0)
+
+This repository's current formally recorded release is **[Release v2.0](/releases/release-v2.0)** — English-only canonical edition with Asia Regional + International governance scope, spanning **11 Chapters / 5 Parts** ([ADR 0002](/decisions/0002-core-business-and-macro-micro-expansion), [ADR 0003](/decisions/0003-v2-academic-and-decision-science-deepening)) plus the **4-Card Executive Pocket Playbook (v2.0)**. *(A proposed 12-chapter executive-first architecture from [Task 12](/reviews/task-12-editorial-alignment-audit) remains a recommendation pending explicit author approval.)*
+
+| Track | Content Class | Primary Document |
+|---|---|---|
+| **Strategic North Star** | **CORE** | [AI-IDSS Strategic North Star](/foundation/ai-idss-strategic-north-star) · [Book Foundation](/foundation/book-foundation) · [Knowledge Architecture](/foundation/architecture) |
+| **Executive Pocket Playbook (v2.0)** | **CORE** | [Playbook Overview (4 Field Cards)](/playbook/) · [Release v2.0 Record](/releases/release-v2.0) |
+| **Part I — Mandate, Framing & Reasoning Discipline** | **CORE** | [Ch. 1: Advisor Mandate & Decision Architecture](/chapters/chapter-01/) · [Ch. 2: Epistemic & Probabilistic Discipline](/chapters/chapter-02/) |
+| **Part II — Technical Architecture & Data** | **ENABLER** | [Ch. 3: Anatomy of an AI-IDSS](/chapters/chapter-03/) · [Ch. 4: Data Governance, Signal Quality & Security](/chapters/chapter-04/) |
+| **Part III — Core Business: Macro-Micro & Investment Mechanics** | **CORE** | [Ch. 5: Country Macro & Sector Micro](/chapters/chapter-05/) · [Ch. 6: Pre-Investment Underwriting](/chapters/chapter-06/) · [Ch. 7: Post-Investment Portfolio & Exit](/chapters/chapter-07/) |
+| **Part IV — Executive Operations & Governance** | **CORE** | [Ch. 8: Decision Memos & Early Warning Systems](/chapters/chapter-08/) · [Ch. 9: HITL & Decision Accountability](/chapters/chapter-09/) |
+| **Part V — Risk Resilience & Execution** | **CORE** | [Ch. 10: Red-Teaming, Failure Modes & Bias](/chapters/chapter-10/) · [Ch. 11: 90-Day Roadmap & Evaluation](/chapters/chapter-11/) |
+| **Evidence & Governance Research** | **CORE / ENABLER** | [Asia & International AI Governance Landscape](/research/regulatory-and-standards-landscape) |
+| **IT & Vendor Handover Specifications** | **HANDOVER** | [Supporting Technical Reference & IT-Vendor Handover Index](/references/technical-reference-index) *(Not primary executive book content)* |

@@ -1,111 +1,119 @@
 # Book Intake — AI-IDSS Handbook
 
-> Status: **Confirmed (Bootstrap Phase 1)** — locked to **English only** with **Asia Regional + International** governance scope and multi-asset illustrative default (see `decisions/0001-bootstrap-decisions.md`).
+> **Status:** **Confirmed & Strategically Aligned** — Current recorded release: [Release v2.0](/releases/release-v2.0) (English-only canonical edition; Asia Regional + International governance scope per [ADR 0001](/decisions/0001-bootstrap-decisions), [ADR 0002](/decisions/0002-core-business-and-macro-micro-expansion), and [ADR 0003](/decisions/0003-v2-academic-and-decision-science-deepening); aligned with [AI-IDSS Strategic North Star](/foundation/ai-idss-strategic-north-star)).
 
 ## 1. Book Identity
 
-- **Working title:** AI-IDSS Handbook (*The AI-IDSS Playbook for Executive Advisors*)
-- **Subtitle:** A Technical and Non-Technical Guidebook for the *Special Assistant to the Regional Director – AI-IDSS Strategy & Intelligence Advisor* in the Investment and Capital Industry
-- **Domain:** Artificial Intelligence–Enabled Intelligent Decision Support Systems (AI-IDSS), regional investment strategy, executive intelligence, and capital decision governance.
-- **Primary problem:** Regional investment leaders are flooded with dashboards, LLM outputs, and analytical projections, yet often lack a disciplined bridge between **AI-IDSS technical architecture** and **executive decision reasoning**. As a result, recommendations risk overclaiming, automation bias, or crossing evidence boundaries on high-stakes capital allocations.
-- **Why this book exists:** To provide one unified operating playbook that executive advisors can use directly to design, audit, translate, and operate AI-IDSS without sacrificing either technical rigor or executive clarity.
-- **Intended lifespan / time horizon:** 2–4 years for core principles (epistemic model, decision governance, human-in-the-loop); 6–12 month review cycle for AI/LLM technical patterns and financial-sector regulations.
+- **Working title:** AI-IDSS Handbook
+- **Canonical book identity:** **AI-IDSS Strategy & Intelligence Advisor for the Investment Director**
+- **Subtitle:** An Executive Intelligence, Decision-Support, and Governance Guidebook for Investment Directors and Strategy & Intelligence Advisors
+- **Domain:** AI-Enabled Intelligent Decision Support Systems (AI-IDSS), Intelligent Advisory, strategic & investment intelligence, foresight, W5H1 solution translation, and capital decision governance.
+- **Primary problem:** Regional investment leaders are flooded with dashboards, LLM outputs, and analytical projections, yet often lack a disciplined bridge between **intelligence gathering**, **economic and investment reasoning**, **solution commissioning**, and **human decision governance**. As a result, organizations suffer from overclaiming, automation bias, lagging visibility, and generic AI tools disconnected from real capital decisions.
+- **Why this book exists:** To provide one unified executive playbook enabling an Investment Director and Strategy & Intelligence Advisor to define intelligence needs, evaluate alternatives and consequences, deliver unbiased Intelligent Advisory, translate needs into clear **W5H1 Solution Briefs** for IT or vendors, and govern AI-enabled capabilities under human accountability—**without turning readers into software developers**.
+- **Intended lifespan / time horizon:** 2–4 years for core principles (strategic north star, epistemic model, decision governance, W5H1 translation, human-in-the-loop); 6–12 month review cycle for AI/LLM capability boundaries and financial-sector regulations.
 
 ## 2. Audience
 
-- **Primary audience:** *Special Assistant to the Regional Director – AI-IDSS Strategy & Intelligence Advisor* and equivalent roles (analytics Chief of Staff, Strategy & Intelligence Advisor) at investment firms, capital allocators, and regional holding organizations.
-- **Secondary audience:**
-  - *Executive / Non-technical:* Regional Directors, Investment Committees, and business decision-makers consuming AI-IDSS outputs.
-  - *Technical:* Data Architects, AI Engineers, and Analytics Leads building decision-support pipelines and models.
-- **Existing knowledge:** Readers are assumed to understand basic strategy, portfolio/investment management, or software/data engineering—though not necessarily both simultaneously.
-- **What they can already do:** Read financial/performance reports, prepare executive briefings, or build analytics/data prototypes.
-- **What they struggle to do:** Translate technical claims (models, data quality, uncertainty) into concise, red-team-tested decision memos with clear accountability.
-- **What must not be assumed:** Do not assume every reader writes ML code or specializes in advanced statistics; do not assume a single country's regulatory regime applies universally across regional operations.
+- **Primary audience:**
+  1. **Investment Director** *(Regional Directors, Investment Committee Chairs, and senior capital allocators)* — sets mandate and risk appetite, owns final capital/portfolio decisions (`A`), commissions capabilities, and enforces governance.
+  2. **AI-IDSS Strategy & Intelligence Advisor** *(Special Assistant to the Regional Director / Strategic Advisory Lead)* — serves as the epistemic, commercial, and W5H1 translation bridge between leadership and supporting teams.
+  3. **Investment Decision-Makers** *(IC Members, Portfolio Heads, Deal Principals)* — exercise independent challenge and execute pre- and post-investment decisions.
+- **Supporting audience** *(collaborating with the Primary Audience through shared vocabulary, W5H1 Solution Briefs, and separate handover references)*:
+  - **Investment Analysts:** prepare verified evidence registers, financial models, and diligence inputs.
+  - **Risk & Compliance Professionals *(including Legal Counsel)*:** govern independent validation, privacy/regulatory compliance, external-AI policy, and NDA purge standards.
+  - **IT Departments:** translate W5H1 Solution Briefs and supporting technical handover references into secure software implementation.
+  - **External Technology Vendors & AI Solution Providers:** deliver compliant solutions evaluated against business and functional acceptance criteria.
+- **Existing knowledge:** Primary readers understand investment strategy, portfolio/deal management, or executive advisory—they are **not** expected to have software-engineering or machine-learning backgrounds.
+- **What they can already do:** Read financial/performance reports, evaluate commercial theses, and make or prepare executive briefings.
+- **What they struggle to do:** Separate verified evidence from fluent AI inference, evaluate multi-option trade-offs under uncertainty, articulate intelligence needs into clear Solution Briefs without specifying code, and govern AI-assisted workflows safely.
+- **What must not be assumed:** Do not assume readers write code, design databases, configure APIs, or specialize in advanced mathematical statistics; do not assume a single country's regulatory regime applies universally across Asia.
 
 ## 3. Reader Outcomes
 
 After reading this handbook, the reader will be able to:
 
-1. **Distinguish** the exact roles of BI, predictive analytics, generative AI, and AI-IDSS within regional investment workflows.
-2. **Audit** an AI-assisted recommendation by separating *Fact*, *Evidence*, *Inference*, *Interpretation*, *Recommendation*, and *Unknown*.
-3. **Specify** a high-level AI-IDSS architecture (data pipeline, retrieval, reasoning layer, guardrails, and human-in-the-loop integration) aligned with Investment Committee needs.
-4. **Produce** executive decision memos and early warning indicators that make assumptions, trade-offs, and failure modes explicit without diluting clarity.
-5. **Run** red-teaming and escalation protocols to catch regime shifts, model drift, automation bias, and governance gaps before capital is deployed.
+1. **Distinguish** AI-IDSS and Intelligent Advisory from ordinary chatbots, reporting systems, BI dashboards, predictive analytics, and conventional DSS—and enforce what remains exclusively human-owned.
+2. **Frame** strategic investment decisions with clear objectives, hard constraints, and Priority Intelligence Requirements before commissioning analysis or tools.
+3. **Audit** any AI-assisted brief by separating *Fact*, *Assumption*, *Evidence*, *Inference*, *Interpretation*, *Judgment*, *Recommendation*, and *Unknown*, prioritizing only decision-changing diligence gaps.
+4. **Connect** country macroeconomics, regulatory/geopolitical foresight, sector pricing power, and pre-/post-investment mechanics directly to risk signals and underwriting/portfolio judgment.
+5. **Produce** concise executive Decision Memos and calibrated Early Warning Systems that surface genuine alternatives, trade-offs, and kill triggers without alert fatigue.
+6. **Translate** intelligence or decision-support needs into technology-neutral **W5H1 Solution Briefs**—and evaluate IT, vendor, or AI provider proposals—without specifying software code or infrastructure.
+7. **Govern** AI-enabled advisory safely through human decision rights (RACI), meaningful HITL gates, red-team premortems, auditable Decision Records, and outcome-based 90-day rollouts.
 
 ## 4. Core Questions
 
-1. What structurally separates an AI-IDSS from reporting dashboards or general-purpose AI chatbots, and where does it create real value in investment decisions?
-2. How do we separate mechanism, evidence, inference, and judgment so advisors never present probabilistic outputs as certainty?
-3. What minimum technical architecture and data governance controls are required for an AI-IDSS to be safe, auditable, and resilient against incomplete or sensitive data?
-4. How do we package complex signals and uncertainty into executive decision briefs that scan quickly while remaining epistemically honest?
-5. Where should the authority boundary sit between humans and AI systems in capital allocation, and how should overrides, escalations, and decision records work?
+1. What is AI-IDSS and Intelligent Advisory, how does AI-IDSS differ from chatbots, BI dashboards, and conventional DSS, and what authority must remain strictly human?
+2. How do we separate facts, evidence, assumptions, inference, and judgment so fluent AI outputs are never mistaken for certainty?
+3. How do the Investment Director and Advisor translate an intelligence need into a clear **W5H1 Solution Brief**—and what conceptual architectural and data-governance boundaries must they verify when evaluating IT or vendor proposals?
+4. How do country macroeconomics, regulatory/geopolitical shifts, and sector microeconomics translate into investment risk, foresight scenarios, and early warning signals?
+5. How does the investment core business operate across pre-investment underwriting and post-investment portfolio management, restructuring, and exit—and where does AI-IDSS help vs. endanger judgment?
+6. How do we package alternatives, uncertainty, and trade-offs into executive Decision Memos and Early Warning Systems that drive timely action without alert fatigue?
+7. Where should human control gates sit, how do we defend against cognitive bias and regime shifts, and how do we launch and sustain the capability incrementally?
 
 ## 5. Thesis
 
-- **Central thesis:** The greatest value of AI-IDSS in regional investment is not automating capital decisions, but **raising the quality of reasoning and evidence discipline** between technical teams and executive decision-makers.
+- **Central thesis:** The greatest value of AI-IDSS in regional investment is not automating capital decisions or building complex software—it is **strengthening strategic investment judgment, Intelligent Advisory, evidence discipline, and human governance** across the investment lifecycle.
 - **Supporting propositions:**
   1. An AI-IDSS without epistemic discipline simply accelerates overconfidence and capital misallocation risk.
-  2. Separating the data/evidence layer, reasoning/model layer, and executive presentation layer keeps the system auditable and resilient to rapid technology shifts.
-  3. The advisor functions as an *epistemic bridge*—not merely a relay for automated summaries.
+  2. Defining capabilities through technology-neutral **W5H1 Solution Briefs**—separating *Business/Decision Requirements*, *Functional Solution Requirements*, and *Technical Implementation Specifications*—prevents both vendor hype and software-engineering drift.
+  3. The Strategy & Intelligence Advisor functions as an *epistemic and strategic bridge*—not an AI tool operator or slide-polishing clerk.
 - **Important counterarguments:**
   - In high-frequency trading (HFT) or pure quantitative execution, human latency destroys value; this thesis applies specifically to complex, medium-to-long-horizon strategic and regional capital decisions.
-- **Conditions under which the thesis does not hold:** Low-risk, repetitive operational decisions governed by stable deterministic rules (better suited for full automation).
+- **Conditions under which the thesis does not hold:** Low-risk, repetitive operational decisions governed by stable deterministic rules (better suited for standard rule-based automation).
 
 ## 6. Scope
 
-### In scope
+### In scope (`CORE` & `ENABLER`)
 
-- The strategic mandate of the *AI-IDSS Strategy & Intelligence Advisor* in investment/capital executive offices.
-- Conceptual and high-level technical architecture of AI-IDSS (data pipelines, analytics, RAG/agentic patterns, evaluation).
-- Epistemic discipline, data governance, transaction confidentiality, and human-in-the-loop controls.
-- Decision memo design, early warning systems, decision rights, and red-teaming.
-- First 90-day implementation roadmap and outcome-based evaluation metrics.
+- Strategic identity of AI-IDSS and Intelligent Advisory; human-only authority boundaries.
+- Seven capability domains: *Strategic Intelligence, Investment Intelligence, Decision Intelligence, Risk Intelligence & Foresight, Intelligent Advisory, Knowledge & Evidence Management,* and *Governance, Accountability & Human Oversight*.
+- Epistemic discipline, practical uncertainty, macro-micro & investment mechanics, anti-advocacy decision memos, calibrated EWS, red-teaming, HITL accountability, and 90-day outcome-based rollout.
+- **W5H1 Solution Translation Framework** for commissioning and evaluating IT/vendor capabilities.
+- Conceptual AI-IDSS architecture and data/confidentiality governance (*ENABLER* level for strategic evaluation).
 
-### Out of scope
+### Supporting Handover *(Outside Primary Narrative — `HANDOVER`)*
 
-- Step-by-step coding tutorials for training ML models or fine-tuning LLMs from scratch.
-- Specific stock/instrument picks or licensed financial advice.
+- Detailed domain contracts, operational modelling blueprints, pilot operating packs, readiness reviews, and acceptance test specifications intended for IT departments, vendors, and AI providers—preserved and indexed separately in [`references/technical-reference-index.md`](/references/technical-reference-index).
+
+### Out of scope (`OUT OF SCOPE`)
+
+- Software engineering, coding tutorials, API implementation, database design, or ML/LLM training instructions.
+- Vendor, LLM, cloud-platform, or technology-stack selection.
+- Specific stock/instrument picks or licensed financial/legal advice.
 - High-frequency trading (HFT) or microsecond market execution systems.
-- Deep-dive legal compliance analysis for a specific country prior to author confirmation.
+- Unnecessary mathematical formalism detached from executive decision-making.
 
 ### Boundary conditions
 
-- Focused on **regional strategic and tactical decisions** (weekly to multi-year horizons) with material impact.
+- Focused on **regional strategic, tactical, and portfolio investment decisions** (weekly to multi-year horizons) with material impact.
 - Does not replace legal, compliance, or independent audit functions.
 
 ## 7. Language and Style
 
 - **Language:** English (single canonical language, per author decision).
-- **Tone:** Executive, crisp, analytical, calm, and practical—written like a senior Chief of Staff advising a Regional Director.
-- **Editorial style:** Hybrid (executive + structured technical). Explain *mechanism before judgment*.
-- **Technical depth:** Layered—a fast-scanning executive snapshot at the start of each chapter, followed by architectural/procedural depth for technical readers and advisors auditing systems.
-- **Accessibility:** High for non-technical executives via clear terminology, clean diagrams, and grounded decision scenarios.
+- **Tone:** Executive, crisp, analytical, calm, and practical—written for an Investment Director and senior Strategy Advisor.
+- **Editorial style:** Decision-first, scannable, and jargon-controlled. Explain *mechanism before judgment*.
+- **Technical depth:** Layered—executive clarity in the primary narrative (`CORE` + conceptual `ENABLER`), with detailed technical specifications kept strictly in supporting handover references (`HANDOVER`).
+- **Accessibility:** High for non-technical executives via clear terminology, clean diagrams, W5H1 templates, and grounded decision scenarios.
 
 ## 8. Evidence
 
-- **Expected evidence level:** Medium-high (recognized governance standards, decision-science literature, technical architecture docs, and clearly labeled illustrative scenarios).
+- **Expected evidence level:** Medium-high (recognized governance standards, peer-reviewed decision-science and corporate-finance literature, primary technical standards, and clearly labeled `[ILLUSTRATIVE ONLY]` scenarios).
 - **Primary sources required?** Yes, for specific technical claims, AI governance standards (e.g., NIST AI RMF, ISO/IEC 42001), and any cited regulations.
 - **Official / regulatory sources?** Confirmed: International standards (NIST AI RMF 1.0/600-1, ISO/IEC 42001, EU AI Act benchmark) + Asian regimes (ASEAN, Indonesia OJK/UU PDP, Singapore MAS FEAT, Hong Kong HKMA ART, Japan METI/MIC & FSA, South Korea AI Basic Act, China CAC). Logged in `research/evidence/regulatory-and-standards-landscape.md`.
-- **Time sensitivity:** Medium-high for AI/LLM capabilities and regulatory rules; low for epistemic and governance principles.
+- **Time sensitivity:** Medium-high for AI/LLM capability boundaries and regulatory rules; low for epistemic, investment-economics, and governance principles.
 
 ## 9. Intended Use
 
-- **Hybrid:** Reference, Advisory, Decision Support, and Training (onboarding new advisors and aligning language between leadership and technical teams).
+- **Hybrid:** Executive Reference, Intelligent Advisory Playbook, Decision Support, Solution Commissioning Guide (W5H1), and Onboarding/Training for investment offices.
 
 ## 10. Constraints
 
-- **Available source material:** Currently in Book OS bootstrap phase; chapter-level primary-source research has not yet begun.
-- **Maintenance constraints:** VitePress serves as the presentation layer; Markdown files are the single source of truth.
+- **Source of truth:** Canonical Markdown files in the repository; VitePress (`docs/`) serves as the web presentation layer.
+- **Unresolved editorial decision:** Task 12 (`reviews/task-12-editorial-alignment-audit.md`) recommends an executive-first 12-chapter architecture (adding a dedicated W5H1 chapter and moving Core Business ahead of Technical Enablers). That structural change remains **pending explicit author approval** via a future ADR; the canonical Release v2.0 11-chapter structure remains active until then.
 
-## 11. Initial Unknowns
+## 11. Ongoing Unknowns
 
-- Cross-firm empirical ROI of AI-IDSS deployments in Asian investment offices (to be measured per organization via Chapter 11 baseline metrics).
+- Cross-firm empirical ROI of AI-IDSS deployments in Asian investment offices (measured per organization via Chapter 11 baseline metrics).
 - Evolving country-level rules on autonomous *agentic AI* execution in banking/capital markets (active quarterly monitoring item).
-
-## 12. Intake Decision
-
-- **Sufficiently clear:** Book identity, core problem, dual-layer audience, reader outcomes, central thesis, scope boundaries, and **English-only** language policy.
-- **Requires author decision:** Primary regulatory jurisdiction and priority asset class(es) for illustrative case examples.
-- **Must be researched before full drafting:** Primary AI governance standards for financial/investment contexts, published DSS/AI failure cases, and AI-IDSS evaluation benchmarks.
-
-**Gate:** Foundation and chapter briefs are stabilized in English. Substantive Chapter 1 drafting follows primary-source research and confirmation of the remaining open questions.
+- Firm-specific sponsor decisions (`OD-01`–`OD-07` in the Technical Reference Index) required before any organization commissions an internal pilot implementation.

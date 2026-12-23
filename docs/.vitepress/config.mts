@@ -2,27 +2,28 @@ import { defineConfig } from 'vitepress'
 
 export default defineConfig({
   title: 'AI-IDSS Handbook',
-  description: 'The AI-IDSS Playbook for Executive Advisors — Asia & International Edition, built on Book OS.',
+  description: 'AI-IDSS Strategy & Intelligence Advisor for the Investment Director — Asia & International Edition.',
   base: '/ai-idss-handbook/',
   head: [
     ['script', {}, "document.documentElement.dataset.bookStyle = 'sky'"]
   ],
   themeConfig: {
     nav: [
+      { text: 'North Star', link: '/foundation/ai-idss-strategic-north-star' },
       { text: 'Chapters', link: '/chapters/chapter-01/' },
       { text: 'Pocket Playbook', link: '/playbook/' },
       { text: 'Research', link: '/research/regulatory-and-standards-landscape' },
-      { text: 'Foundation', link: '/foundation/book-foundation' },
-      { text: 'Reviews', link: '/reviews/review-012-v2-academic-deepening' },
+      { text: 'Technical Reference', link: '/references/technical-reference-index' },
       { text: 'Release v2.0', link: '/releases/release-v2.0' },
       {
-        text: 'Book OS',
+        text: 'More',
         items: [
+          { text: 'Book Foundation', link: '/foundation/book-foundation' },
+          { text: 'Editorial Audit (Task 12)', link: '/reviews/task-12-executive-summary' },
           { text: 'Decision Records', link: '/decisions/0003-v2-academic-and-decision-science-deepening' },
-          { text: 'Core Principles', link: '/core/principles' },
-          { text: 'Workflow', link: '/workflow/ai-repository-operating-model' },
-          { text: 'Templates', link: '/templates/' },
-          { text: 'Visuals', link: '/presentation/' }
+          { text: 'Reviews', link: '/reviews/review-012-v2-academic-deepening' },
+          { text: 'Book OS Core', link: '/core/principles' },
+          { text: 'Book OS Workflow', link: '/workflow/ai-repository-operating-model' }
         ]
       }
     ],
@@ -149,11 +150,20 @@ export default defineConfig({
       ],
       '/foundation/': [
         {
-          text: 'Foundation',
+          text: 'Foundation & North Star',
           items: [
-            { text: 'Book Intake', link: '/foundation/book-intake' },
+            { text: 'AI-IDSS Strategic North Star', link: '/foundation/ai-idss-strategic-north-star' },
             { text: 'Book Foundation', link: '/foundation/book-foundation' },
+            { text: 'Book Intake', link: '/foundation/book-intake' },
             { text: 'Knowledge Architecture', link: '/foundation/architecture' }
+          ]
+        }
+      ],
+      '/references/': [
+        {
+          text: 'Supporting Technical Reference (HANDOVER)',
+          items: [
+            { text: 'Technical Reference & IT Handover Index', link: '/references/technical-reference-index' }
           ]
         }
       ],
