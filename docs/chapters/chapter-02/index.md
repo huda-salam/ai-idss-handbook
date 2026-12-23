@@ -1,6 +1,6 @@
 # Chapter 2: Epistemic Discipline, Probabilistic Reasoning & Evidence Boundaries
 
-> **Part I — Mandate, Framing & Reasoning Discipline**  
+> **Part I — Strategic North Star, Mandate & Epistemic Discipline** | **Content Class:** **CORE**
 > **Primary Question:** *How do we prevent probabilistic signals, unverified assumptions, or AI confabulations from being treated as settled facts—and how do we update beliefs and prioritize unknowns rigorously?*  
 > **Status:** v3.0 (v2.0 Academic Deepening — [ADR 0003](/decisions/0003-v2-academic-and-decision-science-deepening): adds Analytical Sub-Layer, VoI Triage, Bayesian Updating & Knightian Boundary, ACH, Source Grading & Causal Check)
 
@@ -56,11 +56,11 @@ While the 8 Book OS types govern executive prose, technical and advisory work in
 
 | Analytical Object | Parent Book OS Type | What It Represents | Guardrail Against False Precision |
 |---|---|---|---|
-| **Estimate** | *Inference / Assumption* | A quantitative approximation (e.g., EBITDA margin, capex overrun) | Express as a range anchored in an external reference class (Ch. 6), never a single unverified point. |
+| **Estimate** | *Inference / Assumption* | A quantitative approximation (e.g., EBITDA margin, capex overrun) | Express as a range anchored in an external reference class (Ch. 4), never a single unverified point. |
 | **Hypothesis** | *Interpretation / Assumption* | A falsifiable competing explanation of evidence | Must be tested against *disconfirming* evidence via ACH (§4.1), not cherry-picked confirmation. |
 | **Probability** | *Judgment / Inference* | Banded prior or updated posterior odds of a bounded event | Use ICD 203 bands + Bayesian updating (§3.1); never apply decimals to Knightian deep uncertainty. |
-| **Scenario** | *Assumption + Inference* | An internally consistent future state combining macro/micro drivers | Pair deterministic Layer 2 outcomes with structural coherence (Ch. 5), never treat as a guaranteed forecast. |
-| **Decision** | *Human Commitment (Ch. 9)* | An irreversible or staged capital/governance action owned by `A` | Explicitly distinct from *Recommendation*—only a named human executes a Decision. |
+| **Scenario** | *Assumption + Inference* | An internally consistent future state combining macro/micro drivers | Pair deterministic Layer 2 outcomes with structural coherence (Ch. 3), never treat as a guaranteed forecast. |
+| **Decision** | *Human Commitment (Ch. 11)* | An irreversible or staged capital/governance action owned by `A` | Explicitly distinct from *Recommendation*—only a named human executes a Decision. |
 
 ### Why `Unknown` Is a High-Value Output — And Value of Information (VoI) Triage
 In traditional corporate culture, writing `Unknown` feels like admitting failure. In an AI-IDSS advisory workflow, **`Unknown` is a valid, decision-protecting knowledge state**. However, diligence time and auction speed in Asian markets are scarce—so not every `Unknown` deserves a three-week investigation.
@@ -69,7 +69,7 @@ Anchored in **Ronald Howard's *Information Value Theory* (1966)** and **Raiffa &
 
 1. **Decision-Flip Test:** *If this `Unknown` resolves at its plausible worst case vs. best case, does our recommended option actually change (e.g., from Approve to Re-Price, Stage, or Pass)?* If **no**, its VoI is **zero**—log it and stop investigating.
 2. **Cost & Delay Test:** *Does the expected downside avoided (bounded by Expected Value of Perfect Information, EVPI) exceed the direct diligence cost plus auction-delay risk?*
-3. **Partial-Signal / Staging Alternative:** *Instead of paying for full certainty, can we buy a fast partial signal (EVSI) or structure a contractual real option (staged tranche / condition precedent, Ch. 6)?*
+3. **Partial-Signal / Staging Alternative:** *Instead of paying for full certainty, can we buy a fast partial signal (EVSI) or structure a contractual real option (staged tranche / condition precedent, Ch. 4)?*
 
 > **Practical Rule:** Use qualitative *Decision-Flip VoI* on every Tier 2/3 `Unknown`; reserve quantitative EVPI/EVSI calculation in deterministic Layer 2 code strictly for Tier 3 decisions with quantified payoff branches.
 
@@ -109,12 +109,12 @@ Never report subjective or noisy AI estimates with false decimal precision (e.g.
 ### 3.1 Disciplined Bayesian Updating, Calibration & The Knightian Boundary
 Verbal likelihood bands prevent miscommunication, but investment committees also need a disciplined way to **update beliefs as new evidence arrives** (`E-CH02-07`, Savage 1954; Mellers, Tetlock et al. 2015):
 
-1. **Start with a Base-Rate Prior (*Outside View*):** Before evaluating management's narrative, anchor the initial probability band in historical reference-class rates (e.g., base rate of 2-year capex overruns or covenant breaches in comparable Asian infrastructure assets, Ch. 6).
+1. **Start with a Base-Rate Prior (*Outside View*):** Before evaluating management's narrative, anchor the initial probability band in historical reference-class rates (e.g., base rate of 2-year capex overruns or covenant breaches in comparable Asian infrastructure assets, Ch. 4).
 2. **Weight Evidence by Diagnosticity (Likelihood Ratio):** Ask: *"How much more likely is this new signal if Hypothesis A is true versus if Hypothesis B is true?"* Evidence consistent with *both* hypotheses has a likelihood ratio near `1.0`—it carries **zero updating power** even if it sounds dramatic.
 3. **Update Incrementally in Bands:** Shift the ICD 203 probability band proportionally to diagnostic evidence (executed in deterministic Layer 2 code when numeric priors/likelihoods are tracked; never invented via LLM mental arithmetic).
-4. **Audit Calibration Over Time (Brier Score):** Log probabilistic forecasts inside Tier 2/3 Decision Records (Ch. 9) and score resolved binary outcomes over 4–8 quarters using the **Brier Score** (Brier, 1950): $\text{BS} = \frac{1}{N}\sum_{t=1}^{N}(p_t - o_t)^2$, where lower scores (closer to `0`) indicate better calibration (`E-CH02-07`).
+4. **Audit Calibration Over Time (Brier Score):** Log probabilistic forecasts inside Tier 2/3 Decision Records (Ch. 11) and score resolved binary outcomes over 4–8 quarters using the **Brier Score** (Brier, 1950): $\text{BS} = \frac{1}{N}\sum_{t=1}^{N}(p_t - o_t)^2$, where lower scores (closer to `0`) indicate better calibration (`E-CH02-07`).
 
-> **The Knightian Boundary (Risk vs. Deep Uncertainty — Knight, 1921):** Bayesian updating applies to **measurable risk**—recurring events with definable state spaces (delinquencies, FX-indicator false alarms, operational KPI misses). When facing **Knightian deep uncertainty** (unprecedented geopolitical ruptures, abrupt capital controls, or novel regulatory regimes where the outcome space itself is unknown), do **not** fabricate precise subjective probabilities. Shift instead to **survivability stress-testing, break-point margins, and real-option flexibility** (Ch. 5–6).
+> **The Knightian Boundary (Risk vs. Deep Uncertainty — Knight, 1921):** Bayesian updating applies to **measurable risk**—recurring events with definable state spaces (delinquencies, FX-indicator false alarms, operational KPI misses). When facing **Knightian deep uncertainty** (unprecedented geopolitical ruptures, abrupt capital controls, or novel regulatory regimes where the outcome space itself is unknown), do **not** fabricate precise subjective probabilities. Shift instead to **survivability stress-testing, break-point margins, and real-option flexibility** (Ch. 3–4).
 
 ---
 
@@ -133,7 +133,7 @@ When regional investment briefs rely on non-audited market intelligence—channe
 
 1. **Two-Axis Source Grading (NATO Admiralty / AJP-2.1 Adaptation):** Grade **Source Reliability (`A` Completely Reliable → `F` Cannot Be Judged)** independently from **Information Credibility (`1` Confirmed by Independent Sources → `6` Cannot Be Judged)**. A usually reliable broker (`B`) repeating an uncorroborated rumor (`4`) is graded `B4`—preventing source prestige from laundering weak rumors into `Fact`.
 2. **Analysis of Competing Hypotheses (ACH — Heuer, 1999):** Rather than collecting evidence to *prove* a favored deal thesis, list 2–4 mutually exclusive hypotheses across columns and key evidence down rows, scoring **inconsistency**. The most defensible hypothesis is the one with the **least disconfirming evidence**, not the longest list of confirming anecdotes.
-3. **Causal vs. Correlational Check (Pearl, 2009):** Before accepting a historical correlation (e.g., *"GDP growth correlates with logistics occupancy"*), map the explicit causal link and ask: *Is there a hidden confounder (e.g., cheap credit cycle) driving both variables, or reverse causality?* Correlations without causal mechanisms break first during regime shifts (Ch. 10).
+3. **Causal vs. Correlational Check (Pearl, 2009):** Before accepting a historical correlation (e.g., *"GDP growth correlates with logistics occupancy"*), map the explicit causal link and ask: *Is there a hidden confounder (e.g., cheap credit cycle) driving both variables, or reverse causality?* Correlations without causal mechanisms break first during regime shifts (Ch. 7).
 
 ---
 
@@ -161,7 +161,7 @@ When regional investment briefs rely on non-audited market intelligence—channe
 
 ### Key Trade-offs
 - **Executive Friction vs. Decision Durability:** Explicitly surfacing `Unknowns` and `Low Confidence` labels can feel uncomfortable in action-biased cultures, but it prevents silent surprises during Investment Committee post-mortems.
-- **Audit Depth vs. Turnaround Speed:** Full 5-point evidence audits take time; reserve full claim-by-claim audits for high-materiality decisions (Tier 2 & Tier 3 gates in Chapter 9).
+- **Audit Depth vs. Turnaround Speed:** Full 5-point evidence audits take time; reserve full claim-by-claim audits for high-materiality decisions (Tier 2 & Tier 3 gates in Chapter 11).
 
 ### Common Epistemic Failure Modes
 1. **Citation Laundering:** Attaching authoritative-looking links (NIST, World Bank, broker reports) that do not actually support the specific numerical or causal claim in the sentence.
@@ -201,9 +201,9 @@ Before forwarding any AI-assisted brief to the Regional Director, run this check
   - ICD 203 was created for national-security intelligence; applying its tradecraft to regional investment committees is an **institutional adaptation**, not a regulatory mandate.
   - Empirical overconfidence findings from `arXiv:2604.02543v1` (2026) were measured on medical VQA benchmarks; extending them to financial LLM workflows is a **precautionary inference** until domain-specific calibration is measured internally.
 - **Explicit Unknowns & How to Know Them:**
-  - *Exact error-reduction rate from epistemic tagging inside Asian investment committees:* **Unknown** in open peer-reviewed literature. **How your office can know it:** audit Decision Records across 4–6 quarters comparing post-mortem surprise rates and covenant/forecast misses on epistemically audited briefs versus legacy untagged decks (Chapter 11).
+  - *Exact error-reduction rate from epistemic tagging inside Asian investment committees:* **Unknown** in open peer-reviewed literature. **How your office can know it:** audit Decision Records across 4–6 quarters comparing post-mortem surprise rates and covenant/forecast misses on epistemically audited briefs versus legacy untagged decks (Chapter 12).
 - **Cross-references:**
   - **Previous Chapter:** [Chapter 1 — The Advisor Mandate & Investment Decision Architecture](/chapters/chapter-01/)
-  - **Next in Learning Path:** [Chapter 3 — Anatomy of an AI-IDSS](/chapters/chapter-03/)
-  - **Downstream Application:** [Chapter 5 — Country Macroeconomics, Sector Microeconomics & AI-IDSS Signal Transmission](/chapters/chapter-05/) | [Chapter 8 — Decision Memos & Early Warning Systems](/chapters/chapter-08/) | [Chapter 10 — Red-Teaming, Failure Modes & Cognitive Bias](/chapters/chapter-10/)
+  - **Next in Learning Path:** [Chapter 9 — Anatomy of an AI-IDSS](/chapters/chapter-09/)
+  - **Downstream Application:** [Chapter 3 — Country Macroeconomics, Sector Microeconomics & AI-IDSS Signal Transmission](/chapters/chapter-03/) | [Chapter 6 — Decision Memos & Early Warning Systems](/chapters/chapter-06/) | [Chapter 7 — Red-Teaming, Failure Modes & Cognitive Bias](/chapters/chapter-07/)
   - **Primary Evidence Log:** [Chapter 2 Evidence Review](/research/chapter-02-evidence)

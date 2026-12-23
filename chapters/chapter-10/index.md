@@ -1,149 +1,161 @@
-# Chapter 10: Red-Teaming, Failure Modes & Cognitive Bias
+# Chapter 10: Data Governance, Signal Quality & Security
 
-> **Status:** v3.0 (v2.0 Academic Deepening — [ADR 0003](/decisions/0003-v2-academic-and-decision-science-deepening): adds Decision Noise Hygiene, Bansal et al. 2021 Explanation-Induced Over-Reliance, Dietvorst et al. 2015 Citation & Repaired Drift/Regime DOIs) | **Part V:** Risk Resilience & Execution | **Evidence Basis:** [Chapter 10 Evidence Review](/research/chapter-10-evidence)
-
----
-
-## 1. Executive Snapshot
-
-- **Core Question:** How can we systematically break an AI-assisted recommendation before markets or operational reality do it for us?
-- **Core Mechanism:** AI-IDSS failures rarely announce themselves with an error screen; they fail **silently and fluently** through six technical failure modes (*Data Drift, Model/Concept Drift, Structural Regime Shift, Hallucination, Silent Staleness, and Indirect Prompt Injection*) compounded by human cognitive traps (*Automation Bias, Algorithm Aversion, Anchoring, and Redundant-Signal Overconfidence*). **Structured Red-Teaming** inverts normal advocacy by using **Prospective Hindsight (Premortems)** (`E-CH10-02`) to hunt for hidden break-points before capital is committed.
-- **Executive Takeaway:** Never treat a clean historical backtest as proof of future resilience. Before any Tier 3 capital commitment (Ch. 9), run a structured **Red-Team & Premortem Protocol**—starting from the assumption that the investment has *already failed*—to surface the exact macro, micro, data, or governance crack that breaks the thesis.
-
-::: tip Evidence Boundary
-Cognitive bias mechanisms (anchoring, representativeness, availability, and redundant-input overconfidence) are grounded in Tversky & Kahneman (1974, *Science*, `E-CH10-01`); decision noise hygiene is grounded in Kahneman, Sibony & Sunstein (2021, `E-CH10-04`); automation bias (*omission* vs. *commission* errors), algorithm aversion, and explanation-induced over-reliance are grounded in Parasuraman & Manzey (2010, `E-CH01-03`), Dietvorst, Simmons & Massey (2015, `E-CH01-06`), and Bansal et al. (2021, *ACM CHI*, `E-CH10-04`); premortem prospective hindsight is grounded in Klein (2007, *Harvard Business Review*, `E-CH10-02`); concept drift and structural regime switching are grounded in Gama et al. (2014, *ACM Computing Surveys*) and Hamilton (1989, *Econometrica*, `E-CH10-03`). Firm-specific loss-reduction rates and novel geopolitical shock timing remain `Unknown`.
-:::
+> **Part IV — Translating Advisory Needs into Solutions (W5H1 & Technical Enablers)** | **Content Class:** **ENABLER** *(Conceptual Executive Enabler — not a software engineering tutorial; see [Technical Reference Index](/references/technical-reference-index) for IT/vendor handover specs)*
+> **Primary Question:** *What data governance, signal quality, and security controls must be active in Layer 1 before an AI-IDSS touches live regional portfolio or deal data?*  
+> **Status:** v3.0 (v2.0 Academic Deepening — [ADR 0003](/decisions/0003-v2-academic-and-decision-science-deepening): adds W3C PROV-DM Provenance, Scoped Asian Entity Ontology & Reference-Class Store)
 
 ---
 
-## 2. The Evergreen Resilience Radar: What You Must Watch
+## Executive Snapshot
 
-| Failure Domain | What You Must Watch (Time-Independent) | Red Flag (Silent Failure Signal) | Required Red-Team Defense |
-|---|---|---|---|
-| **Data & Concept Drift (`E-CH10-03`)** | Gradual shift in input distributions, missing fields, or decaying forecast accuracy | Backtest looks pristine, but live error variance widens quarter-over-quarter | Continuous out-of-sample drift tracking & Layer 1 freshness audits (Ch. 4) |
-| **Structural Regime Shift (`E-CH10-03`)** | Abrupt shift in interest rates, FX regime, inflation, or regulatory policy | Model trained exclusively in low-rate/low-vol years extrapolated into tightening | Run nonstationary Ch. 5 macro shock & Ch. 7 bear-market correlation stress tests |
-| **LLM Fluency & Hallucination** | Confident prose without page-level citations or deterministic Layer 2 math | Executive team accepts unverified narrative because it reads smoothly (Ch. 2) | Enforce strict epistemic tagging & source-verification spot checks |
-| **Automation Bias vs. Algorithm Aversion** | **Omission/commission errors** (blind reliance) OR permanent dismissal after one minor miss | 0% override rate (rubber-stamping) OR chronic silent dismissal of valid warnings | Blind human first-pass judgment + transparent Layer 2 math lineage |
-| **Anchoring & Redundant Inputs (`E-CH10-01`)** | Initial pitch/AI numbers dominating debate; 10 correlated metrics all flashing "Green" | IC debates ±5% around seller's valuation instead of challenging base assumptions | Force independent downside build & strip redundant/correlated indicators |
+A brilliant Layer 2 reasoning engine fed by stale, biased, or improperly permissioned Layer 1 data will produce **confident, high-speed mistakes**—or leak confidential transactions across your organization. Enforce three rules before connecting any dataset to an AI-IDSS:
+
+1. **Enforce BCBS 239 discipline on critical data elements:** Every key metric needs a named owner, a single versioned definition, queryable *lineage*, and explicit *freshness* thresholds for both normal and stress conditions—including data from third-party vendors.
+2. **Classify before connecting:** Apply a 4-tier classification (*Public*, *Internal*, *Deal-Confidential*, *Restricted—MNPI & PII*) so confidential deal files and personal data never cross into ungoverned or offshore LLM APIs without legal and security clearance.
+3. **Self-hosting an LLM does not secure RAG.** Under OWASP `LLM02:2025` and `LLM08:2025`, preventing internal deal leaks requires **pre-retrieval document-level ACL filtering** across vector search, keyword search, and semantic caches—plus timely permission revocation.
 
 ---
 
-## 3. The AI-IDSS Failure Mode Catalog: Drift vs. Regime Shift
+## 1. The Three Layer 1 Data Gates
 
-A critical diagnostic distinction for any advisor is telling **gradual drift** apart from an abrupt **structural regime shift** (`E-CH10-03`):
+Before any internal ledger, deal-room folder, or external market feed enters Layer 2 (Chapter 9), it must pass three sequential gates:
 
-| Failure Mode | Underlying Mechanism | How It Manifests in Investment AI-IDSS | Diagnostic & Remedy |
-|---|---|---|---|
-| **1. Data Drift** | Input feature distributions shift (e.g., new accounting standard, changed customer mix) | Layer 2 ratios subtly misclassify credit or margin health | Audit Layer 1 schema & input distributions (Ch. 4); re-map inputs |
-| **2. Concept / Model Drift (`Gama et al., 2014`)** | Statistical relationship between inputs and target outcomes decays over time | Screening or scoring model loses predictive power on recent deals | Monitor rolling out-of-sample error & override KRI (Ch. 9); retrain/recalibrate |
-| **3. Structural Regime Shift (`Hamilton, 1989`)** | Macro/market environment switches nonstationarily (e.g., easy credit → tightening, FX peg break) | Correlations spike asymmetrically (Ch. 7 Longin & Solnik) and historical backtests fail simultaneously | **Do not merely retrain on old data**—switch to deterministic stress scenarios (Ch. 5–6) and human judgment |
-| **4. Hallucination & Retrieval Miss** | LLM fabricates citations or RAG retrieves superseded draft instead of signed contract (Ch. 3) | IC memo cites wrong covenant clause or outdated revenue figure | Enforce deterministic Layer 2 math, ACL version pinning, and page-level verification |
-| **5. Silent Staleness** | Data pipeline fails quietly without alerting users (Ch. 4) | EWS displays "Green" using 45-day-old FX or reserve data | Hard freshness TTLs that degrade display to `STALE / UNKNOWN` automatically |
-| **6. Indirect Prompt Injection (`OWASP LLM01`, Ch. 4)** | Adversarial instructions embedded in external filings, web pages, or sell-side teasers | LLM alters summary tone, suppresses risk flags, or leaks instructions | Strict separation of untrusted retrieved text from system prompts; human citation check |
-
----
-
-## 4. How AI Amplifies Human Cognitive Biases
-
-AI does not eliminate human bias—poorly designed AI interfaces **turbocharge** the exact heuristics documented by **Tversky & Kahneman (1974)** (`E-CH10-01`) and **Parasuraman & Manzey (2010)** (`E-CH01-03`):
-
-1. **Anchoring Amplification (`E-CH10-01`):** Tversky & Kahneman proved that initial reference numbers pull final judgments even when arbitrary—and financial incentives do not erase the effect. When an AI-IDSS displays a single headline valuation or "8.5/10 Deal Score" at the top of a memo, the entire Investment Committee anchors around that number. *Countermeasure:* present **ranges and downside break-points**, never single-point scores, and collect independent human views *before* displaying the AI output.
-2. **Illusion of Validity from Redundant Signals (`E-CH10-01`):** Showing six highly correlated bullish indicators (e.g., GDP growth, retail sales, PMI, equity index, ad spend, consumer confidence—all driven by the same credit cycle) **increases human overconfidence while reducing predictive accuracy** (`E-CH10-01`). *Countermeasure:* require genuinely independent orthogonal checks (macro + micro + cash flow + governance).
-3. **Automation Bias — Omission & Commission (`E-CH01-03`):** Executives commit *omission errors* when they ignore deteriorating off-model governance because the AI dashboard stayed green, and *commission errors* when they approve a flawed AI recommendation despite contradictory footnotes.
-4. **Algorithm Aversion (The Mirror Trap — Dietvorst, Simmons & Massey, 2015, `E-CH01-06`):** The opposite extreme of blind reliance is *executive dismissal*—permanently abandoning a valid deterministic early-warning engine after a single understandable false alarm. Calibrating expectations transparently (noise-to-signal ratio and Bayesian PPV, Ch. 5 & Ch. 8) prevents both blind trust and premature rejection.
-5. **Explanation-Induced Over-Reliance (Bansal et al., 2021, `E-CH10-04`):** A seductive misconception in enterprise AI is that *"asking the LLM to explain its reasoning"* lets executives catch errors. Controlled ACM CHI experiments prove the opposite: **fluent AI explanations systematically increase human acceptance of AI recommendations even when the AI is wrong**, preventing true human–AI complementarity. *Countermeasure:* never rely on narrative explainability as a safety net—enforce **blind first-pass human judgment** before revealing AI prose, and verify deterministic Layer 2 math and primary-source citations independently.
-6. **Decision Noise vs. Cognitive Bias (Kahneman, Sibony & Sunstein, 2021, `E-CH10-04`):** Even an unbiased committee suffers from *decision noise*—unwanted variability where two identical deals receive different verdicts depending on meeting order, reviewer mood, or vocal first-speakers. Apply three lightweight **Decision Hygiene** rules on every Tier 2/3 review: (a) evaluate deals against the same structured multi-attribute criteria (Ch. 6 & Ch. 8), (b) collect independent written risk assessments *before* group debate or AI display, and (c) delay holistic final judgment until verified facts and Layer 2 outputs are on the table.
-
----
-
-## 5. The Structured Red-Team & Premortem Protocol
-
-Drawing on **Gary Klein's Project Premortem** (2007, *Harvard Business Review*, `E-CH10-02`)—which uses prospective hindsight to boost failure-cause identification by **30%**—and **NIST AI RMF / AI 600-1** adversarial testing (`E-CH10-04`), every Tier 3 decision (Ch. 9) must pass a repeatable **4-Step Red-Team Protocol**:
-
-```mermaid
-flowchart LR
-    S1["1. Assign Independent<br/>Red-Team Challenger<br/>(Not Deal Sponsor)"] --> S2["2. Run 20-Min Premortem<br/>'Assume This Deal Failed<br/>Catastrophically in 24 Months'"]
-    S2 --> S3["3. Attack 15-Point<br/>Technical, Economic &<br/>Governance Checklist"]
-    S3 --> S4["4. Log Findings &<br/>Mandatory Mitigations<br/>in Decision Record (Ch. 9)"]
+```text
+Raw Internal / External Source
+        │
+        ▼
+[Gate 1: Provenance & Lineage] ──► Named Owner + Governed Definition + Version/Date
+        │
+        ▼
+[Gate 2: Signal Quality & Freshness] ──► Completeness + Bias Check + Staleness Threshold
+        │
+        ▼
+[Gate 3: Confidentiality & Access] ──► 4-Tier Classification + Pre-Retrieval ACL + Cross-Border Route
+        │
+        ▼
+Approved for Layer 2 (Deterministic Engines & Grounded RAG)
 ```
 
-### 5.1 The 15-Question AI-IDSS Red-Team Checklist
+---
 
-**A. Epistemic & Data Integrity (Ch. 2 & Ch. 4)**
-1. Which headline numbers are verified `Fact` from audited sources vs. management `Assumption` or LLM `Inference`?
-2. What is the oldest data timestamp feeding this memo—could any key macro, FX, or working-capital feed be silently stale?
-3. Did RAG retrieval inspect the *final signed* contract/audited footnotes, or could a superseded draft or untrusted external document be contaminating the index?
+## 2. Institutional Data Quality & Lineage *(BCBS 239 Baseline)*
 
-**B. Technical & Model Resilience (Ch. 3 & Ch. 10)**
-4. Were all valuation, WACC/$\lambda$, DSCR, and return calculations executed deterministically in Layer 2 (zero LLM math)?
-5. Does the model rely on historical backtests drawn exclusively from a single benign macro regime?
-6. Are multiple "Green" indicators actually redundant proxies for the same underlying factor (`E-CH10-01`)?
+The global gold standard for financial risk data is the Basel Committee on Banking Supervision's **BCBS 239** (*Principles for Effective Risk Data Aggregation and Risk Reporting*, 2013). While formally directed at systemically important banks (G-SIBs/D-SIBs), its core principles give regional investment offices a battle-tested governance blueprint for Layer 1:
 
-**C. Macro, Micro & Core Business Break-Points (Ch. 5–7)**
-7. If local currency depreciates 15% and rates rise 200 bps simultaneously, where does **DSCR break below 1.0x**?
-8. Is Country Risk Premium scaled by company-specific operational exposure ($\lambda$) and currency-consistent with cash flows?
-9. Does Terminal Value respect Damodaran's reinvestment constraint ($\text{RR} = g / \text{ROIC}$), or is perpetual growth fabricated?
-10. If input costs jump, how many quarters of margin compression occur before buyer power allows price pass-through (Porter Five Forces)?
-11. How does this asset correlate with existing portfolio holdings during a regional bear market (Longin & Solnik)?
+- **Governed Definitions & Ownership (Principles 1–2):** Every Critical Data Element (e.g., *Net Debt*, *Consolidated EBITDA*, *Country Exposure*) must have **one named owner and one versioned definition**—preventing three regional teams from feeding three conflicting definitions of "exposure" into the same AI-IDSS.
+- **Accuracy, Integrity & Lineage (Principle 3):** Source-to-report lineage must be queryable as data, including manual adjustments, so an advisor or supervisor can trace every figure back to its origin.
+- **Completeness (Principle 4):** All material risk exposures across legal entities and geographies must be captured—no silent blind spots in joint ventures or offshore SPVs.
+- **Timeliness Under Normal & Stress Conditions (Principle 5):** Freshness thresholds are not static. Monthly lag may be acceptable for steady-state private equity monitoring, whereas liquidity, FX, and counterparty exposures require **intraday or rapid-stress refresh** during market dislocations.
+- **Third-Party Parity (§19):** BCBS 239 explicitly applies to **processes outsourced to third parties**—matching Asian supervisory expectations (OJK 2025, MAS FEAT, HKMA ART 2026) that vendor data or cloud AI never dilutes institutional accountability.
 
-**D. Governance, Bias & Reversibility (Ch. 8–9)**
-12. What is the single strongest argument for **passing** on this deal (or **exiting** this holding) today?
-13. Did we form independent human risk judgments *before* anchoring on the AI recommendation?
-14. What undisclosed off-model risk (related-party governance, regulatory cap, promoter integrity), **second-order feedback loop** (Ch. 5/7), or **strategic counterparty/rival reaction** (Ch. 5–7) could invalidate the thesis?
-15. Are our *"What Would Change Our Mind"* kill triggers, **VoI triage verdict**, probabilistic forecast band, and named Accountable (`A`) owner logged in the Decision Record?
+### 2.1 W3C PROV-DM Provenance, Scoped Entity Ontology & Reference-Class Store
+To operationalize BCBS 239 lineage across unstructured deal rooms and Layer 2 engines (`E-CH04-05`), Layer 1 implements three lightweight knowledge-engineering structures:
+
+1. **W3C PROV-DM Provenance Graph (2013):** Every derived metric or memo claim records three linked primitives—**Entity** (source filing, contract version, or computed table), **Activity** (extraction, FX conversion, Layer 2 stress run), and **Agent** (specific pipeline version, analyst, or named reviewer). Supervisors and auditors can trace any boardroom figure back to its exact origin in one query.
+2. **Scoped Asian Corporate/SPV/Guarantor Ontology (Gruber, 1993):** Directly remedies Signal Trap #4 (*Unreconciled Entity Drift*) across regional conglomerates by maintaining canonical entity IDs and directed relationships (`Parent → Operating Sub → Offshore SPV → Guarantor → Related Party → Facility Covenant`). Both the relational store and Layer 1–2 GraphRAG (Ch. 9) inherit identical pre-retrieval ACLs.
+3. **Governed Reference-Class Store:** Maintains anonymized historical base-rate tables (e.g., actual vs. underwriting capex overruns, exit-multiple dispersion, and default recovery rates by sector/country) so Layer 2 can automatically supply an objective **Outside View** during underwriting (Ch. 4) without leaking deal-level MNPI.
 
 ---
 
-## 6. Composite Illustrative Scenario: A Premortem Saves a Regional Expansion
+## 3. Four Signal Distortion Traps in Investment Datasets
 
-> **Label:** *Composite Illustrative Scenario* (synthetic walkthrough demonstrating premortem red-teaming).
+Even cleanly formatted databases silently corrupt AI-IDSS recommendations through four recurring traps:
 
-An investment team proposes backing a regional consumer-fintech expansion across two ASEAN markets. Historical delinquency models trained on a 4-year post-pandemic credit boom forecast a clean **3.2% default rate (Illustrative)**, and the AI memo recommends approval.
-- **Premortem Challenge (`E-CH10-02`):** The Advisor convenes a 30-minute red-team session assuming *"24 months from now, this portfolio lost 40% of its equity."*
-- **Three Hidden Cracks Surfaced:**
-  1. **Regime Shift Blindness:** The credit-scoring model had never observed a high-inflation / rising-rate tightening cycle (`E-CH10-03`).
-  2. **Redundant Signals:** Four "independent" approval metrics were all proxies for recent urban wage growth (`E-CH10-01`).
-  3. **Omission Error:** The AI stayed green because draft local regulatory caps on consumer-lending APRs were not yet wired into Layer 1.
-- **Outcome:** Instead of rejecting the sector blindly, the IC approves a **capped pilot tranche (30% of original ticket)** gated on a 6-month vintage delinquency audit and formal regulatory-cap clearance.
-
----
-
-## 7. Trade-Offs, Failure Modes & The Strong Counterargument
-
-### 7.1 Core Trade-Offs
-- **Adversarial Rigor vs. Team Cohesion:** Red-teaming can feel politically abrasive if deal teams interpret challenges as personal attacks; institutionalizing it as a **mandatory, non-personal protocol** on all Tier 3 deals removes personal friction.
-- **Red-Team Scope vs. Speed:** Running a full 15-point premortem on trivial operational updates wastes bandwidth; restrict full red-team sessions to Tier 3 material/irreversible decisions (Ch. 9).
-
-### 7.2 High-Frequency Failure Modes
-1. **Theater Red-Teaming:** Testing only mild, comfortable scenarios guaranteed to pass while avoiding the true thesis-killer.
-2. **Post-Hoc Rationalization:** Dismissing past red-team misses as "unpredictable bad luck" without updating Layer 1 feeds or Layer 2 stress rules.
-3. **Sponsor-Led Red-Teaming:** Asking the deal champion to red-team their own favorite transaction (violating SR 11-7 independence, Ch. 9).
-
-### 7.3 The Strong Counterargument: "Red-Teaming Breeds Cynicism and Paralysis"
-Growth-oriented partners sometimes argue: *"If you always imagine failure first, committees become overly defensive, kill every bold regional opportunity, and underperform competitors."*
-
-**Our Response (`Judgment`):** The goal of red-teaming is **not** to say "no" to every risk—it is to ensure you **only take risks you consciously understand and are paid for**. A deal that survives a rigorous premortem actually earns *higher* IC conviction and cleaner protective covenants than a deal waved through on unchallenged optimism.
+| Signal Trap | Mechanism (How It Corrupts Output) | Concrete Detection Control |
+|---|---|---|
+| **1. Silent Staleness** | A pipeline breaks quietly; the AI-IDSS continues generating crisp memos using last quarter's FX rates, macro figures, or borrower financials. | Attach mandatory `as_of_timestamp` and `max_age_threshold` metadata to every feed; auto-flag stale inputs in Layer 3 briefs. |
+| **2. Survivorship Bias** | Historical benchmarks or credit databases exclude failed companies, defaulted funds, or delisted issuers—systematically inflating expected returns and understating downside tail risk. | Require every historical dataset ingested into Layer 2 to declare whether exited/defaulted entities are retained (*point-in-time* vs. *survivor-only*). |
+| **3. Non-Random Missingness** | Distressed portfolio companies or private borrowers report late or omit sensitive footnotes—making "average" portfolio health look artificially strong. | Track missing-field rates explicitly; treat unreported covenant metrics as `Unknown` / amber risk flag, never zero or imputed average. |
+| **4. Unreconciled Entity / Definition Drift** | Subsidiary names, local accounting standards (PSAK, IFRS, J-GAAP), or currency units differ across Asian markets, causing double-counting or missed concentration risk. | Maintain reconciled entity master IDs and explicit accounting-standard + currency tags before cross-border aggregation. |
 
 ---
 
-## 8. Advisor Action Protocol: 6-Step Red-Team Execution
+## 4. Confidentiality Classification & Asia Cross-Border AI Routing
 
-1. **Gate by Materiality:** Mandate full red-team premortems for all Tier 3 capital commitments, restructurings, and major model launches; exempt trivial Tier 1 updates.
-2. **Enforce Challenger Independence:** Appoint a red-team lead outside the deal sponsor's reporting line (Ch. 9).
-3. **Collect Blind First-Pass Views:** Have IC reviewers note key risks *before* seeing the AI recommendation to curb anchoring (`E-CH10-01`).
-4. **Run the 20-Minute Premortem:** Frame the session as *"assume this failed in 24 months—write down why"* (`E-CH10-02`).
-5. **Audit All 15 Checklist Items:** Verify technical drift/regime boundaries, macro/micro break-points, and off-model governance risks.
-6. **Close the Loop in Decision Records:** Log red-team findings, required mitigations, and kill triggers directly into the Ch. 9 Decision Record.
+Under **OWASP `LLM02:2025` (*Sensitive Information Disclosure*)**, instructing an LLM via system prompt *"do not leak confidential data"* is unreliable because prompt controls can be bypassed. Governance must begin with a **4-Tier Data Classification Matrix** enforced at the infrastructure routing layer:
+
+| Tier | Examples | Permitted AI Routing | Mandatory Controls |
+|---|---|---|---|
+| **Tier 1 — Public** | Published filings, central-bank releases, public news | Approved cloud or internal LLMs | Standard provenance & date tagging |
+| **Tier 2 — Internal** | Non-sensitive SOPs, general market research, internal training decks | Enterprise-contracted AI (zero-data-retention / no-training SLA) | Authentication + standard audit logs |
+| **Tier 3 — Deal-Confidential** | Term sheets, due-diligence memos, IC decks, proprietary valuations | Private VPC / enterprise zero-retention endpoint + strict deal-team ACLs | Pre-retrieval ACLs, watermarking, immutable access logs |
+| **Tier 4 — Restricted (MNPI & PII)** | Material Non-Public Information (live M&A), guarantor/client PII, KYC records | **Restricted VPC / approved local jurisdiction only**; PII redacted/tokenized before external API calls | Pre-retrieval ACLs, PII scrubbing, legal/compliance cross-border sign-off |
+
+### Asia Cross-Border Privacy Reality *(Non-Legal Governance Reference)*
+Routing raw deal documents containing client, director, or guarantor PII to an offshore LLM API is a **cross-border personal data transfer**. Across Asia, statutory transfer rules vary sharply:
+- **Indonesia (`UU No. 27/2022` — UU PDP, GR 71/2019, implementing GR 33/2026 & OJK/BI rules):** Cross-border transfer of personal data requires either destination-country legal equivalence, adequate binding contractual safeguards, or explicit data-subject consent—alongside sectoral financial reporting/supervisory requirements.
+- **Regional Diversity:** Singapore (PDPA), Hong Kong (PDPO), Japan (APPI), South Korea (PIPA), and China (PIPL/DSL) each enforce distinct transfer, consent, and localization thresholds.
+- **Advisor Rule:** Never let engineering connect a Tier 4 (PII/MNPI) repository to an offshore model endpoint without (1) automated PII redaction/tokenization at the boundary, or (2) formal local legal/compliance clearance confirming lawful transfer basis.
+- **Closing the Shadow AI Backdoor:** Ironclad Layer 1 vault controls fail if analysts copy Tier 3–4 deal PDFs into personal consumer chatbots. Pair technical Data Loss Prevention (DLP) egress controls with a fast, approved enterprise AI workspace—and maintain a live AI inventory covering shadow tools (consistent with Japan METI/MIC v1.2, 2026).
 
 ---
 
-## 9. Evidence Boundaries, Open Unknowns & Cross-References
+## 5. Securing RAG & Vector Databases *(Why Self-Hosting Alone Fails)*
 
-### Open Unknowns (*And How Your Office Can Know Them*)
-- **Empirical Loss-Avoidance ROI of Red-Teaming in Your Specific Portfolio (`Unknown`):** Controlled studies show ~30% higher risk-cause identification (`E-CH10-02`), but exact dollar savings vary by mandate. *How to know it:* track pre-identified red-team risks against realized 12–24 month portfolio outcomes in Decision Records (Ch. 11).
-- **Timing of Novel Geopolitical or Regulatory Shocks (`Unknown`):** Unprecedented shocks cannot be predicted from historical data. *How to know it:* test *portfolio survivability* and liquidity buffers rather than chasing point probabilities.
+A common executive misconception is: *"If we self-host the LLM inside our own cloud VPC, our data is safe."* **False.** Self-hosting stops data from leaving to an external model provider, but it does **zero** to stop **internal horizontal privilege escalation**—where an analyst outside a restricted M&A deal team queries the RAG assistant and receives confidential deal valuations pulled from an unpartitioned vector database.
 
-### Cross-References
-- **Upstream Foundations:** [Chapter 1 — Automation Bias](/chapters/chapter-01/) | [Chapter 2 — Epistemic Discipline](/chapters/chapter-02/) | [Chapter 5 — Macro-Micro Shocks](/chapters/chapter-05/) | [Chapter 9 — HITL & Decision Accountability](/chapters/chapter-09/)
-- **Evidence Log:** [Chapter 10 Evidence Review](/research/chapter-10-evidence)
-- **Next in Learning Path (Final Chapter):** [Chapter 11 — The 90-Day Roadmap, Evaluation & Maintenance](/chapters/chapter-11/)
+To mitigate **OWASP `LLM02:2025`** and **`LLM08:2025` (*Vector and Embedding Weaknesses*)**, Layer 1–2 RAG pipelines must enforce five technical controls:
+
+1. **Pre-Retrieval Document-Level ACL Filtering:** Every text chunk inherits the exact access-control list (ACL) of its source document and is filtered **before** vector similarity ranking—never *post-filtering* alone (post-filtering collapses recall when top-*k* hits belong to restricted docs and risks leaking document existence via timing or count differences).
+2. **Identical Filtering Across Hybrid & Cache Paths:** Enforce the exact same user/group ACL predicate across vector search, keyword search (BM25), rerankers, and **semantic caches** (an un-scoped cache can serve a Regional Director's confidential answer to a junior user asking a similar question).
+3. **Timely Permission Revocation Sync:** When a staff member leaves a deal team or resigns, cached ACL metadata in the vector store must update via webhooks/change-data-capture (CDC) or live Identity Provider / ReBAC checks—not weekly batch jobs.
+4. **Encrypt & Govern Embeddings Like Source Text:** Research on embedding inversion (*Vec2Text*) shows dense vectors can leak substantial portions of original text. Encrypt vector stores at rest, restrict raw vector-read APIs, and include vector chunks in legal deletion/retention workflows.
+5. **Immutable Retrieval Audit Logs:** Log *who* queried, *which document IDs/versions* were retrieved, and *when*—essential for OJK, MAS, HKMA, and internal audit examinations.
+
+---
+
+## 6. Illustrative Scenario: Flat RAG Leak vs. Governed Deal Vault
+
+> *Note: Composite Asia regional scenario for illustrating Layer 1 governance mechanics, not an empirical incident report.*
+
+A regional investment firm deploys a self-hosted RAG assistant across its SharePoint folders using one shared service account:
+- **Failure Path (Flat Index):** An analyst in the public-equities desk asks: *"Summarize our current exposure and valuation multiples for Southeast Asian cold-chain logistics."* Because the vector index dropped SharePoint folder ACLs, the assistant retrieves chunks from a restricted *Project Glacier* M&A folder (MNPI) alongside public reports—triggering an immediate compliance breach.
+- **Governed Path (3-Gate Layer 1):** *Project Glacier* is tagged `Tier 4 (MNPI)` with deal-team-only ACLs enforced pre-retrieval across both BM25 and vector indexes. The public-equities analyst's query returns *only* Tier 1–2 permitted research, logs the retrieval audit trail, and never reveals that *Project Glacier* exists.
+
+---
+
+## 7. Trade-offs, Failure Modes & Strong Counterargument
+
+### Key Trade-offs
+- **Onboarding Friction vs. Breach Prevention:** Enforcing metadata schemas, lineage registration, and pre-retrieval ACLs slows adding new data sources from hours to days—yet prevents catastrophic MNPI leaks and silent data-staleness errors.
+- **PII Redaction vs. Contextual Fidelity:** Scrubbing names at ingestion permanently reduces privacy risk, but in KYC or sponsor due diligence authorized teams need exact entity names; in those cases, enforce strict Tier 4 ACLs internally and redact only at external API boundaries.
+
+### Strong Counterargument & Boundary Condition: *Governance Bottleneck on Public Research*
+- **Counterargument:** *"If analysts must file BCBS 239 lineage tickets and legal transfer reviews just to test a new public macroeconomic API or scrape regional trade news, our intelligence team will move slower than competitors."*
+- **Boundary Resolution:** Split your environment cleanly into two zones:
+  - **Zone A — Public Research Sandbox (Tier 1 Only):** Fast self-service ingestion of verified public feeds with automated `as_of_timestamp` tagging and zero access to internal/deal data.
+  - **Zone B — Governed Production & Deal Vault (Tiers 2–4):** Mandatory 3-Gate controls, BCBS 239 definitions, pre-retrieval ACLs, and cross-border compliance gates.
+
+---
+
+## 8. Advisor Action Protocol: The 8-Point Data Readiness Checklist
+
+Require engineering and data owners to sign off on all eight items before approving a new data connector into the production AI-IDSS:
+
+1. **Named Data Owner:** Is a specific business/data owner accountable for accuracy and definitions?
+2. **Governed Definition:** Do key financial/risk fields match the organization's versioned dictionary?
+3. **Lineage Recorded:** Can every aggregated figure be traced back to source system, version, and manual adjustments?
+4. **Freshness SLA:** Are `as_of_timestamp` and normal vs. stress staleness thresholds automated and visible to users?
+5. **Bias & Missingness Declared:** Are survivorship-bias status and missing-field rates explicitly documented?
+6. **4-Tier Classification & DLP:** Is the source tagged (Tier 1–4), and are Tier 3–4 PII/MNPI items blocked—both via API routing and endpoint DLP—from ungoverned consumer or unauthorized offshore endpoints?
+7. **Pre-Retrieval ACL & Cache Scope:** Are source ACLs enforced pre-retrieval across vector, BM25, and semantic-cache paths with timely revocation sync?
+8. **Audit & Deletion Parity:** Are retrieval logs immutable and vector chunks wired into retention/deletion schedules?
+
+---
+
+## 9. Evidence Boundaries, Unknowns & Cross-References
+
+- **What this chapter establishes:**
+  - The 3-Gate Layer 1 Data Governance model anchored in BCBS 239 (2013) principles for lineage, accuracy, completeness, and stress timeliness.
+  - Authoritative RAG/LLM security controls under OWASP `LLM02:2025` and `LLM08:2025` (pre-retrieval ACLs, cache scoping, revocation sync, embedding encryption).
+  - Structural mechanics of Asia cross-border personal data transfer gates (anchored in Indonesia UU PDP No. 27/2022 and regional diversity).
+- **Evidence boundaries:**
+  - BCBS 239 is formally a banking prudential standard; non-bank capital allocators adopt it proportionally.
+  - Cross-border privacy guidance here is an architectural governance reference, not formal legal advice.
+- **Explicit Unknowns & How to Know Them:**
+  - *Whether dense vector embeddings legally constitute personal data under every Asian privacy regulator's enforcement practice:* **Unknown / Evolving**. **How your office should handle it:** treat embeddings generated from Tier 4 PII as PII (encrypt, enforce ACLs, honor deletion requests) and review quarterly with regional legal counsel.
+- **Cross-references:**
+  - **Previous Chapter:** [Chapter 9 — Anatomy of an AI-IDSS](/chapters/chapter-09/)
+  - **Next in Learning Path:** [Chapter 3 — Country Macroeconomics, Sector Microeconomics & AI-IDSS Signal Transmission](/chapters/chapter-03/)
+  - **Governance & Audit Logs:** [Chapter 11 — Human-in-the-Loop & Decision Accountability](/chapters/chapter-11/)
+  - **Primary Evidence Logs:** [Chapter 4 Evidence Review](/research/chapter-04-evidence) | [International & Asia AI Governance Landscape](/research/regulatory-and-standards-landscape)

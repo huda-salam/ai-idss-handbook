@@ -1,5 +1,6 @@
 # Evidence Review — Chapter 1: Decision Science, Automation Bias & AI Risk Foundations
 
+> **ADR 0004 Chapter Mapping:** Backs **Chapter 1** (Part I — *CORE*; unchanged from Legacy Ch. 1). Preserved filename & `E-CH01-xx` IDs per ADR 0004.
 > **Status:** Verified primary-source evidence log for Chapter 1 (December 2026).  
 > **Scope:** Conceptual foundations of Decision Support Systems (DSS), human-automation interaction (complacency & automation bias), and generative AI risk profiles.
 

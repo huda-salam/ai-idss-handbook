@@ -4,6 +4,8 @@ Welcome to the **AI-IDSS Handbook** (*AI-IDSS Strategy & Intelligence Advisor fo
 
 This guide routes you directly to the right starting point based on your role and immediate need. For the book's governing strategic identity and scope, read [`foundation/ai-idss-strategic-north-star.md`](foundation/ai-idss-strategic-north-star.md).
 
+> **Architecture & Release Note:** The canonical repository now uses the approved **[ADR 0004](decisions/0004-executive-first-12-chapter-architecture.md) Executive-First 12-Chapter / 5-Part Architecture** *(migrated in Task 16; Chapter 8 W5H1 is a structural skeleton pending Task 17 authoring)*. The latest formally cut release record remains **[Release v2.0](releases/release-v2.0.md)** *(11-chapter baseline)*.
+
 ---
 
 ## 1. If You Want to Understand What AI-IDSS Is
@@ -26,10 +28,10 @@ Start here if you need fast executive synthesis, clear decision framing, anti-ad
    - [Pocket Card 2: 1-Page Executive Brief Template](playbook/one-page-executive-brief.md)
    - [Pocket Card 4: Strategic Framing, VoI & Bayesian Calibration](playbook/framing-voi-bayesian-card.md)
 2. **High-Leverage Executive Chapters:**
-   - [Chapter 8: Decision Memos & Early Warning Systems](chapters/chapter-08/index.md) — Pull-mode decision memos and push-mode early warning discipline
-   - [Chapter 9: Human-in-the-Loop & Decision Accountability](chapters/chapter-09/index.md) — Non-transferable human ownership (`A`), RACI, overrides, and Decision Records
-   - [Chapter 10: Red-Teaming, Failure Modes & Cognitive Bias](chapters/chapter-10/index.md) — Premortems, regime shifts, and bias defenses
-3. **Commissioning a Capability Without Coding It:** See the **W5H1 Solution Translation Framework** in [`foundation/ai-idss-strategic-north-star.md`](foundation/ai-idss-strategic-north-star.md) (§4) to specify what you need for IT or vendors.
+   - [Chapter 6: Decision Memos & Early Warning Systems](chapters/chapter-06/index.md) — Pull-mode decision memos and push-mode early warning discipline
+   - [Chapter 7: Red-Teaming, Failure Modes & Cognitive Bias](chapters/chapter-07/index.md) — Premortems, regime shifts, and bias defenses
+   - [Chapter 11: Human-in-the-Loop & Decision Accountability](chapters/chapter-11/index.md) — Non-transferable human ownership (`A`), RACI, overrides, and Decision Records
+3. **Commissioning a Capability Without Coding It:** See [Chapter 8: Translating Advisory Needs into Solution Briefs (W5H1 Skeleton)](chapters/chapter-08/index.md) and the adopted **W5H1 Solution Translation Framework** in [`foundation/ai-idss-strategic-north-star.md`](foundation/ai-idss-strategic-north-star.md) (§4) to specify what you need for IT or vendors.
 
 ---
 
@@ -38,14 +40,15 @@ Start here if you need fast executive synthesis, clear decision framing, anti-ad
 Start here if you act as the strategic and epistemic bridge between Regional Leadership / Investment Committees and Analysts, Risk, Legal, or IT teams:
 
 1. **Master the Core Advisory & Economic Spine:**
-   - **Framing & Truth Discipline:** [Chapter 1](chapters/chapter-01/index.md) & [Chapter 2](chapters/chapter-02/index.md)
-   - **Macro-Micro & Investment Core:** [Chapter 5 (Country Macro & Sector Micro)](chapters/chapter-05/index.md) → [Chapter 6 (Pre-Investment Underwriting)](chapters/chapter-06/index.md) → [Chapter 7 (Post-Investment Portfolio, Restructuring & Exit)](chapters/chapter-07/index.md)
-   - **Advisory Delivery & Resilience:** [Chapter 8 (Memos & EWS)](chapters/chapter-08/index.md) → [Chapter 9 (HITL & Accountability)](chapters/chapter-09/index.md) → [Chapter 10 (Red-Teaming)](chapters/chapter-10/index.md) → [Chapter 11 (90-Day Roadmap & Evaluation)](chapters/chapter-11/index.md)
-2. **Evaluate Technical & Data Proposals (ENABLER Chapters):**
-   - [Chapter 3: Anatomy of an AI-IDSS](chapters/chapter-03/index.md) — 10-Question Technical Architecture Audit
-   - [Chapter 4: Data Governance, Signal Quality & Security](chapters/chapter-04/index.md) — 8-Point Data Readiness Checklist
-3. **Translate Needs into Solution Briefs:** Use the **W5H1 Solution Brief** template and 3-tier requirement separation (*Business / Functional / Technical*) in [`foundation/ai-idss-strategic-north-star.md`](foundation/ai-idss-strategic-north-star.md) (§4).
-4. **Daily Field Tools:** Keep [Executive Pocket Playbook (v2.0)](playbook/index.md) (including [Pocket Card 3: Anti-Hallucination Prompting Cheatsheet](playbook/anti-hallucination-prompt-cheatsheet.md)) on hand before every committee session.
+   - **Part I — Framing & Truth Discipline:** [Chapter 1](chapters/chapter-01/index.md) & [Chapter 2](chapters/chapter-02/index.md)
+   - **Part II — Strategic & Investment Intelligence (Core Business First):** [Chapter 3 (Country Macro & Sector Micro)](chapters/chapter-03/index.md) → [Chapter 4 (Pre-Investment Underwriting)](chapters/chapter-04/index.md) → [Chapter 5 (Post-Investment Portfolio, Restructuring & Exit)](chapters/chapter-05/index.md)
+   - **Part III — Intelligent Advisory & Resilience:** [Chapter 6 (Memos & EWS)](chapters/chapter-06/index.md) → [Chapter 7 (Red-Teaming & Bias)](chapters/chapter-07/index.md)
+   - **Part V — Governance & Rollout:** [Chapter 11 (HITL & Accountability)](chapters/chapter-11/index.md) → [Chapter 12 (90-Day Roadmap & Evaluation)](chapters/chapter-12/index.md)
+2. **Translate Needs into Solution Briefs & Evaluate Technical Proposals (Part IV):**
+   - [Chapter 8: Translating Advisory Needs into Solution Briefs — W5H1 Framework (Skeleton)](chapters/chapter-08/index.md) *(full authoring in Task 17; baseline in [Strategic North Star §4](foundation/ai-idss-strategic-north-star.md))*
+   - [Chapter 9: Anatomy of an AI-IDSS *(ENABLER)*](chapters/chapter-09/index.md) — 10-Question Technical Architecture Audit
+   - [Chapter 10: Data Governance, Signal Quality & Security *(ENABLER)*](chapters/chapter-10/index.md) — 8-Point Data Readiness Checklist
+3. **Daily Field Tools:** Keep [Executive Pocket Playbook (v2.0)](playbook/index.md) (including [Pocket Card 3: Anti-Hallucination Prompting Cheatsheet](playbook/anti-hallucination-prompt-cheatsheet.md)) on hand before every committee session.
 
 ---
 
@@ -54,7 +57,7 @@ Start here if you act as the strategic and epistemic bridge between Regional Lea
 This handbook is written primarily for executive decision-makers, **not** as a software implementation manual. However, when the Investment Director or Strategy Advisor commissions a tool via a **W5H1 Solution Brief**, supporting technical handover and acceptance references are indexed cleanly outside the primary book narrative:
 
 - **Start Here:** [`references/technical-reference-index.md`](references/technical-reference-index.md) — **Supporting Technical Reference / IT-Vendor Handover Index**
-- **Conceptual Alignment (ENABLER):** Read [Chapter 3](chapters/chapter-03/index.md) (3-layer separation & zero-LLM-arithmetic boundary), [Chapter 4](chapters/chapter-04/index.md) (4-tier confidentiality & pre-retrieval access control), and [Chapter 9](chapters/chapter-09/index.md) (HITL gates & Decision Records) so technical proposals match executive governance expectations.
+- **Conceptual Alignment (ENABLER):** Read [Chapter 9](chapters/chapter-09/index.md) (3-layer separation & zero-LLM-arithmetic boundary), [Chapter 10](chapters/chapter-10/index.md) (4-tier confidentiality & pre-retrieval access control), and [Chapter 11](chapters/chapter-11/index.md) (HITL gates & Decision Records) so technical proposals match executive governance expectations.
 - **Important Boundary:** All firm-specific policies, thresholds, SLAs, legal clearances, and NDA permissions (`OD-01`–`OD-07`) require explicit sponsor and legal sign-off before technical implementation.
 
 ---
@@ -66,7 +69,7 @@ This repository operates on **Book OS** editorial, epistemic, and quality-gate s
 1. **Read the Strategic & Editorial Anchors First:**
    - [`foundation/ai-idss-strategic-north-star.md`](foundation/ai-idss-strategic-north-star.md) — Identity, 7 capability domains, W5H1, and `CORE / ENABLER / HANDOVER` rules
    - [`foundation/book-foundation.md`](foundation/book-foundation.md) & [`foundation/architecture.md`](foundation/architecture.md) — Canonical ownership and terminology
-   - [`reviews/task-12-editorial-alignment-audit.md`](reviews/task-12-editorial-alignment-audit.md) — Current editorial alignment status and roadmap *(note: proposed 12-chapter architecture remains a recommendation pending explicit author approval)*
+   - [`decisions/0004-executive-first-12-chapter-architecture.md`](decisions/0004-executive-first-12-chapter-architecture.md) & [`reviews/task-15-chapter-migration-map.md`](reviews/task-15-chapter-migration-map.md) — Approved ADR 0004 12-chapter architecture and legacy-to-target crosswalk *(structurally migrated in Task 16; Ch. 8 W5H1 full authoring queued for Task 17)*
 2. **Follow Repository & Evidence Workflows:**
    - [`workflow/repository-contribution-guide.md`](workflow/repository-contribution-guide.md)
    - [`workflow/research-and-evidence.md`](workflow/research-and-evidence.md)

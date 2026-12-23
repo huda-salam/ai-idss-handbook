@@ -1,67 +1,71 @@
-# Chapter Brief — Chapter 9: Human-in-the-Loop & Decision Accountability
+# Chapter Brief — Chapter 9: Anatomy of an AI-IDSS
 
 ## Identity
 
-- **Chapter:** 9 (Part IV — Executive Operations & Governance; formerly Ch. 6 per ADR 0002)
-- **Purpose:** Define clear authority boundaries between AI-IDSS and human leaders via *HITL Gates*, *Decision Rights* (RACI), override protocols, and auditable *Decision Records*.
-- **Reader capability improved:** Design accountability mechanisms ensuring every material capital decision has a named human owner, evidence trail, and logged override rationale.
-- **Primary question:** Where must human control gates sit inside an AI-IDSS workflow, and how should approvals or overrides be documented?
-- **Related questions:** What distinguishes effective HITL from rubber-stamping? What belongs inside a Decision Record?
+- **Chapter:** 9 (Part IV — Translating Advisory Needs into Solutions (W5H1 & Technical Enablers) | Class: **ENABLER**; migrated from Legacy Ch. 3 per ADR 0004)
+- **Purpose:** Give advisors a vendor-agnostic, high-level technical blueprint of AI-IDSS so they can critically evaluate engineering designs and vendor proposals.
+- **Reader capability improved:** Read AI-IDSS architecture diagrams, separate retrieval from deterministic math, reasoning, and action, and run a 10-question technical architecture audit.
+- **Primary question:** How should data, deterministic scenario engines, RAG, and executive decision interfaces be layered so an AI-IDSS remains auditable and secure?
+- **Related questions:** Why must financial math run in deterministic engines rather than LLMs? What architectural guardrails prevent prompt injection and excessive agency in agentic workflows?
 
 ## Knowledge
 
 ### Canonical concepts
-- HITL Gate (Human-in-the-Loop vs. Human-on-the-Loop)
-- Decision Rights Matrix (RACI for AI-IDSS)
-- Override Protocol & Decision Record
+- AI-IDSS Layered Stack (Layer 1: Data & Evidence → Layer 2: Analytic, Deterministic & Reasoning → Layer 3: Advisory, Guardrail & Interface)
+- RAG vs. Deterministic Math vs. Reasoning vs. Action Separation
+- Scenario & Sensitivity Engine
 
 ### Claims
 | Claim | Type | Evidence required | Canonical source |
 |---|---|---|---|
-| Rubber-stamp HITL (rapid approval without evidence verification) creates an illusion of safety without lowering risk | Governance Inference | Human-factors & AI governance literature | `research/evidence/chapter-09-evidence.md` (`E-CH09-01`..`E-CH09-03`) |
-| Logging override rationale and market context at decision time is essential for portfolio learning and auditability | Governance Principle | Decision-journaling & risk-governance literature | `research/evidence/chapter-09-evidence.md` (`E-CH09-01`..`E-CH09-03`) |
+| RAG systems fail at distinct engineering points (chunking, retrieval misses, incomplete extraction FP7) and require continuous evaluation | Empirical Engineering | Multi-case RAG engineering study | `research/evidence/chapter-03-evidence.md` (E-CH03-01) |
+| Hybrid designs offloading numerical calculation to deterministic code outperform pure-LLM arithmetic on complex/large numbers | Empirical / Architectural | Program-aided LLM benchmark (PAL) | `research/evidence/chapter-03-evidence.md` (E-CH03-02) |
+| Prompt-only defenses cannot reliably stop indirect prompt injection or excessive agency; controls must live in architecture (least privilege, HITL, untrusted-input isolation) | Security Standard | OWASP Top 10 for LLM Apps v2025 & HKMA ART (2026) | `research/evidence/chapter-03-evidence.md` (E-CH03-03, E-CH03-04); `research/evidence/regulatory-and-standards-landscape.md` (E-REG-07) |
 
 ### Mechanism
-Human oversight scales with materiality and irreversibility: the higher the capital stake and the harder a decision is to unwind, the stricter the HITL gate and independent review requirement.
+Processing flows through verifiable stages: (1) governed ingestion & metadata tagging, (2) hybrid structured + semantic retrieval, (3) deterministic quantitative computation & scenario modeling, (4) evidence-grounded narrative synthesis, and (5) guardrail-checked presentation with human-in-the-loop gates for any consequential action.
 
 ### Requirements / constraints
-- Align the *Decision Record* structure with `templates/decision-record.md` in Book OS.
+- Keep architecture vendor-agnostic—no tutorials tied to one commercial LLM or vector database.
 
 ### Alternatives
-- Full automation with no human gate, or manual sign-off on every trivial signal.
+- *Pure LLM wrapper:* dumping raw PDFs into prompts with no deterministic calculation layer.
+- *Monolithic BI platform:* zero capacity for unstructured text or scenario synthesis.
 
 ### Trade-offs
-- Strict HITL gates slow execution speed, so reserve them for decisions with material risk or irreversibility.
+- Layered architectures require more upfront engineering discipline, but reduce vendor lock-in, isolate failures, and make audits defensible before Asian financial regulators.
 
 ### Failure modes
-- *Accountability vacuum:* blaming "the AI recommendation" after a bad outcome.
-- *Silent override:* ignoring system warnings without documenting why.
+- *Arithmetic hallucination:* letting LLMs compute financial ratios directly.
+- *Context pollution / FP7 incomplete extraction:* mixing outdated drafts with signed docs or dropping critical clauses.
+- *Excessive agency:* granting an LLM agent write/execution permissions without least-privilege scoping or HITL gates.
 
 ### Counterexamples
-- Low-risk public-news tagging can run under *Human-on-the-Loop* periodic sampling.
+- Low-risk, read-only internal classification or public-news tagging can safely use lightweight single-stage pipelines.
 
 ### Practical implications
-- Advisors maintain a 3-tier gate model: Tier 1 Monitored Automation, Tier 2 Advisor Review, Tier 3 Investment Committee Sign-Off.
+- Provides a 10-question Technical Architecture Audit Checklist for evaluating internal builds or vendor demos.
 
 ## Evidence boundary
-- **Established:** Governance principles and decision-rights separation.
-- **Not established:** Transaction-level legal sign-off rules (general supervisory expectations across Indonesia OJK, MAS FEAT, HKMA ART, and Japan METI/FSA are logged in `research/evidence/regulatory-and-standards-landscape.md`, while binding legal sign-off remains with local counsel).
+- **Established:** Separation-of-concerns principles, RAG engineering failure modes (Barnett et al., 2024), deterministic math offloading (Gao et al., 2023), and OWASP LLM v2025 architectural security controls.
+- **Not established:** Static rankings of commercial LLM or vector-DB vendors (*Unknown / Dynamic* — evaluate internally via quarterly golden-set benchmarks).
 
 ## Cross-references
-- **Depends on:** Ch. 1, Ch. 4, Ch. 6, Ch. 7, Ch. 8
-- **Used by:** Ch. 10, Ch. 11
-- **Related chapters:** Ch. 8 (decision memos), Ch. 10 (automation bias)
+- **Depends on:** Ch. 1, Ch. 2
+- **Used by:** Ch. 10, Ch. 3, Ch. 4, Ch. 5, Ch. 6, Ch. 11, Ch. 7, Ch. 12
+- **Related chapters:** Ch. 10 (data governance & ACLs), Ch. 3 (macro-micro signal wiring), Ch. 11 (HITL at the action layer)
 
 ## Retrieval metadata
-- **Questions:** Who owns an AI-assisted decision? How do we avoid rubber-stamp HITL? What goes into a Decision Record?
-- **Concepts:** HITL Gate, Decision Rights (RACI), Override Protocol, Decision Record
-- **Cases:** Documenting a Regional Director's override of an AI risk flag
-- **Red flags:** Missing named human decision owner
+- **Questions:** What does a healthy AI-IDSS architecture look like? How do RAG, deterministic math, and reasoning differ? What is excessive agency in AI agents?
+- **Concepts:** Layered Stack, RAG vs Reasoning vs Action, Scenario Engine, Excessive Agency, Indirect Prompt Injection
+- **Cases:** Technical audit of a vendor AI-IDSS proposal
+- **Red flags:** Black-box demos lacking source traceability, LLMs doing financial math, agents with broad write permissions
 
 ## v2.0 Additions (ADR 0003)
 
-- **Official Federal Reserve SR 11-7 Reference:** Replaces third-party mirror (`REF-04`) with the official `federalreserve.gov` URL.
-- **Calibrated Decision Record & Override Value-Add:** Adds structured *Probabilistic Forecast Band*, *Reference Class Benchmark*, *W3C PROV-DM Lineage ID*, and *Outcome Resolution / Brier Score* fields (Brier, 1950; Mellers et al., 2015) plus quarterly tracking of whether human overrides added or destroyed value relative to Layer 2 baselines.
+- **3-Layer Stack × 6 Advisory Functions Matrix:** Preserves the canonical 3-layer execution stack while explicitly mapping *(A) Strategic Intelligence, (B) Investment Intelligence, (C) Decision Science, (D) Knowledge & Evidence, (E) AI Reasoning & Orchestration,* and *(F) Governance & Human Oversight*.
+- **Deterministic Decision-Science Engine (Layer 2):** Adds Tornado/global sensitivity analysis (Borgonovo & Plischke, 2016), VoI Decision-Flip calculation, and banded Bayesian updating inside deterministic Layer 2 code.
+- **Hybrid Entity Knowledge Graph (GraphRAG) & Orchestrator Contract:** Introduces scoped entity graphs (Gruber, 1993; Edge et al., 2024) for multi-hop corporate/SPV/guarantor queries alongside a typed JSON state-machine orchestrator and automated citation-verification gate.
 
 ## Chapter gate
 - [x] Purpose is clear

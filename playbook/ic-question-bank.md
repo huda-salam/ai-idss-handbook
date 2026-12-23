@@ -1,6 +1,6 @@
 # Pocket Card 1: IC & Due Diligence Question Bank
 
-> **Use Case:** 2–3 minute pre-meeting scan before an Investment Committee vote, underwriting challenge, or quarterly portfolio review | **Backbone:** Ch. 5, Ch. 6, Ch. 7, Ch. 9, Ch. 10
+> **Use Case:** 2–3 minute pre-meeting scan before an Investment Committee vote, underwriting challenge, or quarterly portfolio review | **Backbone:** Ch. 3, Ch. 4, Ch. 5, Ch. 11, Ch. 7
 
 ---
 
@@ -10,7 +10,7 @@ Pick **3 to 5 questions** matching the live decision stage—never read all 15 l
 
 ---
 
-## 1. Country Macro & FX Exposure (Chapter 5)
+## 1. Country Macro & FX Exposure (Chapter 3)
 
 | # | Sharp Question to Ask | What It Tests | Red-Flag Non-Answer |
 |---|---|---|---|
@@ -20,7 +20,7 @@ Pick **3 to 5 questions** matching the live decision stage—never read all 15 l
 
 ---
 
-## 2. Sector Micro & Pricing Power (Chapter 5)
+## 2. Sector Micro & Pricing Power (Chapter 3)
 
 | # | Sharp Question to Ask | What It Tests | Red-Flag Non-Answer |
 |---|---|---|---|
@@ -30,7 +30,7 @@ Pick **3 to 5 questions** matching the live decision stage—never read all 15 l
 
 ---
 
-## 3. Pre-Investment Underwriting & LP/GP Terms (Chapter 6)
+## 3. Pre-Investment Underwriting & LP/GP Terms (Chapter 4)
 
 | # | Sharp Question to Ask | What It Tests | Red-Flag Non-Answer |
 |---|---|---|---|
@@ -40,23 +40,23 @@ Pick **3 to 5 questions** matching the live decision stage—never read all 15 l
 
 ---
 
-## 4. Post-Investment, Credit & Exit (Chapter 7)
+## 4. Post-Investment, Credit & Exit (Chapter 5)
 
 | # | Sharp Question to Ask | What It Tests | Red-Flag Non-Answer |
 |---|---|---|---|
 | **10** | **"Why did receivables days (DSO) or payables stretch (DPO) spike this quarter—is this seasonal growth or early liquidity distress hidden behind accrual profit?"** | Working-capital early warning telemetry surfacing liquidity stress months before audited financials. | *"Revenue is on budget and EBITDA is positive, so working capital will normalize next quarter."* |
-| **11** | **"Were these covenant headroom thresholds verified directly against the *final signed* facility agreement and latest amendments, or pulled from an indexed draft?"** | RAG version-collision risk, chunk truncation, and exact legal carve-out verification (Ch. 3–4, Ch. 7). | *"Our AI data-room assistant extracted the covenant summary from the loan folder and flagged no issues."* |
+| **11** | **"Were these covenant headroom thresholds verified directly against the *final signed* facility agreement and latest amendments, or pulled from an indexed draft?"** | RAG version-collision risk, chunk truncation, and exact legal carve-out verification (Ch. 9–10, Ch. 5). | *"Our AI data-room assistant extracted the covenant summary from the loan folder and flagged no issues."* |
 | **12** | **"If Asian risk markets enter a bear regime simultaneously, how does this asset's downside correlate with our existing portfolio holdings and exit window?"** | Tail-correlation spikes during market stress per Longin & Solnik (2001) and exit-window realism. | *"Historical correlation across our portfolio countries is low, so diversification protects our exit plan."* |
 
 ---
 
-## 5. AI-IDSS Governance & Premortem (Chapters 9–10)
+## 5. AI-IDSS Governance & Premortem (Chapters 7 & 11)
 
 | # | Sharp Question to Ask | What It Tests | Red-Flag Non-Answer |
 |---|---|---|---|
 | **13** | **"Did the deal team and risk reviewers record their independent risk views *before* seeing the AI-IDSS score or summary?"** | Anchoring amplification and automation bias safeguards (Tversky & Kahneman, 1974; Parasuraman & Manzey, 2010). | *"Everyone read the AI executive brief first so we could align quickly ahead of the meeting."* |
-| **14** | **"What is the *oldest* data timestamp feeding this recommendation, and has every material figure been verified in its primary source document?"** | Silent staleness, citation laundering, and freshness SLA enforcement (Ch. 2, Ch. 4, Ch. 10). | *"The dashboard shows Green and was refreshed this morning, so all underlying feeds are current."* |
-| **15** | **"Assume 24 months from now this decision loses 40% of capital: what caused the failure, what measurable kill trigger stops the bleeding early, and who is the single named Accountable (`A`) human owner?"** | Prospective hindsight premortem per Klein (2007), pre-committed kill triggers (Ch. 8), and non-transferable `A` accountability (Ch. 9). | *"If downside hits we will form a task force; the IC collectively and the risk model own monitoring."* |
+| **14** | **"What is the *oldest* data timestamp feeding this recommendation, and has every material figure been verified in its primary source document?"** | Silent staleness, citation laundering, and freshness SLA enforcement (Ch. 2, Ch. 10, Ch. 7). | *"The dashboard shows Green and was refreshed this morning, so all underlying feeds are current."* |
+| **15** | **"Assume 24 months from now this decision loses 40% of capital: what caused the failure, what measurable kill trigger stops the bleeding early, and who is the single named Accountable (`A`) human owner?"** | Prospective hindsight premortem per Klein (2007), pre-committed kill triggers (Ch. 6), and non-transferable `A` accountability (Ch. 11). | *"If downside hits we will form a task force; the IC collectively and the risk model own monitoring."* |
 
 ---
 

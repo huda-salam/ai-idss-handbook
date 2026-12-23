@@ -1,234 +1,173 @@
-# Chapter 5: Country Macroeconomics, Sector Microeconomics & AI-IDSS Signal Transmission
+# Chapter 5: Portfolio Management, Value Creation, Restructuring & Exit (Post-Investment)
 
-> **Status:** v3.0 (v2.0 Academic Deepening — [ADR 0003](/decisions/0003-v2-academic-and-decision-science-deepening): adds PIRs, Scenario Planning Axes, Systems Dynamics Feedback Loops & Strategic Rival/Sovereign Bargaining) | **Part III:** Core Business: Macro-Micro Economics & Investment Mechanics in Asia | **Evidence Basis:** [Chapter 5 Evidence Review](/research/chapter-05-evidence)
+> **Status:** v3.0 (v2.0 Academic Deepening — [ADR 0003](/decisions/0003-v2-academic-and-decision-science-deepening): adds Explicit Altman EMS Formula & Scale Reconciliation, Prospect Theory Zombie-Asset Diagnosis, Portfolio Risk Budget/CVaR & Restructuring Bargaining) | **Part II — Strategic, Investment & Risk Intelligence** | **Class:** **CORE**
 
 ---
 
 ## 1. Executive Snapshot
 
-- **Core Question:** How do country macroeconomic shifts and sector microeconomic structures translate into investment risk—and how must an AI-IDSS ingest, parameterize, and alert on them?
-- **Core Mechanism:** Country macroeconomics govern the **external regime** (sovereign risk premiums, foreign exchange, liquidity, and monetary tightness), while sector microeconomics govern **company-level transmission** (pricing power, input-cost pass-through, and margin durability). An AI-IDSS connects both to capital decisions by wiring leading macro/micro indicators into **Layer 1 freshness feeds** (Ch. 4), **Layer 2 deterministic valuation and shock math** (Ch. 3), and **Layer 3 composite early warnings** (Ch. 8).
-- **Executive Takeaway:** An AI-IDSS that tracks lagging headline GDP or applies a flat country discount rate to every firm headquartered in an Asian market will consistently misprice risk. Advisors must enforce three rules: (1) track **multi-indicator leading signals** calibrated for noise-to-signal trade-offs and local FX regimes, (2) price country risk via **company-specific operational exposure ($\lambda$)** rather than headquarters location, and (3) separate **macro shock magnitude** from **micro pricing power**.
+- **Core Question:** How does an investment organization manage portfolio risk, create operational value, handle distress, and execute exits—and how does AI-IDSS power post-investment monitoring?
+- **Core Mechanism:** Closing a deal (Ch. 4) does not lock in returns; it merely starts the clock. Post-investment management anchors live operating telemetry (Layer 1) directly against the **original underwriting thesis** and **macro baseline** (Ch. 3), runs deterministic covenant-headroom, solvency, and cross-portfolio correlation stress tests (Layer 2), and triggers timely human intervention—whether **value-creation acceleration**, **out-of-court restructuring**, or **exit execution**—long before quarterly audited statements confirm trouble.
+- **Executive Takeaway:** Relying on lagged quarterly PDF board packs and monitoring each company in isolation guarantees late intervention. Advisors must enforce three evergreen post-investment rules: (1) track **operational cash & working-capital telemetry** monthly/weekly rather than waiting for quarterly accounting closes, (2) measure **portfolio-wide downside correlation** across shared FX, rate, and sector shocks, and (3) require **explicit thesis-invalidation and turnaround gates** to prevent zombie assets from draining capital.
 
 ::: tip Evidence Boundary
-Macro leading-indicator mechanics and noise-to-signal calibration are grounded in Kaminsky, Lizondo & Reinhart (1998, IMF Staff Papers); country risk premium (CRP) and company-level $\lambda$ valuation mechanics are grounded in Damodaran (NYU Stern); industry pricing-power structure is grounded in Porter (2008, *Harvard Business Review*). Optimal EWS threshold percentiles per Asian country and exact pass-through elasticities for unlisted private companies are explicitly flagged as `Unknown` and require local portfolio calibration.
+Post-investment value-creation pillars (financial, governance, and operational engineering) and exit-cycle dynamics are grounded in Kaplan & Strömberg (2009, *Journal of Economic Perspectives*, `E-CH07-01`); composite financial-distress scoring (Emerging Market Score / Z''-Score) is grounded in Altman (1968; 2005, *Emerging Markets Review*, `E-CH07-02`); asymmetric downside correlation in bear markets is grounded in Longin & Solnik (2001, *Journal of Finance*, `E-CH07-03`); prospect-theory loss-domain risk-seeking, portfolio risk budgeting (Markowitz vs. Black-Litterman & CVaR), and restructuring bargaining are grounded in Kahneman & Tversky (1979), Markowitz (1952), Black & Litterman (1992), Rockafellar & Uryasev (2000), Kelly (1956), and Schelling (1960) (`E-CH07-04`). Country-specific insolvency procedures and exact market exit timing are flagged as `Unknown` and require local restructuring counsel and continuous exit readiness.
 :::
 
 ---
 
-## 2. Why Macro & Micro Economics Belong Inside AI-IDSS Architecture
+## 2. The Evergreen Post-Investment Radar: What You Must Watch
 
-Parts I and II established *how to reason* (epistemic discipline) and *how the AI-IDSS stack works* (3-layer architecture and data governance). Yet an AI-IDSS with spotless RAG citations and strict access controls will still fail an Investment Committee if its underlying economic logic is naive.
+Once capital is deployed, market headlines fluctuate daily—but the **six structural vital signs** an advisor must monitor across a portfolio remain timeless:
 
-In Asian regional investment offices—where portfolios span distinct monetary regimes (from floating JPY and KRW to managed-float SGD, IDR, THB, VND, and pegged HKD) and uneven regulatory markets—investment returns are shaped by two interacting layers:
+| Post-Investment Lens | What You Must Watch (Time-Independent) | Red Flag (Early Stress Signal) | AI-IDSS Layer & Action |
+|---|---|---|---|
+| **Thesis Drift vs. Underwriting** | Actual revenue, unit margins, and capex vs. the original IC underwriting baseline (Ch. 4) | Repeated "one-time" misses on customer growth, pricing power, or unit economics | Layer 2 auto-diffs monthly actuals against frozen IC baseline; flags drift > tolerance |
+| **Working Capital & Cash Runway** | Days Sales Outstanding (DSO), Days Inventory Outstanding (DIO), Days Payables Outstanding (DPO), 13-week cash flow | Rising DSO (customers paying late) + rising DPO (stretching suppliers) while EBITDA still looks fine | Layer 1 monthly/weekly CFO feed (Ch. 10 ACLs); Layer 2 computes cash conversion cycle & weeks of runway |
+| **Covenant & Solvency Headroom** | Rolling DSCR, ICR, Net Debt / EBITDA, Emerging Market Z''-Score (non-financials), and 12–18 month refinancing walls | DSCR headroom shrinking within 15–20% of covenant breach or Z''-Score sliding into *Gray/Distress* zone | Layer 2 deterministic covenant simulator wired to Ch. 3 FX & interest-rate feeds |
+| **Value-Creation Attribution** | Contribution of operational EBITDA growth vs. debt paydown vs. multiple re-rating | Portfolio marks rising solely from peer-multiple inflation while organic cash flow stagnates | Layer 2 value-bridge decomposition separating operational engineering from market beta |
+| **Cross-Portfolio Correlation** | Shared exposure to a single Asian currency, floating benchmark rate, key supplier, or regulator | Multiple holdings breaching watchlists simultaneously during a regional risk-off shock | Layer 2 portfolio-level stress aggregation (prevents silo blindness per Longin & Solnik) |
+| **Exit Readiness & DPI Path** | Clean audit history, governance independence, customer diversification, DPI vs. RVPI ratio | Aging holding period with high unrealized RVPI, low DPI, and unresolved audit/governance gaps | Layer 3 quarterly Exit-Readiness Scorecard routed to Investment Committee |
 
-1. **Country Macroeconomics (External Regime):** Determines the baseline cost of capital, sovereign default spread, currency stability, domestic credit liquidity, and aggregate demand.
-2. **Sector Microeconomics (Transmission Filter):** Determines whether an individual company can pass macro shocks (e.g., a 10% currency depreciation or 200 bps rate hike) onto customers, or whether those shocks compress operating margins and trigger debt-covenant stress.
+---
 
-Without explicit macro-micro wiring, AI-IDSS deployments fall into **"technically sound, commercially blind"** advisory: LLMs summarize news headlines eloquently while deterministic valuation sheets remain frozen on stale macro assumptions.
+## 3. Value Creation Architecture: The Three Pillars of Active Ownership
+
+In their canonical study of active private-market ownership, **Steven N. Kaplan (University of Chicago) and Per Strömberg (Stockholm School of Economics) (2009)** (`E-CH07-01`, *Journal of Economic Perspectives*) establish that enduring post-investment value creation rests on **three distinct mechanisms**:
+
+1. **Financial Engineering:** Structuring debt and capital allocation to enforce cash discipline and reduce free-cash-flow waste—while respecting the sharp boundary where excessive debt inflexibility triggers **costly financial distress** (`E-CH07-01`).
+2. **Governance Engineering:** Active board oversight, concentrated accountability, rapid CEO/CFO intervention when execution lags, and performance-aligned management equity incentives (`E-CH07-01`).
+3. **Operational Engineering:** Deploying genuine industry and operating discipline—pricing optimization, procurement efficiency, working-capital release, commercial expansion, and digital/AI productivity—rather than hoping financial leverage or market multiples carry the return (`E-CH07-01`).
+
+### 3.1 The Deterministic Equity Value Bridge (Layer 2 Attribution)
+To verify whether a portfolio company's valuation gain reflects genuine operational engineering or merely temporary market multiple inflation, Layer 2 decomposes equity value creation deterministically:
+
+$$\Delta \text{Equity Value} = \underbrace{(\Delta \text{EBITDA} \times M_{\text{entry} })}_{\text{Operational Growth} } + \underbrace{(\Delta M \times \text{EBITDA}_{\text{exit} })}_{\text{Multiple Re-Rating} } + \underbrace{(-\Delta \text{Net Debt})}_{\text{De-Leveraging / Cash Generation} }$$
+
+**Control Boundary (Majority vs. Minority Stakes):** Where your organization holds **majority control or strong board rights** (Private Equity / Infrastructure), AI-IDSS tracks all three pillars against an explicit 100-day and annual value-creation plan. Where your organization holds **minority public-equity stakes** without operational control, post-investment AI-IDSS shifts to **thesis-invalidation monitoring, earnings-quality surveillance, and position-sizing discipline**.
+
+---
+
+## 4. Early Distress Detection: Why Quarterly Statements Arrive Too Late
+
+By the time an audited quarterly or annual income statement reports a net loss or covenant default, a distressed company has typically already exhausted its liquidity buffer.
+
+### 4.1 Operational Telemetry vs. Accounting Lag
+- **Leading Operational Signals (Weeks to 1–2 Quarters Early):** Expanding receivables aging (DSO), slow-moving inventory build-up (DIO), stretched supplier payables (DPO), rising customer churn, or sudden CFO/auditor turnover.
+- **Composite Solvency Scoring (Altman, 1968; 2005, `E-CH07-02`):** **Edward I. Altman's (NYU Stern)** four-variable Emerging Market Score (**EMS / $Z''$-Score**) aggregates **working capital / total assets ($X_1$)**, **retained earnings / total assets ($X_2$)**, **EBIT / total assets ($X_3$)**, and **book value of equity / total liabilities ($X_4$)** into a deterministic Layer 2 equation:
+  $$\text{EMS} = 3.25 + 6.56X_1 + 3.26X_2 + 6.72X_3 + 1.05X_4$$
+  - **Scale Discipline (Critical Layer 2 Guardrail):** With the $+3.25$ Emerging Market bond-equivalent constant included (`Altman, 2005`), **Safe Zone** is $\text{EMS} > 5.85$ (investment-grade BBB and above), **Gray Zone** is $4.35 \le \text{EMS} \le 5.85$, and **Distress Zone** is $\text{EMS} < 4.35$ (with `0` approximating Default). Without the $+3.25$ constant (unshifted $Z''$), the exact equivalent thresholds are $> 2.60$, $1.10$–$2.60$, and $< 1.10$. Layer 2 code must enforce one consistent scale—never mix the shifted equation with unshifted cutoffs.
+  - *Sector Scope Boundary:* Altman Z-Score models apply strictly to **non-financial corporate entities**—never apply them to banks, insurers, or financial institutions, where regulatory capital adequacy (CAR), non-performing loans (NPL), and liquidity coverage ratios govern solvency.
+
+::: warning Red Flag — Accounting Distortion Under Acute Distress
+Empirical distress literature warns that weak management teams under acute financial pressure frequently delay write-downs or mask deteriorating working capital (`E-CH07-02`). An AI-IDSS must therefore reconcile reported EBITDA against **hard bank-cash movements and working-capital aging**—never trust income-statement earnings in isolation.
+:::
+
+### 4.2 Portfolio-Wide Correlation Blindness (Longin & Solnik, 2001)
+Monitoring ten portfolio companies in ten separate spreadsheets creates a dangerous illusion of diversification. **François Longin and Bruno Solnik (2001)** (`E-CH07-03`, *Journal of Finance*) proved using extreme value theory that **cross-market correlations spike asymmetrically during bear markets, but not during bull markets** (`Evidence`).
+
+In an Asian regional portfolio, an FX shock or monetary tightening cycle (Ch. 3) simultaneously hits floating-rate borrowers, USD-input importers, and cyclical consumer businesses across countries—even if their quarterly private-market NAVs appear smoothly uncorrelated in calm periods. **AI-IDSS Layer 2 must therefore aggregate risk exposures horizontally across the entire portfolio** (total unhedged USD debt, total refinancing maturing within 18 months, and shared supplier/regulatory dependencies via the Ch. 10 Entity Knowledge Graph).
+
+### 4.3 Portfolio Risk Budgeting, Tail Risk (CVaR) & Stock-and-Flow Liquidity
+Moving from single-deal tracking to portfolio-level capital allocation requires three disciplined quantitative lenses (`E-CH07-04`):
+1. **Limits of Naive Mean-Variance Optimization:** Classical **Markowitz (1952)** optimization is notoriously sensitive to noisy return forecasts and fails when bear-market correlations spike (`E-CH07-03`). Where quantitative portfolio weights are modeled, anchor investor views to market/mandate equilibrium (**Black & Litterman, 1992**) rather than feeding raw optimistic IRR projections into an unconstrained optimizer.
+2. **Conditional Value-at-Risk (CVaR) & Fractional Sizing:** Standard VaR ignores the severity of losses beyond the cutoff; **Conditional Value-at-Risk / Expected Shortfall** (Rockafellar & Uryasev, 2000) measures expected loss *in the tail* coherently. Similarly, while **Kelly (1956)** sizing maximizes long-run compounding under known odds, parameter uncertainty in illiquid Asian assets makes full-Kelly sizing dangerously volatile—enforce **fractional position caps** and hard IPS concentration ceilings.
+3. **Stock-and-Flow Liquidity Contagion (Sterman, 2000):** Treat liquidity as a **stock** (cash + committed undrawn lines) depleted by **flows** (debt service, working-capital outflow, capital calls). During regional stress, multiple portfolio companies draw liquidity simultaneously while exit inflows freeze—requiring horizontal 13-week portfolio cash-runway aggregation.
+
+---
+
+## 5. Restructuring Triage & Exit Readiness Architecture
+
+### 5.1 Distressed Restructuring Triage: Fix, Restructure, or Cut
+When a portfolio asset enters the *Gray* or *Distress* zone, human leadership (Ch. 11) must classify the root cause cleanly before injecting rescue capital:
+
+| Diagnosis | Economic Reality | Disciplined Institutional Action |
+|---|---|---|
+| **Good Business, Bad Balance Sheet** | Core unit economics & Five Forces moat (Ch. 3) remain sound, but leverage or FX debt structure is broken | **Restructure capital structure** (maturity extension, debt-for-equity swap, FX refinancing, covenant reset) via out-of-court workout or local insolvency process |
+| **Good Business, Bad Execution** | Market demand is intact, but management execution, pricing discipline, or working-capital control failed | **Governance & operational intervention** (board-led turnaround plan, CFO/CEO upgrade, strict 13-week cash controls) |
+| **Broken Business Model** | Structural substitution, regulatory shift, or permanent margin collapse invalidated the underwriting thesis | **Do not throw good money after bad**—halt follow-on capital, protect senior recovery, and execute controlled wind-down or divestiture |
+
+**Behavioral & Strategic Traps in Restructuring (`E-CH07-04`):**
+- **Prospect Theory & Zombie-Asset Drift (Kahneman & Tversky, 1979):** Human decision-makers are risk-averse in the gain domain but **risk-seeking in the loss domain**—preferring a risky bridge loan with a small chance of recovery over realizing a certain markdown. Require an independent Red-Team challenger (Ch. 7) to sign off on *every* rescue-capital injection, testing whether fresh capital would be approved if the firm were a brand-new deal today.
+- **Creditor/Sponsor Bargaining & Holdout Games (Schelling, 1960):** Out-of-court workouts are strategic games among senior lenders, junior creditors, and controlling founders. Map each party's **credible liquidation outside option**, voting-block holdout leverage, and timing incentives before making concessions—never negotiate piecemeal without a binding standstill.
+
+### 5.2 Exit Readiness & Cyclicality (Turning RVPI into Realized DPI)
+As **Kaplan & Strömberg (2009)** demonstrate, private-market activity and valuations move in recurring cycles tied to interest rates and credit availability (`E-CH07-01`). Waiting until the final year of a fund's life to prepare an exit forces the investor to become a **price-taker** in whatever market regime prevails.
+
+An AI-IDSS supports **continuous exit readiness** across four primary exit routes (**Strategic M&A Sale**, **Public IPO**, **Secondary Buyout**, and **Dividend Recapitalization / Refinancing**) by tracking an evergreen **Exit-Readiness Scorecard**:
+1. **Financial & Audit Cleanliness:** Multi-year audited financials with clean cash conversion and normalized NWC (Ch. 4).
+2. **Governance & Key-Person Independence:** Business operates cleanly without single-founder dependency or unresolved related-party entanglements.
+3. **Verifiable Value-Creation Story:** Documented KPI trajectory proving operational engineering—not just financial leverage.
+4. **Market-Window Monitoring:** Tracking public-peer valuation multiples and credit-market openness (Layer 1) so the IC can trigger an exit process opportunistically.
+
+---
+
+## 6. Post-Investment AI-IDSS Architecture: Closing the Loop
 
 ```mermaid
 flowchart LR
-    A["Country Macroeconomics<br/>(FX, Reserves, Rates, Sovereign Spread)"] --> C["AI-IDSS Layer 1<br/>Fresh Leading Feeds"]
-    B["Sector Microeconomics<br/>(Five Forces, Pricing Power, Pass-Through)"] --> C
-    C --> D["AI-IDSS Layer 2<br/>Deterministic CRP / λ / WACC & Margin Shock Engine"]
-    D --> E["AI-IDSS Layer 3<br/>Composite EWS & IC Decision Framing"]
-    E --> F["Human Decision Gate<br/>(Underwriting Ch. 6 / Portfolio Ch. 7 / HITL Ch. 9)"]
+    B["Frozen IC Underwriting Baseline<br/>(Ch. 4 Thesis, KPIs, Covenants)"] --> E["AI-IDSS Layer 2<br/>Deterministic Variance, Z''-Score,<br/>Covenant & Portfolio-Correlation Engine"]
+    T["Monthly/Weekly Portfolio Telemetry<br/>(Cash, DSO/DIO/DPO, EBITDA — ACL Isolated)"] --> E
+    M["Ch. 3 Macro/FX/Rate Feeds"] --> E
+    E --> W["AI-IDSS Layer 3<br/>Watchlist EWS & Exit-Readiness Scorecard"]
+    W --> H["Human Intervention Gate (Ch. 11)<br/>Value Creation / Restructuring / Exit"]
 ```
 
 ---
 
-### 2.1 The Evergreen Economic Radar: What an Advisor Must Watch (Time-Independent)
+## 7. Composite Illustrative Scenario: Catching a Silent Refinancing Squeeze
 
-Specific interest rates, exchange rates, and inflation prints change every quarter; the **structural variables you must monitor** do not. Use this time-independent radar to check whether your AI-IDSS is watching the right economic vital signs—any numerical examples later in this chapter are illustrative only:
+> **Label:** *Composite Illustrative Scenario* (synthetic figures illustrating post-investment telemetry and correlation mechanics; not a live portfolio company).
 
-| Lens | What You Must Watch | Stress Signal (Red Flag) | Direct Impact on AI-IDSS |
-|---|---|---|---|
-| **External & FX Buffer (Macro)** | Real Exchange Rate (RER) trend, export momentum, Gross International Reserves, M2 / Reserves ratio | Rapid reserve drawdown, persistent RER overvaluation, or shrinking export inflows | Raises Layer 1 country-stress flag; triggers Layer 2 FX cash-flow & USD debt-service stress |
-| **Sovereign & Monetary Regime (Macro)** | Sovereign bond spread / 10Y CDS, policy rate direction, real interest rate, domestic credit growth | Widening sovereign spread, sharp monetary tightening, or sudden credit contraction | Updates Layer 2 $\text{CRP}$ & WACC; flags portfolio companies with near-term refinancing walls |
-| **Fiscal & Real Activity (Macro)** | Fiscal deficit trajectory, industrial production / PMI, domestic inflation trend | Twin deficits (fiscal + current account) combined with falling industrial output | Shifts Layer 3 portfolio posture from *Normal* to *Watch* before lagging GDP prints arrive |
-| **Pricing Power & Pass-Through (Micro)** | Gross margin stability, input-cost pass-through lag (quarters), buyer/supplier concentration | Rising imported COGS with 2+ quarter lag in raising Average Selling Price (ASP) | Widens Layer 2 downside margin sensitivity ($\Delta \text{EBITDA}$ per cost shock) |
-| **Competitive Moat & Unit Economics (Micro)** | Barriers to entry, switching costs, fixed-cost intensity, customer churn / substitution | Zero-sum price discounting across peers or rapid customer trade-down | Flags underwriting thesis invalidation (Ch. 6) and earnings-quality risk (Ch. 7) |
-| **Policy & Regulatory Exposure (Micro/Macro)** | Price caps, export/import tariffs, licensing rules, local-content mandates | Draft regulatory notices altering pricing, tax, or cross-border capital mobility | Routes immediately to Advisor & Legal review (discrete branch outside historical models) |
+Two years after closing a regional industrial-packaging buyout, reported quarterly EBITDA appears flat and benign. However, the Advisor's AI-IDSS triggers an **Amber-to-Red Portfolio Alert** two quarters before any formal covenant breach:
 
-## 3. Country Macroeconomics & Leading Indicators
-
-### 3.1 Why Headline GDP Is a Lagging Trap
-A common mistake in executive dashboards is anchoring risk triggers to quarterly GDP growth prints. By the time national accounts confirm a contraction, FX markets, sovereign bond spreads, export volumes, and domestic credit liquidity have already repriced—often months earlier.
-
-In their landmark empirical study motivated by the severity of the Asian crises, **Kaminsky, Lizondo & Reinhart (1998)** (`E-CH05-01`, *IMF Staff Papers*) developed the nonparametric **"signals approach"** early warning system (EWS). Rather than waiting for lagging national accounts, the signals approach monitors deviations of higher-frequency economic variables beyond calibrated thresholds to flag vulnerability to a currency crisis within a **24-month window** (`Fact` / `Evidence`).
-
-### 3.2 High-Signal Leading Indicators
-Kaminsky, Lizondo & Reinhart (1998) evaluated candidate indicators and found that the **best-performing leading indicators** were (`Evidence`, `E-CH05-01`):
-
-| Leading Indicator | Economic Mechanism | Why It Matters to Regional AI-IDSS |
-|---|---|---|
-| **Real Exchange Rate (RER) Deviation from Trend** | Persistent real appreciation erodes export competitiveness and builds devaluation pressure | Signals rising FX repricing risk for unhedged local-currency revenues or USD-denominated borrowers |
-| **Exports Growth** | Deteriorating export momentum weakens foreign-exchange inflows and trade balance | Leading indicator of industrial slowdown and sovereign FX reserve pressure across export-oriented Asian economies |
-| **Broad Money (M2) / Gross International Reserves** | Measures liquid domestic liabilities relative to central-bank hard-currency buffers | Flags vulnerability to capital flight and sudden liquidity tightening |
-| **Output (Industrial Production / Real Activity)** | Higher-frequency output contractions appear before full quarterly GDP revisions | Early signal of domestic demand deterioration affecting cyclical portfolio companies |
-| **Equity Prices** | Forward-looking market repricing of earnings expectations and risk premiums | Captures investor risk-off shifts ahead of accounting statements |
-
-Additional indicators with supporting empirical value include **international reserves levels**, **domestic credit growth**, **credit to the public sector**, **domestic inflation**, and **fiscal deficits** (`Evidence`, `E-CH05-01`). Notably, external debt profile variables fared less well on their own in their sample, and the authors' central conclusion is decisive for AI-IDSS design: **crises are usually preceded by multiple simultaneous economic (and sometimes political) deteriorations—never rely on a single metric** (`Evidence`, `E-CH05-01`).
-
-### 3.3 Asian Exchange-Rate Regime Nuance
-Because Asian markets operate under fundamentally different currency regimes, an AI-IDSS must weight leading indicators by regime (`Operational Inference` applied to `E-CH05-01`):
-- **Pegged or Tightly Managed Regimes** (e.g., currency boards or tight crawling bands): Spot FX appears deceptively calm right up until pressure breaks. Here, **gross international reserve drawdowns, M2/reserves surges, and domestic interbank rate spikes** carry far more early-warning signal than spot FX volatility.
-- **Floating Regimes** (e.g., JPY, KRW): Spot FX adjusts immediately, acting as a shock absorber for reserves while transmitting directly into imported input costs and unhedged foreign-currency debt service.
-
-### 3.4 The Noise-to-Signal Trade-Off
-Every EWS threshold in an AI-IDSS faces a mathematical trade-off formalized by Kaminsky, Lizondo & Reinhart (1998) as the **noise-to-signal ratio** (`E-CH05-01`):
-
-- **Loose (sensitive) thresholds** catch a high proportion of crises early, but generate frequent **false alarms** (high noise), causing executive alert fatigue (Ch. 8).
-- **Tight (conservative) thresholds** minimize false alarms, but risk **missing genuine crises** until liquidity has already dried up.
-
-**Bayesian Bridge to Alert Reliability:** Under Bayes' rule (Ch. 2, Ch. 8), an EWS alert's **Positive Predictive Value (PPV)** depends jointly on its noise-to-signal ratio *and* the base-rate frequency of crises. Because sovereign or currency crises are rare, even a sensitive single indicator produces mostly false alarms—which is why composite confirmation is mathematically mandatory.
-
-### 3.5 Priority Intelligence Requirements (PIRs) & Scenario Planning Axes
-Macro feeds overwhelm executive offices unless anchored in **Priority Intelligence Requirements (PIRs)** (`E-CH05-05`, Joint Publication 2-0)—explicit collection priorities tied directly to Stage 0 investment decision points (Ch. 1). Once PIRs focus Layer 1 feeds, apply **Paul Schoemaker's (1995) Scenario Planning discipline** (`E-CH05-05`) before running Layer 2 valuation sheets:
-1. Separate **predetermined elements** (e.g., sovereign debt maturity walls, contracted concession expiry dates, demographic shifts) from **critical uncertainties** (e.g., central-bank FX defense posture, bilateral tariff escalation, domestic subsidy reform).
-2. Cross the top two independent critical uncertainties to build **3–4 internally consistent regional scenarios**—ensuring Layer 2 models test coherent economic regimes rather than impossible combinations (e.g., assuming a severe FX crash while keeping domestic borrowing rates flat).
-
-::: warning Red Flag — Single-Indicator Triggers
-If a vendor or internal team pitches an AI-IDSS alert triggered by a single macro threshold (for example, *"alert when inflation > 5%"*), reject the design. Single-metric alerts either flood leadership with noise or miss multi-factor stress. Require **composite triggers** (e.g., simultaneous deterioration in RER deviation, M2/reserves, and sovereign spreads) paired with explicit historical false-alarm rates.
-:::
-
----
-
-## 4. Pricing Country Risk Into Valuation: CRP & Company-Specific $\lambda$
-
-Once Layer 1 detects a shift in country macro risk, Layer 2 must translate that shift into **valuation and hurdle-rate math** deterministically (never via LLM estimation, per Ch. 3). **Aswath Damodaran's (NYU Stern)** country risk framework (`E-CH05-02`) provides the canonical mechanism.
-
-### 4.1 Estimating Sovereign Default Spread & Country Risk Premium (CRP)
-To price sovereign risk into equity discount rates, Damodaran (`E-CH05-02`) identifies three market-based ways to estimate a country's **Sovereign Default Spread**:
-1. **USD-denominated sovereign bond spread** over a risk-free benchmark (e.g., US Treasuries).
-2. **10-year sovereign CDS spread**, adjusted for the US sovereign CDS spread.
-3. **Local-currency sovereign rating default spread**, when liquid USD sovereign bonds or CDS are unavailable.
-
-Because equity markets are typically more volatile than sovereign bond markets, Damodaran scales the default spread by relative volatility to obtain the **Country Equity Risk Premium (CRP)** (`Evidence`, `E-CH05-02`):
-
-$$\text{CRP} = \text{Sovereign Default Spread} \times \frac{\sigma_{\text{Country Equity} } }{\sigma_{\text{Country Bond} } }$$
-
-$$\text{Total Equity Risk Premium} = \text{Mature Market ERP} + \text{CRP}$$
-
-### 4.2 Rejecting the "Headquarters Fallacy": Company-Specific Exposure ($\lambda$)
-A pervasive valuation error in regional investment committees is applying the exact same Country Risk Premium to every company incorporated in a given country. Damodaran (`E-CH05-02`) demonstrates that country risk exposure depends on **where a company operates and generates cash flows**, not merely where its headquarters sits:
-
-$$E(\text{Return}) = R_f + \beta(\text{Mature Market ERP}) + \lambda(\text{CRP})$$
-
-A tractable revenue-based proxy for company-specific exposure ($\lambda$) is:
-
-$$\lambda = \frac{\% \text{ Domestic Revenue}_{\text{firm} } }{\% \text{ Domestic Revenue}_{\text{average firm in country} } }$$
-
-**Verified Empirical Illustration (`E-CH05-02`):** Both **Tata Motors** and **Tata Consultancy Services (TCS)** are headquartered in India. Yet Tata Motors derived **91%** of its revenue domestically ($\lambda = 1.14$), whereas TCS derived only **7.62%** domestically ($\lambda = 0.09$). Assigning both firms the same Indian CRP severely overstates TCS's domestic macro risk while understating Tata Motors' exposure.
-
-**Critical Operational Nuance (`E-CH05-02`):** Revenue geography alone is incomplete when a firm relies on **immovable physical production assets** (such as mines, refineries, power plants, or regulated telecom concessions) inside a country. Even if 100% of output is exported in USD, domestic tax changes, export bans, or licensing interventions still create material country-risk exposure—meaning $\lambda$ must reflect both **revenue geography** and **asset/regulatory immobility**.
-
-### 4.3 Currency Consistency in Valuation (No Mixing Cash Flows & Discount Rates)
-A frequent Layer 2 modeling defect in cross-border Asian deals is **currency mismatch**: discounting local-currency cash flows (e.g., IDR or VND) using a USD WACC, which artificially inflates valuation by failing to price expected local inflation and currency depreciation. Advisors must enforce one of two consistent methods (`Operational Principle`):
-1. **USD Basis:** Convert projected local-currency cash flows into USD using forward FX or inflation-differential depreciation paths, and discount them with a **USD WACC** (built from a USD risk-free rate + $\lambda \cdot \text{CRP}$).
-2. **Local-Currency Basis:** Keep cash flows in nominal local currency and discount them with a **local-currency WACC**, where the local risk-free rate is derived consistently via either the **differential inflation (Fisher) conversion**—$(1 + r_{\text{local} }) = (1 + r_{\text{USD} }) \times \frac{1 + \pi_{\text{local} } }{1 + \pi_{\text{USD} } }$—or the local sovereign bond yield minus the sovereign default spread (avoiding double-counting default risk in both $R_f$ and $\text{CRP}$).
-
----
-
-## 5. Sector Microeconomics & Pricing Power
-
-Country macroeconomics tell you *what shock hit the economy*; sector microeconomics tell you *who absorbs the pain*.
-
-**Michael Porter's Five Competitive Forces framework** (2008, updating 1979, *Harvard Business Review*, `E-CH05-03`) establishes that industry profitability and pricing power are governed by five structural forces—not by headline industry growth rates:
-
-| Competitive Force (`E-CH05-03`) | Structural Drivers | Microeconomic Impact Under a Macro Shock | Measurable Layer 2 Proxy for AI-IDSS |
-|---|---|---|---|
-| **1. Threat of New Entrants** | Scale economies, switching costs, distribution access, government/regulatory licenses | Low barriers allow new entrants to undercut prices during demand slowdowns | Historical entrant attrition, capex-to-revenue floor, licensing moat |
-| **2. Bargaining Power of Suppliers** | Concentrated input vendors, specialized components, FX-denominated raw materials | Strong suppliers pass FX/commodity inflation straight into the target's COGS | Top-5 supplier concentration (%), % COGS imported in USD/EUR |
-| **3. Bargaining Power of Buyers** | Concentrated customers, undifferentiated products, low switching costs | Strong buyers block price hikes, forcing the firm to absorb cost inflation | Top-10 customer revenue share (%), realized ASP vs. COGS pass-through lag (quarters) |
-| **4. Threat of Substitutes** | Cheaper local alternatives or technology shifts | Macro downturn accelerates customer trade-down to substitutes | Volume elasticity during prior inflation/FX spikes |
-| **5. Rivalry Among Existing Competitors** | High fixed costs, slow growth, undifferentiated products, high exit barriers | **Price rivalry** is zero-sum (destroying industry margins), whereas non-price differentiation can remain positive-sum (`E-CH05-03`) | Gross margin dispersion across peers; SG&A / discounting intensity |
-
-**Dynamic Structure & Asian Regulatory Nuance (`E-CH05-03` + `Operational Inference`):** Industry structure is not static—regulatory shifts, technology, and new entrants alter force intensity over time (`E-CH05-03`). Across many Asian sectors (utilities, banking, healthcare, digital platforms, natural resources), **government pricing caps, local-content rules, or tariff policy** can instantaneously override commercial pricing power. An AI-IDSS must therefore track regulatory and policy-draft feeds alongside commercial unit economics.
-
-### 5.1 Systems Dynamics Feedback Loops & Strategic Counterparty Interaction
-Macro shocks do not propagate in a straight line, and competitors or regulators do not sit passively while your portfolio company adjusts prices (`E-CH05-06`):
-- **Reinforcing Feedback Loops & Delays (Sterman, 2000; Meadows, 2008):** In emerging Asian markets, an FX depreciation raises imported inflation, forcing central-bank rate hikes, which tighten domestic bank credit, slow customer receivables (DSO), and trigger corporate defaults that further weaken bank lending—a reinforcing spiral masked by 1–2 quarter reporting delays. Map causal loops explicitly so Layer 2 stress tests capture *second-order* contagion rather than isolated single-variable shocks.
-- **Strategic Rival & Sovereign Bargaining (Schelling, 1960):** Before assuming a portfolio company can pass through a 15% cost hike or expand capacity profitably, map **counterparty incentives**: *Will a well-funded rival match or undercut prices to gain share? Does a sudden margin windfall invite a sovereign export levy or tariff cap?* Treat strategic actors as responsive players with payoffs, never passive background constants.
-
----
-
-## 6. The Macro-Micro → AI-IDSS Signal Transmission Matrix
-
-To make macro and micro analysis operational rather than ornamental, advisors must verify that every material economic variable is wired cleanly across the three AI-IDSS layers defined in Chapter 3 and governed by the freshness and confidentiality rules of Chapter 4:
-
-| Economic Layer & Variable | AI-IDSS Layer 1: Data Feed & Freshness SLA (Ch. 4) | AI-IDSS Layer 2: Deterministic Engine Parameter (Ch. 3) | AI-IDSS Layer 3: Composite EWS Trigger & Action (Ch. 8–9) |
-|---|---|---|---|
-| **Sovereign Default Spread / 10Y CDS** | Daily market feed (sovereign curve / CDS); max staleness: 24h | Updates volatility-adjusted $\text{CRP}$ and company $\text{WACC} = f(\lambda \cdot \text{CRP})$ | Triggers IC valuation re-run if 30-day spread widens beyond calibrated percentile |
-| **Real Exchange Rate (RER) & FX Spot/Forwards** | Daily FX spot & NDF forward curves; max staleness: 24h | Recalculates USD debt-service coverage (DSCR), imported COGS shock, and translated cash flows | Fires FX mismatch alert when projected DSCR headroom drops within covenant buffer (Ch. 7) |
-| **M2 / Gross International Reserves & Exports** | Monthly central-bank & customs releases; staleness flag if >45 days | Feeds composite country-stress regime flag (KLR signals approach, weighted by FX regime) | Escalates country posture from *Normal* → *Watch* when $\ge 3$ leading indicators breach thresholds simultaneously |
-| **Policy Rate & Domestic Credit Growth** | Central-bank meeting & monthly banking stats; max staleness: 7 days post-release | Shifts floating-rate debt interest expense and refinancing spread assumptions | Flags portfolio companies with refinancing walls within 12–18 months (Ch. 7) |
-| **Input-Cost Pass-Through & Buyer Power (Micro)** | Quarterly portfolio CFO telemetry (strictly ACL/MNPI-isolated per Ch. 4) + peer earnings transcripts | Adjusts gross-margin compression sensitivity ($\Delta \text{EBITDA}$ per 10% COGS shock) | Flags thesis invalidation if realized pass-through lag exceeds underwriting assumption (Ch. 6) |
-| **Regulatory / Tariff / Price-Cap Notices** | Daily official gazette & ministry feeds (cross-referenced with [Asia Regulatory Landscape](/research/regulatory-and-standards-landscape)) | Triggers discrete scenario branch (e.g., margin cap or export-levy stress case) | Routes immediately to Advisor & Legal review (cannot be auto-priced by historical models) |
-
----
-
-## 7. Composite Illustrative Scenario: Two Firms, One Asian FX Shock
-
-> **Label:** *Composite Illustrative Scenario* (synthetic figures designed to demonstrate the transmission mechanism; not a live market recommendation or empirical benchmark).
-
-Suppose a Southeast Asian economy experiences a **12% local-currency depreciation** over two quarters alongside a **+120 bps widening in sovereign default spread** and falling gross international reserves. Two companies in the regional pipeline are headquartered in the exact same capital city:
-
-| Dimension | Company A — Precision Electronics Exporter | Company B — Leveraged Domestic Consumer Distributor |
-|---|---|---|
-| **Revenue & Cost Mix (Illustrative)** | 85% USD export revenue; 45% local-currency labor/overhead | 100% domestic-currency revenue; 60% USD-imported inventory |
-| **Company Exposure ($\lambda$)** | **Low ($\lambda \approx 0.25$)** — adjusted upward from pure revenue share (0.15) to reflect immovable local factories | **High ($\lambda \approx 1.15$)** — fully exposed to domestic demand and local financing |
-| **Five Forces / Pricing Power** | High switching costs; multi-year OEM contracts with FX-indexed pricing | Fragmented retail buyers + fierce price rivalry; 2-quarter lag on passing cost hikes |
-| **Debt Structure** | 100% USD debt matched to USD cash flows (natural hedge) | 50% USD unhedged working-capital facility + floating local debt |
-| **Naive AI-IDSS Output (Flat CRP)** | Applies full country CRP hike to both → falsely flags Company A as "High Risk / Pass" | Underestimates margin + FX debt double-hit because only headline GDP was monitored |
-| **Disciplined AI-IDSS Output (Ch. 5 Matrix)** | Layer 2 shows **operating margin expansion** (+180 bps illustrative from cheaper local overhead) offsetting modest WACC bump; flags *factory/regulatory continuity* as the true residual risk | Layer 2 flags **simultaneous COGS spike + FX debt-service jump + slow price pass-through** → triggers **Red EWS** and mandatory downside stress test before IC review (Ch. 6) |
-
-**Lesson:** The identical country macro shock produces opposite financial trajectories depending on $\lambda$, FX debt matching, and microeconomic pricing power.
+1. **Layer 1 Working-Capital Telemetry:** Monthly CFO feeds show **DSO lengthening from 48 to 74 days (Illustrative)** as two major retail clients delay payments, while **DPO stretches from 40 to 62 days (Illustrative)** to preserve cash.
+2. **Layer 2 Deterministic Solvency & Correlation Engine:**
+   - Emerging Market **Z''-Score** slips from **2.85 (Safe) to 1.68 (Gray Zone, Illustrative)**.
+   - Cross-portfolio aggregation reveals that **three other portfolio companies** in the same country also face floating-rate refinancing walls within 15 months—exposing a hidden portfolio-wide liquidity correlation (`E-CH07-03`).
+3. **Advisor Escalation (Ch. 6 & 11):** Instead of waiting for a missed debt payment, the Regional Director initiates a proactive out-of-court maturity extension, tightens receivables collection, and halts non-essential capex—preserving equity value while credit markets remain open.
 
 ---
 
 ## 8. Trade-Offs, Failure Modes & The Strong Counterargument
 
 ### 8.1 Core Trade-Offs
-- **Sensitivity vs. Alert Fatigue:** Lowering KLR EWS thresholds catches downturns earlier but increases false positives; advisors must explicitly agree on an acceptable false-alarm budget with the Regional Director (`E-CH05-01`).
-- **Granularity vs. Data Burden:** Computing accurate company-specific $\lambda$ and pass-through lags requires clean revenue-geography and unit-cost data—forcing stronger Layer 1 data contracts (Ch. 4) and CFO reporting discipline (Ch. 7).
+- **Telemetry Frequency vs. Portfolio CFO Friction:** Demanding weekly cash and working-capital feeds improves early warning speed, but poorly scoped templates overwhelm mid-market finance teams. Start with a lean 10-metric monthly core pack and escalate to 13-week weekly cash tracking only upon entering the *Gray Zone*.
+- **Early Exit vs. Compounding Upside:** Exiting a strong performer early locks in DPI and reduces cycle risk, but forfeits further compounding; decision rules must compare **expected forward IRR from today's fair value** against fresh-capital alternatives.
 
 ### 8.2 High-Frequency Failure Modes
-1. **The Lagging GDP Trap:** Building macro dashboards around quarterly GDP prints that confirm stress only after capital losses are locked in.
-2. **The Headquarters Fallacy:** Applying a uniform country risk premium to every firm domiciled in a market, ignoring revenue geography and natural FX hedges (`E-CH05-02`).
-3. **Currency-Mismatched Discounting:** Mixing local-currency cash flows with USD discount rates in Layer 2 spreadsheets without Fisher/forward-FX consistency.
-4. **Static Micro Assumptions:** Assuming a company's historical 35% gross margin holds during a macro shock when buyer power or regulatory caps block cost pass-through (`E-CH05-03`).
+1. **Zombie Portfolio Drift:** Keeping stagnant, low-ROIC companies alive indefinitely because no one wants to realize a markdown, consuming management bandwidth and capital.
+2. **Correlation Blindness:** Evaluating portfolio holdings company-by-company while ignoring shared macro, FX, and refinancing correlations (`E-CH07-03`).
+3. **Exit-Window Mirage:** Assuming peak-cycle exit multiples will still be available 3–5 years later regardless of interest-rate regimes (`E-CH07-01`).
+4. **Sunk-Cost Rescue Capital:** Injecting bridge loans into a *broken business model* without proving that core unit economics can recover.
 
-### 8.3 The Strong Counterargument: Macro-Timing Hubris
-A disciplined skeptic will rightly argue: *"Even central banks and IMF economists routinely fail to forecast recessions and currency turning points. Wiring macro indicators into an AI-IDSS risks turning the system into an overconfident macro-timing machine that whipsaws long-term investment strategy."*
+### 8.3 The Strong Counterargument: "Heavy AI Monitoring Micromanages Portfolio CEOs"
+Operating partners sometimes argue: *"Constant AI telemetry and automated variance alerts turn investors into intrusive micromanagers, eroding trust with founders and CEOs who need room to execute."*
 
-**Our Response (`Judgment` grounded in `E-CH05-01`):** That critique is valid whenever an organization mistakes an EWS for a **market-timing oracle**. The purpose of macro-micro integration in an AI-IDSS is **not** to predict the exact month of a currency crash. Its purpose is **risk-posture calibration and valuation stress-testing**: ensuring underwriting models (Ch. 6) price sovereign/FX exposure honestly, verifying that portfolio covenants (Ch. 7) survive plausible multi-indicator stress, and prompting timely human review when composite vulnerabilities accumulate.
+**Our Response (`Judgment`):** Monitoring becomes micromanagement only when investors intervene on routine monthly noise. When calibrated cleanly (Ch. 3 noise-to-signal discipline + Ch. 6 escalation tiers), AI-IDSS stays **silent during normal execution**—reducing ad-hoc reporting interruptions for healthy companies—and intervenes only when structural cash, solvency, or thesis-invalidation boundaries are genuinely breached.
 
 ---
 
-## 9. Advisor Action Protocol: 6-Step Macro-Micro Audit
+## 9. Advisor Action Protocol: 6-Step Post-Investment Audit
 
-Before signing off on any AI-IDSS macro module or country-level investment brief, run this 6-step audit:
-
-1. **Audit Leading vs. Lagging Feeds:** Confirm Layer 1 ingests higher-frequency leading indicators (RER deviation, exports, M2/reserves, sovereign spreads, credit growth) weighted by the country's FX regime with explicit freshness SLAs—never headline GDP alone.
-2. **Verify Composite Thresholds & Noise-to-Signal:** Require documented historical false-alarm rates and multi-indicator confirmation rules before enabling automated EWS alerts.
-3. **Check Company-Specific $\lambda$:** Verify that Layer 2 valuation models scale CRP by operational exposure (revenue geography + physical/regulatory immobility), not headquarters country.
-4. **Enforce Currency Consistency:** Audit that cash flows, inflation assumptions, and WACC/discount rates are denominated in the exact same currency without double-counting sovereign default risk.
-5. **Stress-Test Micro Pass-Through:** Pair every macro shock (FX, rates, commodities) with a Porter Five Forces check on supplier/buyer power and a realistic pass-through lag (0, 1, or 2+ quarters).
-6. **Tag Epistemic Status:** Label market spreads and historical releases as `Fact`, pass-through lags and forward FX paths as `Assumption` or `Inference`, and policy-intervention timing as `Unknown` (Ch. 2).
+1. **Freeze the Underwriting Baseline:** Lock the approved Ch. 4 IC thesis, unit-economics assumptions, and covenant schedules inside Layer 2 at closing so variance tracking cannot be quietly rewritten later.
+2. **Enforce Cash & Working-Capital Telemetry:** Require monthly DSO, DIO, DPO, operating cash flow, and bank-cash balances—never rely solely on quarterly adjusted EBITDA.
+3. **Monitor Composite Solvency & Covenant Headroom:** Track rolling DSCR, refinancing walls (12–18 months out), and Emerging Market Z''-Score zones (for non-financials) wired to Ch. 3 macro feeds.
+4. **Run Horizontal Portfolio Stress Tests:** Aggregate unhedged FX debt, floating-rate exposure, and shared regulatory/customer risks across *all* holdings simultaneously (`E-CH07-03`).
+5. **Apply Strict Restructuring Triage:** Before approving any rescue capital, force an explicit classification (*Bad Balance Sheet* vs. *Bad Execution* vs. *Broken Business Model*).
+6. **Score Exit Readiness Continuously:** Track audit cleanliness, governance independence, and DPI/RVPI trajectory every quarter so exits are opportunistic rather than forced.
 
 ---
 
 ## 10. Evidence Boundaries, Open Unknowns & Cross-References
 
 ### Open Unknowns (*And How Your Office Can Know Them*)
-- **Optimal EWS Threshold Percentiles Across Diverse Asian FX Regimes (`Unknown`):** No universal percentile fits floating (JPY/KRW), managed-float (IDR/SGD/THB), and pegged (HKD) economies alike. *How to know it:* backtest candidate composite KLR thresholds over 10–15 years of local drawdown episodes and sign off on the noise-to-signal trade-off with the Regional Director.
-- **Private-Company Input-Cost Pass-Through Elasticity (`Unknown`):** Listed-peer averages rarely match unlisted Asian SMEs or mid-cap portfolio firms. *How to know it:* track realized ASP vs. unit COGS quarterly across 8 quarters of portfolio operating data (Ch. 7).
-- **Timing of Discrete Political-Economy Interventions (`Unknown`):** Export bans, windfall taxes, or capital controls cannot be predicted reliably by time-series models. *How to know it:* pair quantitative macro feeds with structured local regulatory-gazette monitoring and human counsel review.
+- **Local Insolvency & Workout Enforceability Across Asia (`Unknown`):** Restructuring rules (e.g., Indonesia PKPU, Singapore IRDA, Hong Kong schemes) differ sharply by jurisdiction. *How to know it:* retain local restructuring counsel upon entering the *Gray Zone*, before any default occurs.
+- **Exact Capital-Market Exit Timing (`Unknown`):** IPO and M&A windows are cyclical (`E-CH07-01`). *How to know it:* maintain permanent audit and governance exit-readiness so you can move within 90 days when windows open.
+- **Portfolio ERP & Reporting Reliability (`Unknown`):** Unlisted Asian firms vary widely in financial-control maturity. *How to know it:* mandate standardized monthly cash/working-capital covenants in the investment agreement (Ch. 4) and reconcile against bank statements quarterly.
 
 ### Cross-References
-- **Upstream Foundations:** [Chapter 2 — Epistemic Discipline](/chapters/chapter-02/) | [Chapter 3 — Anatomy of an AI-IDSS](/chapters/chapter-03/) | [Chapter 4 — Data Governance & Security](/chapters/chapter-04/)
-- **Evidence Log:** [Chapter 5 Evidence Review](/research/chapter-05-evidence)
-- **Next in Learning Path:** [Chapter 6 — Investment Economics, Deal Sourcing & Underwriting (Pre-Investment)](/chapters/chapter-06/)
-- **Downstream Application:** [Chapter 7 — Portfolio Management, Value Creation, Restructuring & Exit](/chapters/chapter-07/) | [Chapter 8 — Decision Memos & Early Warning Systems](/chapters/chapter-08/) | [Chapter 10 — Red-Teaming, Failure Modes & Cognitive Bias](/chapters/chapter-10/)
+- **Upstream Foundations:** [Chapter 10 — Data Governance & Security](/chapters/chapter-10/) | [Chapter 3 — Country Macro, Sector Micro & IDSS](/chapters/chapter-03/) | [Chapter 4 — Investment Economics, Deal Sourcing & Underwriting](/chapters/chapter-04/)
+- **Evidence Log:** [Chapter 7 Evidence Review](/research/chapter-07-evidence)
+- **Next in Learning Path:** [Chapter 6 — Decision Memos & Early Warning Systems](/chapters/chapter-06/)
+- **Downstream Application:** [Chapter 11 — HITL & Decision Accountability](/chapters/chapter-11/) | [Chapter 7 — Red-Teaming, Failure Modes & Cognitive Bias](/chapters/chapter-07/) | [Chapter 12 — The 90-Day Roadmap, Evaluation & Maintenance](/chapters/chapter-12/)

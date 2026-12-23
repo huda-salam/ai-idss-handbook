@@ -1,161 +1,199 @@
-# Chapter 4: Data Governance, Signal Quality & Security
+# Chapter 4: Investment Economics, Deal Sourcing & Underwriting (Pre-Investment)
 
-> **Part II — Technical Architecture & Data**  
-> **Primary Question:** *What data governance, signal quality, and security controls must be active in Layer 1 before an AI-IDSS touches live regional portfolio or deal data?*  
-> **Status:** v3.0 (v2.0 Academic Deepening — [ADR 0003](/decisions/0003-v2-academic-and-decision-science-deepening): adds W3C PROV-DM Provenance, Scoped Asian Entity Ontology & Reference-Class Store)
+> **Status:** v3.0 (v2.0 Academic Deepening — [ADR 0003](/decisions/0003-v2-academic-and-decision-science-deepening): adds Merton Structural Credit Asymmetry, Real Options, Winner's Curse & Adverse Selection, Reference Class Forecasting, Tornado Drivers & Non-Financial Scorecard) | **Part II — Strategic, Investment & Risk Intelligence** | **Class:** **CORE**
 
 ---
 
-## Executive Snapshot
+## 1. Executive Snapshot
 
-A brilliant Layer 2 reasoning engine fed by stale, biased, or improperly permissioned Layer 1 data will produce **confident, high-speed mistakes**—or leak confidential transactions across your organization. Enforce three rules before connecting any dataset to an AI-IDSS:
+- **Core Question:** How does an investment organization source, screen, underwrite, and structure deals—and how should AI-IDSS support each pre-investment stage without corrupting valuation discipline?
+- **Core Mechanism:** Pre-investment is a progressive **uncertainty-reduction funnel**. Early stages (*sourcing and screening*) optimize **recall** across a wide deal universe; late stages (*due diligence, underwriting, and structuring*) optimize **downside precision** and capital preservation. An AI-IDSS accelerates document triage and cross-source contradiction hunting (Layer 1–2 RAG), while **valuation math remains strictly deterministic** (Layer 2) and **capital commitment remains human-owned** at the Investment Committee (IC) gate (Ch. 11).
+- **Executive Takeaway:** Never let an AI-IDSS blur *screening scores* with *underwriting approval*. Advisors must audit four evergreen pillars before any IC vote: (1) **cash conversion & working-capital integrity** (adjusted EBITDA vs. real free cash flow), (2) **terminal-value reinvestment discipline** ($\text{RR} = g / \text{ROIC}$), (3) **return triangulation** (Gross vs. Net IRR, MOIC/TVPI, and DPI, adjusted for subscription lines), and (4) **downside coverage floor** (DSCR under rate and FX stress).
 
-1. **Enforce BCBS 239 discipline on critical data elements:** Every key metric needs a named owner, a single versioned definition, queryable *lineage*, and explicit *freshness* thresholds for both normal and stress conditions—including data from third-party vendors.
-2. **Classify before connecting:** Apply a 4-tier classification (*Public*, *Internal*, *Deal-Confidential*, *Restricted—MNPI & PII*) so confidential deal files and personal data never cross into ungoverned or offshore LLM APIs without legal and security clearance.
-3. **Self-hosting an LLM does not secure RAG.** Under OWASP `LLM02:2025` and `LLM08:2025`, preventing internal deal leaks requires **pre-retrieval document-level ACL filtering** across vector search, keyword search, and semantic caches—plus timely permission revocation.
+::: tip Evidence Boundary
+DCF terminal-value reinvestment mechanics are grounded in Damodaran (NYU Stern, `E-CH06-01`); private-market return triangulation (IRR, TVPI/MOIC, DPI, RVPI) and subscription-line distortion rules are grounded in ILPA Reporting Standards and Principles 3.0 (`E-CH06-02`); structural credit payoff asymmetry and coverage-before-leverage mechanics are grounded in Merton (1974, *Journal of Finance*, `E-CH06-03`); real options, competitive auctions/winner's curse, adverse selection, and reference class forecasting are grounded in Dixit & Pindyck (1994), Milgrom & Weber (1982), Thaler (1988), Akerlof (1970), Jensen & Meckling (1976), Kahneman & Lovallo (1993), and Flyvbjerg (2006) (`E-CH06-04`). Firm-specific hurdle rates, undisclosed off-book liabilities, and local-court collateral enforceability are flagged as `Unknown` and require mandate-specific and legal verification.
+:::
 
 ---
 
-## 1. The Three Layer 1 Data Gates
+## 2. The Evergreen Pre-Investment Radar: What You Must Watch
 
-Before any internal ledger, deal-room folder, or external market feed enters Layer 2 (Chapter 3), it must pass three sequential gates:
+Market cycles and sector fashions change; the **structural pre-investment questions** an advisor must verify before committing capital do not. Use this time-independent radar to audit any deal memo or AI-assisted underwriting pack:
 
-```text
-Raw Internal / External Source
-        │
-        ▼
-[Gate 1: Provenance & Lineage] ──► Named Owner + Governed Definition + Version/Date
-        │
-        ▼
-[Gate 2: Signal Quality & Freshness] ──► Completeness + Bias Check + Staleness Threshold
-        │
-        ▼
-[Gate 3: Confidentiality & Access] ──► 4-Tier Classification + Pre-Retrieval ACL + Cross-Border Route
-        │
-        ▼
-Approved for Layer 2 (Deterministic Engines & Grounded RAG)
+| Pre-Investment Lens | What You Must Watch (Time-Independent) | Red Flag (Stress / Distortion Signal) | AI-IDSS Layer & Guardrail |
+|---|---|---|---|
+| **Mandate & Strategic Fit** | Asset class (public equity, PE/growth, credit/infra), ticket size, holding horizon, currency, governance rights | Style drift (e.g., taking equity-like risk for credit-like upside) | Layer 2 hard IPS filter (rejects out-of-mandate deals before diligence spend) |
+| **Quality of Earnings & Cash Conversion** | Recurring revenue vs. one-offs, adjusted EBITDA add-backs, maintenance capex, normalized Net Working Capital (NWC) | Heavy "adjusted EBITDA" add-backs, weak Operating Cash Flow, or pre-close payables stretching | Layer 1–2 RAG extracts footnotes & add-backs; deterministic Layer 2 computes FCF & NWC peg |
+| **Intrinsic Valuation Sanity (DCF)** | Reinvestment Rate ($\text{RR} = g / \text{ROIC}$), terminal growth vs. economy, currency-consistent WACC/$\lambda$ (Ch. 3) | Terminal value > 75–80% of EV driven by high perpetual $g$ with minimal capex | Deterministic Layer 2 enforces $\text{RR} = g / \text{ROIC}$ and flags currency mismatch |
+| **Return Triangulation** | Gross vs. Net IRR paired with MOIC/TVPI, DPI, holding period, and with/without subscription-line impact | High headline IRR driven by short duration, leverage, or credit-line timing rather than value creation | Layer 2 calculates unlevered & levered IRR, MOIC, and holding-period sensitivity together |
+| **Downside & Credit Floor** | DSCR (including principal amortization), ICR, Net Debt / EBITDA, seniority, collateral break-point | Base case looks healthy, but +200 bps rate or -15% revenue shock pushes DSCR below 1.0x | Layer 2 runs mandatory downside stress grid using Ch. 3 macro/FX shock inputs |
+| **Governance & VDR Integrity** | Related-party transactions, off-book guarantees, minority protections, VDR document completeness | Contradictions between management pitch deck and audited footnotes; missing contracts | Layer 1 ACL/MNPI isolation (Ch. 10) + Layer 2 contradiction search + human legal diligence |
+
+---
+
+## 3. The Pre-Investment Value Chain & Asset-Class Economics
+
+### 3.1 Screening vs. Underwriting: Opposite Error Tolerances
+A frequent source of friction between Data/AI teams and Investment teams is treating the entire pre-investment pipeline as one uniform "deal scoring" problem. In reality, the five pre-investment stages have opposite error tolerances:
+
+```mermaid
+flowchart LR
+    S1["1. Deal Sourcing<br/>(Wide Funnel)"] --> S2["2. Initial Screening<br/>(Optimize Recall)"]
+    S2 --> S3["3. Deep Due Diligence<br/>(Commercial, Financial, Legal)"]
+    S3 --> S4["4. IC Underwriting & Pricing<br/>(Optimize Downside Precision)"]
+    S4 --> S5["5. Structuring & Signing<br/>(Covenants, Reps, Closing)"]
 ```
 
+1. **Deal Sourcing:** Identifying opportunities via proprietary networks, banks, brokers, or systematic market/data scans. *Goal:* high coverage without missing mandate-aligned assets.
+2. **Initial Screening (Optimize Recall):** Rapidly filtering hundreds of teasers or listed tickers down to a shortlist using Investment Policy Statement (IPS) rules, basic unit economics, and country-risk filters (Ch. 3). Missing a good deal is tolerable; wasting 6 weeks of diligence on an uninvestable deal is costly.
+3. **Deep Due Diligence (DD):** Parallel verification across **Commercial DD** (Porter Five Forces, customer checks, Ch. 3), **Financial / Quality-of-Earnings (QoE) DD** (cash conversion, working-capital normalization, normalized EBITDA), and **Legal / Tax / Governance DD** (licenses, related parties, title, environmental/regulatory compliance).
+4. **IC Underwriting & Pricing (Optimize Downside Precision):** Synthesizing diligence into an intrinsic valuation, downside stress case, and risk-adjusted return decision. Here, a **false positive** (approving a bad deal) causes permanent capital loss.
+5. **Structuring & Signing:** Translating underwriting risks into legal protections—valuation adjustments (earn-outs, NWC pegs), debt covenants (DSCR/leverage floors), governance rights (board seats, veto rights), and conditions precedent.
+
+### 3.2 How Core Economics Differ Across Asset Classes
+An advisor must tailor AI-IDSS workflows to the asset class being underwritten—because the primary return engine and information boundary differ fundamentally:
+
+| Asset Class | Primary Return Engine | Information & Control Boundary | Core Underwriting Metrics | Primary AI-IDSS Edge |
+|---|---|---|---|---|
+| **Public Equities** | Earnings compounding, valuation re-rating, dividends | Public filings only (strict MNPI wall); minority liquid stake | DCF/WACC, P/E, EV/EBITDA, ROIC, Time-Weighted Return (TWR) | High-speed earnings/transcript synthesis, peer-comp anomaly detection, macro $\lambda$ screening |
+| **Private Equity / Growth** | Revenue growth, margin expansion, operational value creation, capital structure | Deep Virtual Data Room (VDR); board seat or control rights | DCF + Exit Multiples, Net IRR, MOIC/TVPI, DPI, FCF conversion | VDR contradiction hunting, footnote/contract extraction, deterministic scenario grids |
+| **Private Credit / Infrastructure** | Contractual coupon/yield + principal preservation (capped upside, asymmetric downside) | VDR + security/collateral package + maintenance covenants | DSCR, ICR, Net Debt/EBITDA, CFADS, collateral recovery floor | Covenant-clause extraction, automated floating-rate & FX debt-service break-point testing |
+
+::: warning Red Flag — The Screening-as-Underwriting Fallacy
+If a team feeds a teaser deck into an LLM and asks for an *"Investment Score (1–10) and Invest/Pass Recommendation,"* stop the workflow. Screening tools triage *attention*; they never underwrite *capital*. Only verified primary financial statements, deterministic stress models, and independent diligence can support an IC vote.
+:::
+
 ---
 
-## 2. Institutional Data Quality & Lineage *(BCBS 239 Baseline)*
+## 4. Core Valuation & Return Mechanics (What AI Must Calculate Deterministically)
 
-The global gold standard for financial risk data is the Basel Committee on Banking Supervision's **BCBS 239** (*Principles for Effective Risk Data Aggregation and Risk Reporting*, 2013). While formally directed at systemically important banks (G-SIBs/D-SIBs), its core principles give regional investment offices a battle-tested governance blueprint for Layer 1:
+Per Chapter 9 (`E-CH03-02`), LLMs must never compute financial valuation or return metrics via token prediction. All four engines below belong strictly in **Layer 2 deterministic code or audited spreadsheet templates**, while LLMs/RAG assist only with extracting inputs and surfacing assumptions.
 
-- **Governed Definitions & Ownership (Principles 1–2):** Every Critical Data Element (e.g., *Net Debt*, *Consolidated EBITDA*, *Country Exposure*) must have **one named owner and one versioned definition**—preventing three regional teams from feeding three conflicting definitions of "exposure" into the same AI-IDSS.
-- **Accuracy, Integrity & Lineage (Principle 3):** Source-to-report lineage must be queryable as data, including manual adjustments, so an advisor or supervisor can trace every figure back to its origin.
-- **Completeness (Principle 4):** All material risk exposures across legal entities and geographies must be captured—no silent blind spots in joint ventures or offshore SPVs.
-- **Timeliness Under Normal & Stress Conditions (Principle 5):** Freshness thresholds are not static. Monthly lag may be acceptable for steady-state private equity monitoring, whereas liquidity, FX, and counterparty exposures require **intraday or rapid-stress refresh** during market dislocations.
-- **Third-Party Parity (§19):** BCBS 239 explicitly applies to **processes outsourced to third parties**—matching Asian supervisory expectations (OJK 2025, MAS FEAT, HKMA ART 2026) that vendor data or cloud AI never dilutes institutional accountability.
+### 4.1 Intrinsic Valuation (DCF) & Terminal Value Discipline
+Discounted Cash Flow (DCF) values an operating asset as the present value of its expected future cash flows discounted at its risk-adjusted cost of capital (inheriting the currency-consistent WACC, CRP, and company-specific $\lambda$ from Ch. 3).
 
-### 2.1 W3C PROV-DM Provenance, Scoped Entity Ontology & Reference-Class Store
-To operationalize BCBS 239 lineage across unstructured deal rooms and Layer 2 engines (`E-CH04-05`), Layer 1 implements three lightweight knowledge-engineering structures:
+Because forecast periods are finite (typically 5–10 years), a large share of DCF value sits in the **Terminal Value (TV)**. **Aswath Damodaran (`E-CH06-01`)** formalizes the closure equation that every advisor must audit:
 
-1. **W3C PROV-DM Provenance Graph (2013):** Every derived metric or memo claim records three linked primitives—**Entity** (source filing, contract version, or computed table), **Activity** (extraction, FX conversion, Layer 2 stress run), and **Agent** (specific pipeline version, analyst, or named reviewer). Supervisors and auditors can trace any boardroom figure back to its exact origin in one query.
-2. **Scoped Asian Corporate/SPV/Guarantor Ontology (Gruber, 1993):** Directly remedies Signal Trap #4 (*Unreconciled Entity Drift*) across regional conglomerates by maintaining canonical entity IDs and directed relationships (`Parent → Operating Sub → Offshore SPV → Guarantor → Related Party → Facility Covenant`). Both the relational store and Layer 1–2 GraphRAG (Ch. 3) inherit identical pre-retrieval ACLs.
-3. **Governed Reference-Class Store:** Maintains anonymized historical base-rate tables (e.g., actual vs. underwriting capex overruns, exit-multiple dispersion, and default recovery rates by sector/country) so Layer 2 can automatically supply an objective **Outside View** during underwriting (Ch. 6) without leaking deal-level MNPI.
+$$\text{Terminal Value}_n = \frac{\text{EBIT}_{n+1}(1 - t)(1 - \text{RR})}{\text{WACC} - g}, \quad \text{where } \text{RR} = \frac{g}{\text{ROIC} }$$
 
----
+**Why this matters:** *"Terminal value is not an ATM"* (`E-CH06-01`). If a deal model assumes perpetual growth ($g$) of 5% without reinvesting capital ($\text{RR} = g / \text{ROIC}$) or assumes perpetual $g$ above the economy's long-run nominal growth rate, the model fabricates free value out of thin air. Advisors must always check: **what percentage of Enterprise Value comes from Terminal Value, and does the implied terminal ROIC match the industry's Five Forces moat (Ch. 3)?**
 
-## 3. Four Signal Distortion Traps in Investment Datasets
+### 4.2 Relative Valuation (Multiples) — Useful Cross-Check, Dangerous Crutch
+Trading comparables (EV/EBITDA, P/E, P/B) and precedent M&A transactions show what the market is currently paying for similar assets. However, multiples are shorthand for underlying cash-flow fundamentals:
+- Two companies in the same Asian sector can legitimately trade at very different EV/EBITDA multiples because of differences in **ROIC, capex intensity, tax rate, country $\lambda$ (Ch. 3), or governance discount**.
+- **Underwriting rule:** Never justify an acquisition purely on *"multiple expansion at exit"* (assuming you will sell at a higher multiple than you bought without operational improvement).
 
-Even cleanly formatted databases silently corrupt AI-IDSS recommendations through four recurring traps:
+### 4.3 Equity Return Triangulation: Gross vs. Net IRR, MOIC/TVPI & DPI
+In private equity, growth equity, and infrastructure, **ILPA Reporting Standards (`E-CH06-02`)** emphasize that no single return metric tells the full story:
 
-| Signal Trap | Mechanism (How It Corrupts Output) | Concrete Detection Control |
+| Metric (`E-CH06-02`) | What It Measures | Blind Spot if Read Alone |
 |---|---|---|
-| **1. Silent Staleness** | A pipeline breaks quietly; the AI-IDSS continues generating crisp memos using last quarter's FX rates, macro figures, or borrower financials. | Attach mandatory `as_of_timestamp` and `max_age_threshold` metadata to every feed; auto-flag stale inputs in Layer 3 briefs. |
-| **2. Survivorship Bias** | Historical benchmarks or credit databases exclude failed companies, defaulted funds, or delisted issuers—systematically inflating expected returns and understating downside tail risk. | Require every historical dataset ingested into Layer 2 to declare whether exited/defaulted entities are retained (*point-in-time* vs. *survivor-only*). |
-| **3. Non-Random Missingness** | Distressed portfolio companies or private borrowers report late or omit sensitive footnotes—making "average" portfolio health look artificially strong. | Track missing-field rates explicitly; treat unreported covenant metrics as `Unknown` / amber risk flag, never zero or imputed average. |
-| **4. Unreconciled Entity / Definition Drift** | Subsidiary names, local accounting standards (PSAK, IFRS, J-GAAP), or currency units differ across Asian markets, causing double-counting or missed concentration risk. | Maintain reconciled entity master IDs and explicit accounting-standard + currency tags before cross-border aggregation. |
+| **Net IRR** | Money-weighted annualized return net of all fees, expenses, and carried interest (captures cash-flow timing) | Can be inflated by early small realizations, short holding periods, or **subscription credit lines** delaying capital calls |
+| **MOIC / TVPI** | Total capital multiple ($\text{Total Value} / \text{Paid-In Capital} = \text{DPI} + \text{RVPI}$) | Ignores holding period (a 2.0x over 3 years vs. 7 years represents vastly different compounding) |
+| **DPI** | Realized cash actually distributed back to investors | Naturally low early in a fund's life; in mature funds, low DPI flags exit blockage |
+| **RVPI** | Unrealized residual fair value of remaining holdings | Paper valuation exposed to mark-to-model discretion and exit-market regime risk |
+
+**Two Mandatory ILPA Checks (`Evidence`, `E-CH06-02`):**
+1. **Gross vs. Net Separation:** Deal-level *Gross* IRR/MOIC excludes management fees, fund expenses, and carried interest; always demand *Net* investor-level metrics alongside Gross figures when evaluating track records or fund commitments.
+2. **Subscription-Line Distortion:** Delaying LP capital calls with fund-level credit lines mechanically boosts early reported IRR (ILPA cites an empirical analysis of 498 funds showing a median **+206 bps** IRR boost by year 3 for funds with $\text{TVPI} > 1.0\times$) without creating a single dollar of extra operational value. Always require **Net IRR and Net TVPI both with and without subscription-line impact**.
+
+### 4.4 Structural Credit Asymmetry & Downside Underwriting: Cash Conversion, NWC & Coverage Before Leverage
+Even in equity deals, thinking like a senior lender protects against permanent capital loss. **Robert Merton's (1974) structural credit model** (`E-CH06-03`) establishes why credit underwriting is fundamentally asymmetric: corporate debt is economically equivalent to risk-free debt minus a **put option on the firm's assets** written to equity holders. Lenders earn capped contractual coupon upside while absorbing full downside loss if enterprise value falls below the debt threshold. Consequently:
+- **Cash Conversion & Working-Capital Integrity:** Adjusted EBITDA is not cash. Lenders strip out unfinanced maintenance capex, cash taxes, and working-capital swings to measure real cash available for debt service (CFADS). In M&A, always verify **Normalized Net Working Capital (NWC Peg)**—sellers sometimes stretch supplier payables or accelerate receivables just before closing to artificially inflate closing cash.
+- **DSCR vs. ICR:** The **Debt Service Coverage Ratio (DSCR)** includes **scheduled principal amortization** in the denominator—not just interest (`E-CH06-03`):
+  $$\text{DSCR} = \frac{\text{EBITDA} - \text{Unfinanced Maintenance CapEx} - \text{Cash Taxes} }{\text{Cash Interest} + \text{Scheduled Principal Amortization} }$$
+- **Coverage Fails Before Leverage Under Rate Shocks (`E-CH06-03`):** When floating interest rates rise (Ch. 3), a borrower's balance-sheet leverage ($\text{Net Debt} / \text{EBITDA}$) looks unchanged while **DSCR and ICR compress immediately**. Every Layer 2 underwriting engine must therefore run a **Tornado sensitivity ranking** (Borgonovo & Plischke, 2016, `E-CH03-05`) followed by a joint **revenue + rate + FX shock grid** to find the exact break-point where $\text{DSCR} < 1.0\times$.
+
+### 4.5 Four Underwriting Discipline Shields (Real Options, Auctions, Adverse Selection & Base Rates)
+Standard DCF spreadsheets miss four structural realities of Asian capital markets (`E-CH06-04`):
+
+1. **Reference Class Forecasting (*Outside View* — Kahneman & Lovallo, 1993; Flyvbjerg, 2006):** Deal teams naturally adopt an *inside view* anchored in management's bottom-up hockey stick. Before accepting projected capex timelines, ramp-up margins, or exit multiples, pull the **Layer 1 Reference-Class Store (Ch. 10)** distribution of comparable regional projects and require explicit evidence for any assumption exceeding the historical median.
+2. **Real Options & Contractual Staged Commitment (Dixit & Pindyck, 1994):** When capital outlays are irreversible and uncertainty is high, structuring **contractual staged tranches, conditions precedent (CPs), or abandonment/put rights** creates tangible economic value by preserving the right to wait for VoI resolution (Ch. 2). *Strict guardrail:* never let a deal team attach an unpriced "strategic option value" plug to justify overpaying in an illiquid deal—real options count only when written into enforceable deal terms.
+3. **Competitive Auctions & The Winner's Curse (Milgrom & Weber, 1982; Thaler, 1988):** In competitive Asian M&A and infrastructure auctions, winning selects the bidder with the most upward-biased valuation error. Underwriting models must explicitly **shade bids downward** as bidder count and valuation uncertainty rise, and lock a pre-auction walk-away price before competitive momentum takes over.
+4. **Adverse Selection & Agency Screening (Akerlof, 1970; Jensen & Meckling, 1976):** Sellers and local promoters systematically hold private information about customer churn, deferred capex, or related-party leakage. Rather than relying solely on narrative assurances in a VDR, convert suspected information asymmetries into **contractual screening devices**—earn-outs, escrow holdbacks, NWC pegs, arm's-length related-party covenants, and independent audit conditions.
+
+### 4.6 Structured Non-Financial & Strategic Impact Scorecard
+To ensure non-financial implications are evaluated systematically alongside Layer 2 DCF/DSCR outputs (rather than buried as ad-hoc caveats), score every Tier 2/3 deal qualitatively (*Strong / Adequate / Fragile / Unknown*) across five dimensions:
+1. **Strategic Optionality & Real-Option Value:** Does the deal unlock staged expansion or asymmetric downside protection?
+2. **Regulatory & Political Durability:** Exposure to licensing renewals, price caps, or cross-border policy shifts (Ch. 3).
+3. **Governance & Promoter Integrity:** Related-party transparency, minority veto rights, and alignment of incentives.
+4. **Portfolio Synergy & Concentration Impact:** Does it diversify or compound existing regional FX/sector/guarantor concentrations (Ch. 5)?
+5. **Execution & Organizational Bandwidth:** Management and advisor capacity required post-close to deliver the value-creation plan.
 
 ---
 
-## 4. Confidentiality Classification & Asia Cross-Border AI Routing
+## 5. AI-IDSS Pre-Investment Capability & Guardrail Matrix
 
-Under **OWASP `LLM02:2025` (*Sensitive Information Disclosure*)**, instructing an LLM via system prompt *"do not leak confidential data"* is unreliable because prompt controls can be bypassed. Governance must begin with a **4-Tier Data Classification Matrix** enforced at the infrastructure routing layer:
+Where does AI-IDSS genuinely create an edge in pre-investment, and where does it introduce unacceptable risk?
 
-| Tier | Examples | Permitted AI Routing | Mandatory Controls |
+| Pre-Investment Stage | Safe High-Value AI-IDSS Role (Layer 1–2) | Strictly Deterministic / Human-Owned Boundary | Mandatory Governance Gate |
 |---|---|---|---|
-| **Tier 1 — Public** | Published filings, central-bank releases, public news | Approved cloud or internal LLMs | Standard provenance & date tagging |
-| **Tier 2 — Internal** | Non-sensitive SOPs, general market research, internal training decks | Enterprise-contracted AI (zero-data-retention / no-training SLA) | Authentication + standard audit logs |
-| **Tier 3 — Deal-Confidential** | Term sheets, due-diligence memos, IC decks, proprietary valuations | Private VPC / enterprise zero-retention endpoint + strict deal-team ACLs | Pre-retrieval ACLs, watermarking, immutable access logs |
-| **Tier 4 — Restricted (MNPI & PII)** | Material Non-Public Information (live M&A), guarantor/client PII, KYC records | **Restricted VPC / approved local jurisdiction only**; PII redacted/tokenized before external API calls | Pre-retrieval ACLs, PII scrubbing, legal/compliance cross-border sign-off |
-
-### Asia Cross-Border Privacy Reality *(Non-Legal Governance Reference)*
-Routing raw deal documents containing client, director, or guarantor PII to an offshore LLM API is a **cross-border personal data transfer**. Across Asia, statutory transfer rules vary sharply:
-- **Indonesia (`UU No. 27/2022` — UU PDP, GR 71/2019, implementing GR 33/2026 & OJK/BI rules):** Cross-border transfer of personal data requires either destination-country legal equivalence, adequate binding contractual safeguards, or explicit data-subject consent—alongside sectoral financial reporting/supervisory requirements.
-- **Regional Diversity:** Singapore (PDPA), Hong Kong (PDPO), Japan (APPI), South Korea (PIPA), and China (PIPL/DSL) each enforce distinct transfer, consent, and localization thresholds.
-- **Advisor Rule:** Never let engineering connect a Tier 4 (PII/MNPI) repository to an offshore model endpoint without (1) automated PII redaction/tokenization at the boundary, or (2) formal local legal/compliance clearance confirming lawful transfer basis.
-- **Closing the Shadow AI Backdoor:** Ironclad Layer 1 vault controls fail if analysts copy Tier 3–4 deal PDFs into personal consumer chatbots. Pair technical Data Loss Prevention (DLP) egress controls with a fast, approved enterprise AI workspace—and maintain a live AI inventory covering shadow tools (consistent with Japan METI/MIC v1.2, 2026).
+| **1. Sourcing & Screening** | Ingest market filings, news, and teasers; map sector/geography against IPS filters; cluster peer comps | Final shortlist judgment and relationship sourcing | IPS rule check; no autonomous outreach |
+| **2. VDR Triage & Diligence** | Index Virtual Data Room (VDR) with citations; hunt contradictions between management deck, audited footnotes, and contracts (Ch. 9 RAG) | Verifying off-book liabilities, promoter integrity, site visits, and legal enforceability | **Strict Deal-Level ACL & MNPI Isolation** (Ch. 10 — never mix VDR files across deals or external public LLMs) |
+| **3. Valuation & Stress Testing** | Extract historical line items into structured tables (with page-level provenance) | **All DCF, WACC/$\lambda$, Terminal Value ($\text{RR}=g/\text{ROIC}$), IRR/MOIC, and DSCR math** in deterministic code/templates | Automated sanity checks (currency match, TV % of EV, DSCR downside floor) |
+| **4. IC Memo & Structuring** | Draft structured first-pass IC memo sections tagged with *Fact / Assumption / Inference / Unknown* (Ch. 2, Ch. 6) | Pricing approval, covenant negotiation, legal terms, and final Invest / Pass vote | **Tier 3 IC HITL Gate** & logged **Decision Record** (Ch. 11) |
 
 ---
 
-## 5. Securing RAG & Vector Databases *(Why Self-Hosting Alone Fails)*
+## 6. Composite Illustrative Scenario: The "28% IRR" Trap
 
-A common executive misconception is: *"If we self-host the LLM inside our own cloud VPC, our data is safe."* **False.** Self-hosting stops data from leaving to an external model provider, but it does **zero** to stop **internal horizontal privilege escalation**—where an analyst outside a restricted M&A deal team queries the RAG assistant and receives confidential deal valuations pulled from an unpartitioned vector database.
+> **Label:** *Composite Illustrative Scenario* (synthetic figures designed to illustrate pre-investment underwriting mechanics; not a live deal or empirical benchmark).
 
-To mitigate **OWASP `LLM02:2025`** and **`LLM08:2025` (*Vector and Embedding Weaknesses*)**, Layer 1–2 RAG pipelines must enforce five technical controls:
+An Asian regional growth-equity team reviews a mid-sized logistics operator. The sell-side pitch deck and a naive LLM summary highlight **"28% Target IRR, 2.3x MOIC, and 22% EBITDA Margin."** When the Advisor runs the deal through a disciplined AI-IDSS workflow:
 
-1. **Pre-Retrieval Document-Level ACL Filtering:** Every text chunk inherits the exact access-control list (ACL) of its source document and is filtered **before** vector similarity ranking—never *post-filtering* alone (post-filtering collapses recall when top-*k* hits belong to restricted docs and risks leaking document existence via timing or count differences).
-2. **Identical Filtering Across Hybrid & Cache Paths:** Enforce the exact same user/group ACL predicate across vector search, keyword search (BM25), rerankers, and **semantic caches** (an un-scoped cache can serve a Regional Director's confidential answer to a junior user asking a similar question).
-3. **Timely Permission Revocation Sync:** When a staff member leaves a deal team or resigns, cached ACL metadata in the vector store must update via webhooks/change-data-capture (CDC) or live Identity Provider / ReBAC checks—not weekly batch jobs.
-4. **Encrypt & Govern Embeddings Like Source Text:** Research on embedding inversion (*Vec2Text*) shows dense vectors can leak substantial portions of original text. Encrypt vector stores at rest, restrict raw vector-read APIs, and include vector chunks in legal deletion/retention workflows.
-5. **Immutable Retrieval Audit Logs:** Log *who* queried, *which document IDs/versions* were retrieved, and *when*—essential for OJK, MAS, HKMA, and internal audit examinations.
+1. **Layer 1–2 RAG Contradiction Audit (VDR-Isolated):** Cross-referencing the pitch deck against the audited footnotes surfaces three buried facts:
+   - *Fact (Audited Footnotes):* "Adjusted EBITDA" excludes recurring fleet maintenance leases and a major related-party warehouse contract renewing next year.
+   - *Fact (Debt Schedule):* 40% of debt is floating-rate USD equipment financing against 100% local-currency freight revenue.
+2. **Layer 2 Deterministic Sanity Check:**
+   - Enforcing Damodaran's reinvestment rule ($\text{RR} = g / \text{ROIC}$) for the aggressive terminal growth assumption drops DCF Enterprise Value by **~24% (Illustrative)**.
+   - Running the Ch. 3 macro shock (+10% local-currency depreciation + 150 bps rate hike) pushes projected **DSCR from 1.65x down to 0.94x (Illustrative)**—below the 1.0x survival floor—even though headline Net Debt / EBITDA barely moved.
+3. **Advisor IC Framing (Ch. 2 & Ch. 6):** Rather than an outright blind pass or rubber-stamp approval, the Advisor presents two clear options to the IC: (a) **Re-price** the entry valuation to reflect true FCF conversion and require full FX hedging + NWC peg + related-party arm's-length lock-in as conditions precedent, or (b) **Pass**.
 
----
-
-## 6. Illustrative Scenario: Flat RAG Leak vs. Governed Deal Vault
-
-> *Note: Composite Asia regional scenario for illustrating Layer 1 governance mechanics, not an empirical incident report.*
-
-A regional investment firm deploys a self-hosted RAG assistant across its SharePoint folders using one shared service account:
-- **Failure Path (Flat Index):** An analyst in the public-equities desk asks: *"Summarize our current exposure and valuation multiples for Southeast Asian cold-chain logistics."* Because the vector index dropped SharePoint folder ACLs, the assistant retrieves chunks from a restricted *Project Glacier* M&A folder (MNPI) alongside public reports—triggering an immediate compliance breach.
-- **Governed Path (3-Gate Layer 1):** *Project Glacier* is tagged `Tier 4 (MNPI)` with deal-team-only ACLs enforced pre-retrieval across both BM25 and vector indexes. The public-equities analyst's query returns *only* Tier 1–2 permitted research, logs the retrieval audit trail, and never reveals that *Project Glacier* exists.
+**Lesson:** AI-IDSS earned its keep not by generating a prettier pitch summary, but by surfacing **cash-conversion, terminal-value, and FX-coverage defects** before capital was locked in.
 
 ---
 
-## 7. Trade-offs, Failure Modes & Strong Counterargument
+## 7. Trade-Offs, Failure Modes & The Strong Counterargument
 
-### Key Trade-offs
-- **Onboarding Friction vs. Breach Prevention:** Enforcing metadata schemas, lineage registration, and pre-retrieval ACLs slows adding new data sources from hours to days—yet prevents catastrophic MNPI leaks and silent data-staleness errors.
-- **PII Redaction vs. Contextual Fidelity:** Scrubbing names at ingestion permanently reduces privacy risk, but in KYC or sponsor due diligence authorized teams need exact entity names; in those cases, enforce strict Tier 4 ACLs internally and redact only at external API boundaries.
+### 7.1 Core Trade-Offs
+- **Deal Speed vs. Diligence Depth:** Tightening underwriting gates slows turnaround in competitive auctions, but preventing one permanent capital impairment typically outweighs missing several marginal deals.
+- **VDR Automation vs. Confidentiality Risk:** Feeding raw VDR documents into AI accelerates contradiction detection, but requires strict deal-level ACL isolation and zero-retention enterprise endpoints (Ch. 10).
 
-### Strong Counterargument & Boundary Condition: *Governance Bottleneck on Public Research*
-- **Counterargument:** *"If analysts must file BCBS 239 lineage tickets and legal transfer reviews just to test a new public macroeconomic API or scrape regional trade news, our intelligence team will move slower than competitors."*
-- **Boundary Resolution:** Split your environment cleanly into two zones:
-  - **Zone A — Public Research Sandbox (Tier 1 Only):** Fast self-service ingestion of verified public feeds with automated `as_of_timestamp` tagging and zero access to internal/deal data.
-  - **Zone B — Governed Production & Deal Vault (Tiers 2–4):** Mandatory 3-Gate controls, BCBS 239 definitions, pre-retrieval ACLs, and cross-border compliance gates.
+### 7.2 High-Frequency Failure Modes
+1. **Hockey-Stick Anchoring:** Letting an AI summarize management's 5-year revenue hockey stick without flagging unverified customer-acquisition or capacity assumptions.
+2. **Terminal-Value Mirage:** Relying on aggressive perpetual growth or exit-multiple expansion to hit IC hurdle rates (`E-CH06-01`).
+3. **IRR Tunnel Vision:** Judging a track record or deal solely on headline Gross IRR without checking Net IRR, MOIC, DPI, holding period, and credit-line distortion (`E-CH06-02`).
+4. **VDR Contamination:** Uploading target MNPI into shared RAG indexes accessible to unauthorized teams (Ch. 10 violation).
 
----
+### 7.3 The Strong Counterargument: "Strict Gates Make Us Lose Competitive Deals"
+Deal partners often object: *"In competitive Asian M&A and private-credit auctions, sellers pick the fastest bidder. If we force every deal through deterministic reinvestment audits, macro stress grids, and contradiction checks, we will lose good assets to faster funds."*
 
-## 8. Advisor Action Protocol: The 8-Point Data Readiness Checklist
-
-Require engineering and data owners to sign off on all eight items before approving a new data connector into the production AI-IDSS:
-
-1. **Named Data Owner:** Is a specific business/data owner accountable for accuracy and definitions?
-2. **Governed Definition:** Do key financial/risk fields match the organization's versioned dictionary?
-3. **Lineage Recorded:** Can every aggregated figure be traced back to source system, version, and manual adjustments?
-4. **Freshness SLA:** Are `as_of_timestamp` and normal vs. stress staleness thresholds automated and visible to users?
-5. **Bias & Missingness Declared:** Are survivorship-bias status and missing-field rates explicitly documented?
-6. **4-Tier Classification & DLP:** Is the source tagged (Tier 1–4), and are Tier 3–4 PII/MNPI items blocked—both via API routing and endpoint DLP—from ungoverned consumer or unauthorized offshore endpoints?
-7. **Pre-Retrieval ACL & Cache Scope:** Are source ACLs enforced pre-retrieval across vector, BM25, and semantic-cache paths with timely revocation sync?
-8. **Audit & Deletion Parity:** Are retrieval logs immutable and vector chunks wired into retention/deletion schedules?
+**Our Response (`Judgment`):** Speed and discipline are not mutually exclusive when **AI-IDSS automates the mechanical friction**. Pre-wired Layer 2 valuation/DSCR templates and VDR contradiction indexing let a team run a full downside and QoE audit in *hours instead of weeks*. Where genuine unknowns remain under auction deadlines, the solution is not lowering underwriting standards—it is **pricing the unknown into deal structure** (escrows, earn-outs, tighter covenants, or walking away).
 
 ---
 
-## 9. Evidence Boundaries, Unknowns & Cross-References
+## 8. Advisor Action Protocol: 6-Step Pre-Investment Audit
 
-- **What this chapter establishes:**
-  - The 3-Gate Layer 1 Data Governance model anchored in BCBS 239 (2013) principles for lineage, accuracy, completeness, and stress timeliness.
-  - Authoritative RAG/LLM security controls under OWASP `LLM02:2025` and `LLM08:2025` (pre-retrieval ACLs, cache scoping, revocation sync, embedding encryption).
-  - Structural mechanics of Asia cross-border personal data transfer gates (anchored in Indonesia UU PDP No. 27/2022 and regional diversity).
-- **Evidence boundaries:**
-  - BCBS 239 is formally a banking prudential standard; non-bank capital allocators adopt it proportionally.
-  - Cross-border privacy guidance here is an architectural governance reference, not formal legal advice.
-- **Explicit Unknowns & How to Know Them:**
-  - *Whether dense vector embeddings legally constitute personal data under every Asian privacy regulator's enforcement practice:* **Unknown / Evolving**. **How your office should handle it:** treat embeddings generated from Tier 4 PII as PII (encrypt, enforce ACLs, honor deletion requests) and review quarterly with regional legal counsel.
-- **Cross-references:**
-  - **Previous Chapter:** [Chapter 3 — Anatomy of an AI-IDSS](/chapters/chapter-03/)
-  - **Next in Learning Path:** [Chapter 5 — Country Macroeconomics, Sector Microeconomics & AI-IDSS Signal Transmission](/chapters/chapter-05/)
-  - **Governance & Audit Logs:** [Chapter 9 — Human-in-the-Loop & Decision Accountability](/chapters/chapter-09/)
-  - **Primary Evidence Logs:** [Chapter 4 Evidence Review](/research/chapter-04-evidence) | [International & Asia AI Governance Landscape](/research/regulatory-and-standards-landscape)
+Before any AI-assisted deal pack reaches the Investment Committee, run this 6-step check:
+
+1. **Verify VDR Isolation & Provenance:** Confirm all target documents live in a deal-specific ACL sandbox (Ch. 10) and every extracted metric links back to an audited page or contract clause.
+2. **Audit Cash Conversion & NWC:** Reconcile reported/adjusted EBITDA to real Free Cash Flow (after maintenance capex, cash taxes, and normalized working capital).
+3. **Audit Terminal Value & Currency Match:** Verify $\text{RR} = g / \text{ROIC}$, check Terminal Value as a % of Enterprise Value, and confirm currency consistency with Ch. 3 WACC/$\lambda$.
+4. **Triangulate Returns:** Require Gross & Net IRR, MOIC/TVPI, DPI (for funds/track records), and explicit disclosure of any subscription-line or leverage boost.
+5. **Run the Downside Break-Point:** Stress-test DSCR and liquidity under simultaneous revenue, rate, and FX shocks (Ch. 3) to identify where coverage breaks below 1.0x.
+6. **Flag Off-Model Unknowns:** Explicitly list non-quantifiable governance, related-party, and legal-enforceability risks for human IC judgment (Ch. 11).
+
+---
+
+## 9. Evidence Boundaries, Open Unknowns & Cross-References
+
+### Open Unknowns (*And How Your Office Can Know Them*)
+- **Mandate-Specific Hurdle Rates & Exclusions (`Unknown`):** Optimal IRR/MOIC floors and sector exclusions vary by investor mandate. *How to know it:* codify your Investment Policy Statement (IPS) into Layer 2 hard screening rules.
+- **Undisclosed Off-Book Liabilities & Promoter Governance (`Unknown`):** VDRs rarely reveal informal guarantees or hidden related-party dependencies. *How to know it:* pair AI VDR contradiction hunting with independent local legal, tax, and on-the-ground channel checks.
+- **Local Collateral & Insolvency Enforceability (`Unknown`):** Recovery outcomes vary dramatically across Asian jurisdictions. *How to know it:* require local-counsel enforceability opinions before relying on collateral value in downside models.
+
+### Cross-References
+- **Upstream Foundations:** [Chapter 2 — Epistemic Discipline](/chapters/chapter-02/) | [Chapter 9 — Anatomy of an AI-IDSS](/chapters/chapter-09/) | [Chapter 10 — Data Governance & Security](/chapters/chapter-10/) | [Chapter 3 — Country Macro, Sector Micro & IDSS](/chapters/chapter-03/)
+- **Evidence Log:** [Chapter 6 Evidence Review](/research/chapter-06-evidence)
+- **Next in Learning Path:** [Chapter 5 — Portfolio Management, Value Creation, Restructuring & Exit (Post-Investment)](/chapters/chapter-05/)
+- **Downstream Application:** [Chapter 6 — Decision Memos & Early Warning Systems](/chapters/chapter-06/) | [Chapter 11 — HITL & Decision Accountability](/chapters/chapter-11/) | [Chapter 7 — Red-Teaming, Failure Modes & Cognitive Bias](/chapters/chapter-07/)

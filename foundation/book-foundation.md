@@ -1,7 +1,7 @@
 # Book Foundation — AI-IDSS Handbook
 
 > **Book Identity:** *AI-IDSS Strategy & Intelligence Advisor for the Investment Director*  
-> **Status:** **Confirmed — Current Active Release on Disk: [Release v2.0](/releases/release-v2.0)** (11 Chapters / 5 Parts per [ADR 0002](/decisions/0002-core-business-and-macro-micro-expansion) & [ADR 0003](/decisions/0003-v2-academic-and-decision-science-deepening)) | **Approved Target Architecture: [ADR 0004](/decisions/0004-executive-first-12-chapter-architecture)** (*Executive-First 12-Chapter / 5-Part Architecture — Approved 2026-12-23, pending Task 16 physical migration*) — English-only canonical edition with Asia Regional + International governance scope.
+> **Status:** **Confirmed — Active Canonical Architecture: [ADR 0004](/decisions/0004-executive-first-12-chapter-architecture)** (*Executive-First 12-Chapter / 5-Part Architecture — structurally migrated in Task 16; Ch. 8 W5H1 is a CORE skeleton pending Task 17 full authoring*) | **Current Recorded Release:** [Release v2.0](/releases/release-v2.0) *(11-chapter baseline; next formal release follows Task 17)* — English-only canonical edition with Asia Regional + International governance scope.
 
 ## 1. Book Thesis
 
@@ -104,40 +104,42 @@ Strategic, Macro/Micro & Deal Intelligence (Internal + External)
 ### Boundaries
 This model separates **intelligence, computation, and synthesis** (AI-IDSS capabilities) from **decision accountability** (human leadership), and separates **executive capability definition** (CORE/ENABLER) from **software implementation** (HANDOVER to IT, vendors, and AI providers). AI is never the final owner of a strategic capital decision.
 
-## 6. Book Architecture (Active Release v2.0 on Disk & Approved ADR 0004 Target)
+## 6. Book Architecture (Active ADR 0004 Executive-First 12-Chapter Layout)
 
-*Editorial Classification (`CORE / ENABLER / HANDOVER`): Per **[ADR 0004](/decisions/0004-executive-first-12-chapter-architecture)**, the author has formally approved migrating to the **Executive-First 12-Chapter / 5-Part Architecture** (placing Strategic, Investment & Advisory Intelligence ahead of Technical Enablers, adding **New Ch. 8: W5H1 Solution Translation**, preserving legacy `research/evidence/chapter-01..11-evidence.md` filenames via mapping, and keeping Task 10/11 in [`references/technical-reference-index.md`](/references/technical-reference-index)). Physical chapter files remain in Release v2.0 order below until Task 16 executes the migration; see `reviews/task-15-chapter-migration-map.md` for the full 11→12 crosswalk.*
+*Editorial Classification (`CORE / ENABLER / HANDOVER`): Per **[ADR 0004](/decisions/0004-executive-first-12-chapter-architecture)**, the canonical repository was structurally migrated in Task 16 to the **Executive-First 12-Chapter / 5-Part Architecture** (placing Strategic, Investment & Advisory Intelligence ahead of Technical Enablers, establishing **Ch. 8: W5H1 Solution Translation** as a CORE skeleton pending Task 17 full authoring, preserving legacy `research/evidence/chapter-01..11-evidence.md` filenames via mapping, and keeping Task 10/11 in [`references/technical-reference-index.md`](/references/technical-reference-index)). See `reviews/task-15-chapter-migration-map.md` and `reviews/task-16-structural-migration-verification.md` for the full 11→12 crosswalk and verification record.*
 
 | Part / Chapter | Class | Purpose | Core question | Canonical concepts | Dependencies |
 |---|---|---|---|---|---|
-| **Part I — Mandate, Framing & Reasoning Discipline** | | | | | |
+| **Part I — Strategic North Star, Mandate & Epistemic Discipline** | | | | | |
 | Ch. 1: The Advisor Mandate & Investment Decision Architecture | CORE | Establish the advisor role, AI-IDSS taxonomy, and decision framing | Q1 | Advisor Mandate, AI-IDSS Taxonomy, 6-Stage Decision Lifecycle, Decision Framing Charter | — |
 | Ch. 2: Epistemic Discipline, Probabilistic Reasoning & Evidence Boundaries | CORE | Build a rigorous language for truth, probability, and uncertainty | Q2 | Claim Typing, Analytical Sub-Layer, VoI Triage, Bayesian Updating & Calibration, Risk vs. Deep Uncertainty, ACH, Source Grading, Evidence Boundary | Ch. 1 |
-| **Part II — Technical Architecture & Data** | | | | | |
-| Ch. 3: Anatomy of an AI-IDSS | ENABLER | Explain conceptual AI-IDSS building blocks for solution evaluation | Q3 | Layered Stack × 6 Functions, RAG vs Reasoning, Scenario Engine, Decision-Science Engine, Hybrid Entity Graph, Orchestrator Contract | Ch. 1, Ch. 2 |
-| Ch. 4: Data Governance, Signal Quality & Security | ENABLER | Ensure integrity, confidentiality, and audit readiness | Q3 | Data Lineage, PROV-DM Provenance, Entity Ontology, Signal Freshness, Reference-Class Store, Confidentiality Gate | Ch. 2, Ch. 3 |
-| **Part III — Core Business: Macro-Micro Economics & Investment Mechanics in Asia** | | | | | |
-| Ch. 5: Country Macroeconomics, Sector Microeconomics & AI-IDSS Signal Transmission | CORE | Link country macro indicators, sovereign risk, and industry structure directly to AI-IDSS feeds, valuation shocks, and EWS triggers | Q4 | Leading Macro Indicators (Noise-to-Signal), CRP & Company $\lambda$, Five Forces & Pricing Power, Macro-Micro Transmission Matrix | Ch. 2, Ch. 3, Ch. 4 |
-| Ch. 6: Investment Economics, Deal Sourcing & Underwriting (Pre-Investment) | CORE | Explain how investment teams source, screen, value, and structure deals—and where AI-IDSS accelerates vs. endangers underwriting | Q5 | Deal Funnel, DCF/WACC/Multiples, IRR/MOIC/Risk-Adjusted Return, Reference Class Forecasting, Real Options, Winner's Curse, Adverse Selection Screening, AI Underwriting Guardrails | Ch. 1, Ch. 2, Ch. 5 |
-| Ch. 7: Portfolio Management, Value Creation, Restructuring & Exit (Post-Investment) | CORE | Cover post-close operational tracking, covenant early warnings, distressed restructuring, and exit readiness | Q5 | Portfolio KPI Telemetry, Covenant Triggers, Portfolio Risk Budget & CVaR, Value Creation Levers, Restructuring Bargaining, Exit Readiness | Ch. 4, Ch. 5, Ch. 6 |
-| **Part IV — Executive Operations & Governance** | | | | | |
-| Ch. 8: Decision Memos & Early Warning Systems | CORE | Convert signals into fast decision instruments | Q6 | Decision Memo, Strategy Generation Table, Dominance & Trade-Off Protocol, Early Warning Indicator (Bayesian PPV), Red Flag | Ch. 2, Ch. 3, Ch. 5–7 |
-| Ch. 9: Human-in-the-Loop & Decision Accountability | CORE | Govern decision rights, overrides, and audit trails | Q7 | HITL Gate, Decision Rights (RACI), Calibrated Decision Record, Override Value-Add | Ch. 1, Ch. 4, Ch. 6–8 |
-| **Part V — Risk Resilience & Execution** | | | | | |
-| Ch. 10: Red-Teaming, Failure Modes & Cognitive Bias | CORE | Stress-test systems before major capital commitments | Q7 | Automation Bias, Regime Shift, Decision Noise & Hygiene, Explanation-Induced Over-Reliance, Red-Team Protocol | Ch. 2, Ch. 3, Ch. 5, Ch. 9 |
-| Ch. 11: The 90-Day Roadmap, Evaluation & Maintenance | CORE | Connect concepts to execution and outcome metrics | Q1–Q7 | 90-Day Roadmap, Outcome Metrics, Living Playbook | Ch. 1–10 |
+| **Part II — Strategic, Investment & Risk Intelligence** | | | | | |
+| Ch. 3: Country Macroeconomics, Sector Microeconomics & AI-IDSS Signal Transmission *(Legacy Ch. 5)* | CORE | Link country macro indicators, sovereign risk, and industry structure directly to AI-IDSS feeds, valuation shocks, and EWS triggers | Q4 | Leading Macro Indicators (Noise-to-Signal), CRP & Company $\lambda$, Five Forces & Pricing Power, Macro-Micro Transmission Matrix | Ch. 2, Ch. 9, Ch. 10 |
+| Ch. 4: Investment Economics, Deal Sourcing & Underwriting (Pre-Investment) *(Legacy Ch. 6)* | CORE | Explain how investment teams source, screen, value, and structure deals—and where AI-IDSS accelerates vs. endangers underwriting | Q5 | Deal Funnel, DCF/WACC/Multiples, IRR/MOIC/Risk-Adjusted Return, Reference Class Forecasting, Real Options, Winner's Curse, Adverse Selection Screening, AI Underwriting Guardrails | Ch. 1, Ch. 2, Ch. 3 |
+| Ch. 5: Portfolio Management, Value Creation, Restructuring & Exit (Post-Investment) *(Legacy Ch. 7)* | CORE | Cover post-close operational tracking, covenant early warnings, distressed restructuring, and exit readiness | Q5 | Portfolio KPI Telemetry, Covenant Triggers, Portfolio Risk Budget & CVaR, Value Creation Levers, Restructuring Bargaining, Exit Readiness | Ch. 3, Ch. 4, Ch. 10 |
+| **Part III — Intelligent Advisory & Decision Resilience** | | | | | |
+| Ch. 6: Decision Memos & Early Warning Systems *(Legacy Ch. 8)* | CORE | Convert signals into fast decision instruments | Q6 | Decision Memo, Strategy Generation Table, Dominance & Trade-Off Protocol, Early Warning Indicator (Bayesian PPV), Red Flag | Ch. 2, Ch. 3–5, Ch. 9 |
+| Ch. 7: Red-Teaming, Failure Modes & Cognitive Bias *(Legacy Ch. 10)* | CORE | Stress-test systems before major capital commitments | Q7 | Automation Bias, Regime Shift, Decision Noise & Hygiene, Explanation-Induced Over-Reliance, Red-Team Protocol | Ch. 2, Ch. 3, Ch. 9, Ch. 11 |
+| **Part IV — Translating Advisory Needs into Solutions (W5H1 & Technical Enablers)** | | | | | |
+| Ch. 8: Translating Advisory Needs into Solution Briefs *(The W5H1 Framework — NEW CORE Skeleton)* | CORE | Translate executive intelligence needs into technology-neutral Solution Briefs without designing code *(full authoring in Task 17)* | Q3 | W5H1 Solution Translation Framework, Three-Tier Requirement Separation (*Business / Functional / Technical*), IT/Vendor Handover Bridge | Ch. 1–7 |
+| Ch. 9: Anatomy of an AI-IDSS *(Legacy Ch. 3)* | ENABLER | Explain conceptual AI-IDSS building blocks for solution evaluation | Q3 | Layered Stack × 6 Functions, RAG vs Reasoning, Scenario Engine, Decision-Science Engine, Hybrid Entity Graph, Orchestrator Contract | Ch. 1, Ch. 2, Ch. 8 |
+| Ch. 10: Data Governance, Signal Quality & Security *(Legacy Ch. 4)* | ENABLER | Ensure integrity, confidentiality, and audit readiness | Q3 | Data Lineage, PROV-DM Provenance, Entity Ontology, Signal Freshness, Reference-Class Store, Confidentiality Gate | Ch. 2, Ch. 8, Ch. 9 |
+| **Part V — Governance, Accountability & Capability Rollout** | | | | | |
+| Ch. 11: Human-in-the-Loop & Decision Accountability *(Legacy Ch. 9)* | CORE | Govern decision rights, overrides, and audit trails | Q7 | HITL Gate, Decision Rights (RACI), Calibrated Decision Record, Override Value-Add | Ch. 1, Ch. 4–6, Ch. 10 |
+| Ch. 12: The 90-Day Roadmap, Evaluation & Maintenance *(Legacy Ch. 11)* | CORE | Connect concepts to execution and outcome metrics | Q1–Q7 | 90-Day Roadmap, Outcome Metrics, Living Playbook | Ch. 1–11 |
 
 ## 7. Cross-Chapter Dependencies
 
 | Source concept / claim | Canonical home | Used by | Risk |
 |---|---|---|---|
-| AI-IDSS Identity, Intelligent Advisory, W5H1 & CORE/ENABLER/HANDOVER | Strategic North Star (`foundation/ai-idss-strategic-north-star.md`) | All chapters & handover packs | Software-engineering drift if technical details displace advisory framing |
-| AI-IDSS vs BI vs GenAI definition | Ch. 1 | Ch. 3, Ch. 6, Ch. 8, Ch. 11 | Terminology drift if redefined downstream |
+| AI-IDSS Identity, Intelligent Advisory, W5H1 & CORE/ENABLER/HANDOVER | Strategic North Star (`foundation/ai-idss-strategic-north-star.md`) & Ch. 8 | All chapters & handover packs | Software-engineering drift if technical details displace advisory framing |
+| AI-IDSS vs BI vs GenAI definition | Ch. 1 | Ch. 4, Ch. 6, Ch. 9, Ch. 12 | Terminology drift if redefined downstream |
 | Claim Typing & Evidence Boundary | Ch. 2 | All chapters | Blurring facts and inference inside memo examples |
-| Data Lineage & Confidentiality Gate | Ch. 4 | Ch. 5, Ch. 6, Ch. 7, Ch. 9, Ch. 10 | Technical designs bypassing privacy or freshness boundaries |
-| CRP / $\lambda$ & Macro-Micro Signal Transmission | Ch. 5 | Ch. 6, Ch. 7, Ch. 8, Ch. 10 | Static valuation assumptions ignoring sovereign or FX shocks |
-| Pre- & Post-Investment Mechanics | Ch. 6, Ch. 7 | Ch. 8, Ch. 9, Ch. 10, Ch. 11 | Designing executive memos disconnected from deal/portfolio economics |
-| HITL Gate & Decision Record | Ch. 9 | Ch. 10, Ch. 11 | Ambiguity over final risk ownership |
+| CRP / $\lambda$ & Macro-Micro Signal Transmission | Ch. 3 | Ch. 4, Ch. 5, Ch. 6, Ch. 7 | Static valuation assumptions ignoring sovereign or FX shocks |
+| Pre- & Post-Investment Mechanics | Ch. 4, Ch. 5 | Ch. 6, Ch. 7, Ch. 11, Ch. 12 | Designing executive memos disconnected from deal/portfolio economics |
+| W5H1 Solution Translation & 3-Tier Requirements | Ch. 8 *(+ North Star §4)* | Ch. 9, Ch. 10, Ch. 12 + Handover Index | Executives specifying code or vendors rewriting business judgment |
+| Data Lineage & Confidentiality Gate | Ch. 10 | Ch. 3, Ch. 4, Ch. 5, Ch. 7, Ch. 11 | Technical designs bypassing privacy or freshness boundaries |
+| HITL Gate & Decision Record | Ch. 11 | Ch. 7, Ch. 12 | Ambiguity over final risk ownership |
 
 ## 8. Terminology Foundation
 
@@ -145,24 +147,24 @@ This model separates **intelligence, computation, and synthesis** (AI-IDSS capab
 |---|---|---|---|---|
 | **AI-IDSS** | Institutionalized AI-enabled intelligence and decision-support capability combining governed evidence, analytical models, foresight, and human advisory workflows | Strategic, tactical & portfolio investment decisions | Not a generic chatbot, software stack, or unsupervised auto-trader | Strategic North Star / Ch. 1 |
 | **Intelligent Advisory** | Human-led discipline translating intelligence, models, and AI synthesis into clear, unbiased, decision-ready executive counsel | Boardroom & IC advisory | Not automated slide generation or unchallenged deal advocacy | Strategic North Star |
-| **W5H1 Solution Brief** | Technology-neutral specification (*What, Why, Who, Where, When, How*) translating an executive intelligence need for IT, vendors, or AI providers | Commissioning & evaluating capabilities | Not software code, database schema, or API design | Strategic North Star |
+| **W5H1 Solution Brief** | Technology-neutral specification (*What, Why, Who, Where, When, How*) translating an executive intelligence need for IT, vendors, or AI providers | Commissioning & evaluating capabilities | Not software code, database schema, or API design | Strategic North Star / Ch. 8 |
 | **CORE / ENABLER / HANDOVER** | Editorial classification separating essential executive advisory knowledge (CORE), conceptual tech/data literacy (ENABLER), and IT/vendor specs (HANDOVER) | Entire repository | Not a deletion rule for technical artifacts | Strategic North Star |
 | **Evidence Boundary** | Explicit limit stating what the evidence establishes and what it does not | All claims & memos | Not merely a bibliography | Ch. 2 |
-| **Country Risk Premium (CRP) & $\lambda$** | Incremental equity return demanded for sovereign/country risk, scaled by a company's operational exposure ($\lambda$) rather than headquarters location alone | Cross-border valuation & macro-shock modeling | Not a flat country surcharge applied identically to exporters and domestic firms | Ch. 5 |
-| **Noise-to-Signal Ratio** | Ratio of false alarms to true crisis detections in an early-warning indicator | Macro EWS calibration | Not a measure of point-forecast accuracy | Ch. 5 |
-| **Early Warning Indicator (EWI)** | Measurable signal triggering assumption review before material loss occurs | Portfolio & risk monitoring | Not a guaranteed crisis prediction | Ch. 8 |
-| **HITL Gate** | Mandatory control point where humans verify, modify, or reject AI recommendations | High-materiality decisions | Not a rubber-stamp confirmation button | Ch. 9 |
-| **Regime Shift** | Structural change in market/macro conditions invalidating historical model patterns | Model risk testing | Not routine daily volatility | Ch. 10 |
+| **Country Risk Premium (CRP) & $\lambda$** | Incremental equity return demanded for sovereign/country risk, scaled by a company's operational exposure ($\lambda$) rather than headquarters location alone | Cross-border valuation & macro-shock modeling | Not a flat country surcharge applied identically to exporters and domestic firms | Ch. 3 |
+| **Noise-to-Signal Ratio** | Ratio of false alarms to true crisis detections in an early-warning indicator | Macro EWS calibration | Not a measure of point-forecast accuracy | Ch. 3 |
+| **Early Warning Indicator (EWI)** | Measurable signal triggering assumption review before material loss occurs | Portfolio & risk monitoring | Not a guaranteed crisis prediction | Ch. 6 |
+| **HITL Gate** | Mandatory control point where humans verify, modify, or reject AI recommendations | High-materiality decisions | Not a rubber-stamp confirmation button | Ch. 11 |
+| **Regime Shift** | Structural change in market/macro conditions invalidating historical model patterns | Model risk testing | Not routine daily volatility | Ch. 7 |
 | **Decision Framing Charter** | One-page Stage 0 record of the strategic question, objectives, hard constraints, risk budget, reversibility, and PIRs | Tier 2–3 decisions | Not a project charter or a deal teaser summary | Ch. 1 |
 | **Value of Information (VoI)** | The expected improvement in decision value from resolving an uncertainty before choosing; zero if no possible answer would change the chosen option | `Unknown` triage, diligence budgeting | Not "more data is always better" | Ch. 2 |
 | **Bayesian Updating** | Revising a stated prior (anchored in a reference class) by the diagnosticity (likelihood ratio) of new evidence, reported as a banded posterior | Recurring, quantifiable risks | Not decimal-precise subjective odds; not applicable to deep uncertainty | Ch. 2 |
-| **Calibration (Brier Score)** | Mean squared error between stated probabilities and realized binary outcomes, tracked across Decision Records | Forecast accountability | Not outcome-based blame for single decisions | Ch. 2 (metric) / Ch. 9 (logging) |
+| **Calibration (Brier Score)** | Mean squared error between stated probabilities and realized binary outcomes, tracked across Decision Records | Forecast accountability | Not outcome-based blame for single decisions | Ch. 2 (metric) / Ch. 11 (logging) |
 | **Deep (Knightian) Uncertainty** | Uncertainty where the outcome space or its probabilities cannot be credibly specified | Novel regime, policy, or technology shocks | Not ordinary measurable risk | Ch. 2 |
-| **Reference Class Forecast** | An estimate anchored first in the distribution of outcomes of comparable past cases (outside view), then adjusted | Capex, timelines, IRR, exit multiples | Not management's bottom-up plan | Ch. 6 |
-| **Real Option / Staged Commitment** | A contractual right, not obligation, to expand, defer, or abandon capital after uncertainty resolves | Staged tranches, CPs, step-in rights | Not an unpriced "strategic value" plug | Ch. 6 |
-| **Winner's Curse** | Systematic overpayment by the winning bidder in common-value auctions because winning selects the most optimistic estimate | Competitive M&A and infrastructure auctions | Not bad luck | Ch. 6 |
-| **Strategy Generation Table** | Grid of decision areas and options used to construct genuinely distinct composite alternatives | Option development | Not a scoring matrix | Ch. 8 |
-| **Decision Noise** | Unwanted variability in judgments of the same case across reviewers or occasions | IC consistency | Not directional bias | Ch. 10 |
+| **Reference Class Forecast** | An estimate anchored first in the distribution of outcomes of comparable past cases (outside view), then adjusted | Capex, timelines, IRR, exit multiples | Not management's bottom-up plan | Ch. 4 |
+| **Real Option / Staged Commitment** | A contractual right, not obligation, to expand, defer, or abandon capital after uncertainty resolves | Staged tranches, CPs, step-in rights | Not an unpriced "strategic value" plug | Ch. 4 |
+| **Winner's Curse** | Systematic overpayment by the winning bidder in common-value auctions because winning selects the most optimistic estimate | Competitive M&A and infrastructure auctions | Not bad luck | Ch. 4 |
+| **Strategy Generation Table** | Grid of decision areas and options used to construct genuinely distinct composite alternatives | Option development | Not a scoring matrix | Ch. 6 |
+| **Decision Noise** | Unwanted variability in judgments of the same case across reviewers or occasions | IC consistency | Not directional bias | Ch. 7 |
 
 ## 9. Evidence Strategy
 
@@ -185,18 +187,18 @@ Each chapter passes staged Book OS Quality Gates:
 ## 11. Retrieval Strategy
 
 Readers enter via five paths:
-1. **Learning path:** sequentially Ch. 1 → Ch. 11.
+1. **Learning path:** sequentially Ch. 1 → Ch. 12.
 2. **Role-based path:** via `START-HERE.md` (repository root) or the [Strategic North Star](/foundation/ai-idss-strategic-north-star) for Investment Directors, Strategy Advisors, Contributors, or IT/Vendors.
 3. **Question-first:** start from Q1–Q7 to the owning chapter.
-4. **Artifact-first:** jump straight to *W5H1 Solution Brief* (Strategic North Star), *Macro-Micro Transmission Matrix* (Ch. 5), *Underwriting & Portfolio Checklists* (Ch. 6–7), *Decision Memo* (Ch. 8), *HITL/RACI* (Ch. 9), or *Red-Team Protocol* (Ch. 10).
+4. **Artifact-first:** jump straight to *Macro-Micro Transmission Matrix* (Ch. 3), *Underwriting & Portfolio Checklists* (Ch. 4–5), *Decision Memo* (Ch. 6), *Red-Team Protocol* (Ch. 7), *W5H1 Solution Brief* (Ch. 8 / Strategic North Star), or *HITL/RACI* (Ch. 11).
 5. **Technical handover path:** IT/vendor stakeholders enter via [`references/technical-reference-index.md`](/references/technical-reference-index) outside the primary narrative.
 
 ## 12. Foundation Decisions
 
 | Decision | Options | Chosen approach | Reason | Trade-offs | What would change it |
 |---|---|---|---|---|---|
-| Chapter structure | 11 chapters / 5 Parts (ADR 0002) vs. Executive-First 12 chapters / 5 Parts (Option A) | **Approved: Executive-First 12 chapters / 5 Parts ([ADR 0004](/decisions/0004-executive-first-12-chapter-architecture))** *(pending Task 16 migration)* | Places Core Business & Intelligent Advisory before Technical Enablers and gives W5H1 a dedicated CORE chapter | Requires one-time migration of ~555 cross-references; legacy evidence filenames preserved via mapping | Only if a future ADR supersedes ADR 0004 |
-| Sequence | Technical-before-Business (Part II before Part III) vs. Executive-First | **Approved: Executive-First (ADR 0004)** | Matches how an Investment Director thinks: North Star → Intelligence → Advisory → W5H1 & Enablers → Governance | Shifts URLs for moved chapters in Task 16 | Recorded via ADR 0004 crosswalk |
+| Chapter structure | 11 chapters / 5 Parts (ADR 0002) vs. Executive-First 12 chapters / 5 Parts (Option A) | **Migrated: Executive-First 12 chapters / 5 Parts ([ADR 0004](/decisions/0004-executive-first-12-chapter-architecture))** *(Task 16 complete; Ch. 8 authoring in Task 17)* | Places Core Business & Intelligent Advisory before Technical Enablers and gives W5H1 a dedicated CORE chapter | Requires one-time migration of internal cross-references; legacy evidence filenames preserved via mapping | Only if a future ADR supersedes ADR 0004 |
+| Sequence | Technical-before-Business (Part II before Part III) vs. Executive-First | **Migrated: Executive-First (ADR 0004)** | Matches how an Investment Director thinks: North Star → Intelligence → Advisory → W5H1 & Enablers → Governance | Shifts URLs for moved chapters (completed in Task 16) | Recorded via ADR 0004 crosswalk |
 | Language | Bilingual (ID+EN) vs. English only | **English only** | Explicit author decision (`2026-12-22`); single canonical layer without translation drift | Non-English readers require external translation if needed | Author later requests a translated edition |
 | v2.0 academic deepening | 11 chapters deepened in place vs. new 12th chapter | **11 chapters deepened in place** (ADR 0003) | Concepts sit where the Investment Director applies them; zero URL churn | Some chapters grow longer | Only if a future ADR authorizes restructuring |
 | Technical artifact boundary | Mix specs in book vs. separate Technical Reference / Handover index | **Separate Handover Index** (`references/technical-reference-index.md`) | Preserves Task 10/11 & v2.1 rigor without letting software engineering hijack the executive handbook | Requires maintaining two clear navigation tracks | Only if technical specs are later moved to a separate engineering repo |
@@ -210,7 +212,7 @@ Readers enter via five paths:
 - [x] Core questions are stable enough
 - [x] Seven North Star capability domains mapped cleanly to D1–D8
 - [x] Conceptual model is coherent
-- [x] Executive-First 12-Chapter Architecture formally approved via ADR 0004 (physical migration queued for Task 16)
+- [x] Executive-First 12-Chapter Architecture formally approved via ADR 0004 and structurally migrated in Task 16 (Ch. 8 full authoring queued for Task 17)
 - [x] Canonical terminology is identified
 - [x] Evidence, Quality, and Retrieval strategies exist
 - [x] Technical Handover artifacts clearly separated from primary executive narrative

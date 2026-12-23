@@ -1,63 +1,67 @@
-# Chapter Brief — Chapter 11: The 90-Day Roadmap, Evaluation & Maintenance
+# Chapter Brief — Chapter 11: Human-in-the-Loop & Decision Accountability
 
 ## Identity
 
-- **Chapter:** 11 (Part V — Risk Resilience & Execution; formerly Ch. 8 per ADR 0002)
-- **Purpose:** Integrate the entire handbook into an actionable execution plan: a first 90-day advisor roadmap, outcome-based evaluation metrics, and a living playbook maintenance cycle.
-- **Reader capability improved:** Sequence high-signal AI-IDSS initiatives from day one and measure success by decision quality rather than tool adoption vanity metrics.
-- **Primary question:** How should an advisor launch, evaluate, and sustain an AI-IDSS capability incrementally without stalling in pilot purgatory?
-- **Related questions:** Which metrics prove AI-IDSS actually works? What triggers a handbook or protocol update?
+- **Chapter:** 11 (Part V — Governance, Accountability & Capability Rollout | Class: **CORE**; migrated from Legacy Ch. 9 per ADR 0004)
+- **Purpose:** Define clear authority boundaries between AI-IDSS and human leaders via *HITL Gates*, *Decision Rights* (RACI), override protocols, and auditable *Decision Records*.
+- **Reader capability improved:** Design accountability mechanisms ensuring every material capital decision has a named human owner, evidence trail, and logged override rationale.
+- **Primary question:** Where must human control gates sit inside an AI-IDSS workflow, and how should approvals or overrides be documented?
+- **Related questions:** What distinguishes effective HITL from rubber-stamping? What belongs inside a Decision Record?
 
 ## Knowledge
 
 ### Canonical concepts
-- 90-Day Advisor Execution Roadmap (Days 1–30 Audit & Alignment → Days 31–60 Pilot & Guardrails → Days 61–90 Operational Cadence)
-- Outcome-Based Evaluation Metrics (vs. Activity/Model Metrics)
-- Living Playbook Maintenance Cycle
+- HITL Gate (Human-in-the-Loop vs. Human-on-the-Loop)
+- Decision Rights Matrix (RACI for AI-IDSS)
+- Override Protocol & Decision Record
 
 ### Claims
 | Claim | Type | Evidence required | Canonical source |
 |---|---|---|---|
-| Measuring AI-IDSS purely by prompt counts or dashboard logins produces vanity metrics disconnected from decision outcomes | Inference / Principle | Performance-management & AI metric-gaming literature | `research/evidence/chapter-11-evidence.md` (`E-CH11-01`, `E-CH11-02`) |
-| Phased 90-day sequencing grounded in institutional maturity diagnosis and narrow early wins outperforms big-bang rollouts | Operational Principle | Executive transition & change-management literature | `research/evidence/chapter-11-evidence.md` (`E-CH11-03`) |
-| Event-driven maintenance (triggered by drift, regulatory change, or decision-record reviews) keeps playbooks from going stale | Operational Principle | AI Management System standards & Book OS Governance | `research/evidence/chapter-11-evidence.md` (`E-CH11-04`), `core/governance.md` |
+| Rubber-stamp HITL (rapid approval without evidence verification) creates an illusion of safety without lowering risk | Governance Inference | Human-factors & AI governance literature | `research/evidence/chapter-09-evidence.md` (`E-CH09-01`..`E-CH09-03`) |
+| Logging override rationale and market context at decision time is essential for portfolio learning and auditability | Governance Principle | Decision-journaling & risk-governance literature | `research/evidence/chapter-09-evidence.md` (`E-CH09-01`..`E-CH09-03`) |
 
 ### Mechanism
-Start with one medium-frequency, bounded-risk decision workflow (*narrow high-signal pilot*), wire in a Decision Record and before/after metrics, and expand to adjacent regional portfolios only after the pilot clears committee review against pre-agreed scale or kill criteria.
+Human oversight scales with materiality and irreversibility: the higher the capital stake and the harder a decision is to unwind, the stricter the HITL gate and independent review requirement.
 
 ### Requirements / constraints
-- Avoid universal cost-savings or timeline guarantees; frame metrics as adaptable templates.
+- Align the *Decision Record* structure with `templates/decision-record.md` in Book OS.
 
 ### Alternatives
-- *Big-bang transformation:* replacing every reporting system and executive workflow at once.
+- Full automation with no human gate, or manual sign-off on every trivial signal.
 
 ### Trade-offs
-- Incremental rollouts feel slower to impatient sponsors, but dramatically cut operational risk and boost leadership adoption.
+- Strict HITL gates slow execution speed, so reserve them for decisions with material risk or irreversibility.
 
 ### Failure modes
-- *Pilot purgatory:* running endless demos that never enter the actual executive decision cadence.
-- *Unmaintained guardrails:* leaving access or freshness rules unchanged after models or data feeds shift.
+- *Accountability vacuum:* blaming "the AI recommendation" after a bad outcome.
+- *Silent override:* ignoring system warnings without documenting why.
 
 ### Counterexamples
-- Organizations with mature data lineage and existing decision journals can compress the initial 30-day audit phase.
+- Low-risk public-news tagging can run under *Human-on-the-Loop* periodic sampling.
 
 ### Practical implications
-- Provides a *90-Day Launch Checklist* and an *Outcome KPI Template* (risk-detection lead time, memo rework rate, Decision Record completeness).
+- Advisors maintain a 3-tier gate model: Tier 1 Monitored Automation, Tier 2 Advisor Review, Tier 3 Investment Committee Sign-Off.
 
 ## Evidence boundary
-- **Established:** Phased rollout logic, Goodhart metric-gaming dynamics, Balanced Scorecard leading/lagging pairing, and continuous PDCA governance.
-- **Not established:** Universal industry implementation cost/time benchmarks (`Unknown`).
+- **Established:** Governance principles and decision-rights separation.
+- **Not established:** Transaction-level legal sign-off rules (general supervisory expectations across Indonesia OJK, MAS FEAT, HKMA ART, and Japan METI/FSA are logged in `research/evidence/regulatory-and-standards-landscape.md`, while binding legal sign-off remains with local counsel).
 
 ## Cross-references
-- **Depends on:** Ch. 1–10
-- **Used by:** —
-- **Related chapters:** Ch. 1 (mandate), Ch. 9 (decision record), Ch. 10 (red-team)
+- **Depends on:** Ch. 1, Ch. 10, Ch. 4, Ch. 5, Ch. 6
+- **Used by:** Ch. 7, Ch. 12
+- **Related chapters:** Ch. 6 (decision memos), Ch. 7 (automation bias)
 
 ## Retrieval metadata
-- **Questions:** What should an AI-IDSS Advisor do in the first 90 days? How do we measure AI-IDSS ROI and impact?
-- **Concepts:** 90-Day Roadmap, Outcome Metrics, Living Playbook
-- **Cases:** Onboarding a new advisor or launching a regional AI-IDSS function
-- **Red flags:** KPIs limited to active-user counts or feature releases
+- **Questions:** Who owns an AI-assisted decision? How do we avoid rubber-stamp HITL? What goes into a Decision Record?
+- **Concepts:** HITL Gate, Decision Rights (RACI), Override Protocol, Decision Record
+- **Cases:** Documenting a Regional Director's override of an AI risk flag
+- **Red flags:** Missing named human decision owner
+
+## v2.0 Additions (ADR 0003)
+
+- **Official Federal Reserve SR 11-7 Reference:** Replaces third-party mirror (`REF-04`) with the official `federalreserve.gov` URL.
+- **Calibrated Decision Record & Override Value-Add:** Adds structured *Probabilistic Forecast Band*, *Reference Class Benchmark*, *W3C PROV-DM Lineage ID*, and *Outcome Resolution / Brier Score* fields (Brier, 1950; Mellers et al., 2015) plus quarterly tracking of whether human overrides added or destroyed value relative to Layer 2 baselines.
 
 ## Chapter gate
 - [x] Purpose is clear

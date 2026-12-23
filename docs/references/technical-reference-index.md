@@ -78,7 +78,7 @@
 | **MVP Prioritization Review** | [`reviews/review-v2.1-mvp-prioritization.md`](https://github.com/huda-salam/ai-idss-handbook/blob/main/reviews/review-v2.1-mvp-prioritization.md) | Independent assessment of MVP scope and dependency boundaries. |
 
 - **What it contains:** Logical decomposition of eight investment capabilities into seven reusable models (`M1`–`M7`), dependency graphs, multi-criteria MVP ranking, and a phased capability roadmap.
-- **When it should be used:** During Days 1–30 capability scoping (alongside Chapter 11) when deciding *which* intelligence capability to commission first via a W5H1 Solution Brief.
+- **When it should be used:** During Days 1–30 capability scoping (alongside Chapter 12) when deciding *which* intelligence capability to commission first via a W5H1 Solution Brief.
 - **Who should use it:** Strategy & Intelligence Advisor, IT Business Analysts, Solution Architects, and Pilot Sponsors.
 - **Business or advisory capability supported:** Multi-capability strategic roadmapping and avoiding premature Knowledge Graph or full-EWS over-engineering.
 - **What must be defined or approved before IT/vendor implementation:** Executive selection of the target Phase 1 workflow via W5H1 Solution Brief and alignment with firm data availability, NDA retention, and DAM boundaries.

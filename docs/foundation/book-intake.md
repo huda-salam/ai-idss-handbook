@@ -1,6 +1,6 @@
 # Book Intake — AI-IDSS Handbook
 
-> **Status:** **Confirmed & Strategically Aligned** — Current recorded release: [Release v2.0](/releases/release-v2.0) (English-only canonical edition; Asia Regional + International governance scope per [ADR 0001](/decisions/0001-bootstrap-decisions), [ADR 0002](/decisions/0002-core-business-and-macro-micro-expansion), and [ADR 0003](/decisions/0003-v2-academic-and-decision-science-deepening); aligned with [AI-IDSS Strategic North Star](/foundation/ai-idss-strategic-north-star)).
+> **Status:** **Confirmed & Strategically Aligned** — Active canonical architecture: [ADR 0004](/decisions/0004-executive-first-12-chapter-architecture) (12 Chapters / 5 Parts, migrated in Task 16; Ch. 8 W5H1 skeleton pending Task 17 authoring). Current recorded release: [Release v2.0](/releases/release-v2.0) (English-only canonical edition; Asia Regional + International governance scope; aligned with [AI-IDSS Strategic North Star](/foundation/ai-idss-strategic-north-star)).
 
 ## 1. Book Identity
 
@@ -110,10 +110,10 @@ After reading this handbook, the reader will be able to:
 ## 10. Constraints
 
 - **Source of truth:** Canonical Markdown files in the repository; VitePress (`docs/`) serves as the web presentation layer.
-- **Unresolved editorial decision:** Task 12 (`reviews/task-12-editorial-alignment-audit.md`) recommends an executive-first 12-chapter architecture (adding a dedicated W5H1 chapter and moving Core Business ahead of Technical Enablers). That structural change remains **pending explicit author approval** via a future ADR; the canonical Release v2.0 11-chapter structure remains active until then.
+- **Architecture status:** [ADR 0004](/decisions/0004-executive-first-12-chapter-architecture) approved the executive-first 12-chapter / 5-part architecture (migrated structurally in Task 16; full authoring of Chapter 8 W5H1 is scheduled for Task 17 prior to the next formal release).
 
 ## 11. Ongoing Unknowns
 
-- Cross-firm empirical ROI of AI-IDSS deployments in Asian investment offices (measured per organization via Chapter 11 baseline metrics).
+- Cross-firm empirical ROI of AI-IDSS deployments in Asian investment offices (measured per organization via Chapter 12 baseline metrics).
 - Evolving country-level rules on autonomous *agentic AI* execution in banking/capital markets (active quarterly monitoring item).
 - Firm-specific sponsor decisions (`OD-01`–`OD-07` in the Technical Reference Index) required before any organization commissions an internal pilot implementation.

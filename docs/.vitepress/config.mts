@@ -20,7 +20,7 @@ export default defineConfig({
         items: [
           { text: 'Book Foundation', link: '/foundation/book-foundation' },
           { text: 'Editorial Audit (Task 12)', link: '/reviews/task-12-executive-summary' },
-          { text: 'Decision Records', link: '/decisions/0003-v2-academic-and-decision-science-deepening' },
+          { text: 'Decision Records (ADR 0004)', link: '/decisions/0004-executive-first-12-chapter-architecture' },
           { text: 'Reviews', link: '/reviews/review-012-v2-academic-deepening' },
           { text: 'Book OS Core', link: '/core/principles' },
           { text: 'Book OS Workflow', link: '/workflow/ai-repository-operating-model' }
@@ -42,7 +42,7 @@ export default defineConfig({
       ],
       '/chapters/': [
         {
-          text: 'Part I — Mandate, Framing & Reasoning Discipline',
+          text: 'Part I — Strategic North Star, Mandate & Epistemic Discipline',
           items: [
             { text: 'Ch. 1: The Advisor Mandate', link: '/chapters/chapter-01/' },
             { text: 'Ch. 1 Brief', link: '/chapters/chapter-01/brief' },
@@ -51,60 +51,62 @@ export default defineConfig({
           ]
         },
         {
-          text: 'Part II — Technical Architecture & Data',
+          text: 'Part II — Strategic, Investment & Risk Intelligence',
           items: [
-            { text: 'Ch. 3: Anatomy of an AI-IDSS', link: '/chapters/chapter-03/' },
+            { text: 'Ch. 3: Country Macro, Sector Micro & IDSS', link: '/chapters/chapter-03/' },
             { text: 'Ch. 3 Brief', link: '/chapters/chapter-03/brief' },
-            { text: 'Ch. 4: Data Governance & Security', link: '/chapters/chapter-04/' },
-            { text: 'Ch. 4 Brief', link: '/chapters/chapter-04/brief' }
+            { text: 'Ch. 4: Deal Sourcing & Underwriting', link: '/chapters/chapter-04/' },
+            { text: 'Ch. 4 Brief', link: '/chapters/chapter-04/brief' },
+            { text: 'Ch. 5: Portfolio, Restructuring & Exit', link: '/chapters/chapter-05/' },
+            { text: 'Ch. 5 Brief', link: '/chapters/chapter-05/brief' }
           ]
         },
         {
-          text: 'Part III — Core Business: Macro-Micro & Investment',
+          text: 'Part III — Intelligent Advisory & Decision Resilience',
           items: [
-            { text: 'Ch. 5: Country Macro, Sector Micro & IDSS', link: '/chapters/chapter-05/' },
-            { text: 'Ch. 5 Brief', link: '/chapters/chapter-05/brief' },
-            { text: 'Ch. 6: Deal Sourcing & Underwriting', link: '/chapters/chapter-06/' },
+            { text: 'Ch. 6: Decision Memos & EWS', link: '/chapters/chapter-06/' },
             { text: 'Ch. 6 Brief', link: '/chapters/chapter-06/brief' },
-            { text: 'Ch. 7: Portfolio, Restructuring & Exit', link: '/chapters/chapter-07/' },
+            { text: 'Ch. 7: Red-Teaming & Bias', link: '/chapters/chapter-07/' },
             { text: 'Ch. 7 Brief', link: '/chapters/chapter-07/brief' }
           ]
         },
         {
-          text: 'Part IV — Executive Operations & Governance',
+          text: 'Part IV — Translating Advisory Needs (W5H1 & Technical Enablers)',
           items: [
-            { text: 'Ch. 8: Decision Memos & EWS', link: '/chapters/chapter-08/' },
+            { text: 'Ch. 8: W5H1 Solution Briefs (Skeleton)', link: '/chapters/chapter-08/' },
             { text: 'Ch. 8 Brief', link: '/chapters/chapter-08/brief' },
-            { text: 'Ch. 9: HITL & Accountability', link: '/chapters/chapter-09/' },
-            { text: 'Ch. 9 Brief', link: '/chapters/chapter-09/brief' }
+            { text: 'Ch. 9: Anatomy of an AI-IDSS (Enabler)', link: '/chapters/chapter-09/' },
+            { text: 'Ch. 9 Brief', link: '/chapters/chapter-09/brief' },
+            { text: 'Ch. 10: Data Governance & Security (Enabler)', link: '/chapters/chapter-10/' },
+            { text: 'Ch. 10 Brief', link: '/chapters/chapter-10/brief' }
           ]
         },
         {
-          text: 'Part V — Risk Resilience & Execution',
+          text: 'Part V — Governance, Accountability & Capability Rollout',
           items: [
-            { text: 'Ch. 10: Red-Teaming & Bias', link: '/chapters/chapter-10/' },
-            { text: 'Ch. 10 Brief', link: '/chapters/chapter-10/brief' },
-            { text: 'Ch. 11: 90-Day Roadmap & Evaluation', link: '/chapters/chapter-11/' },
-            { text: 'Ch. 11 Brief', link: '/chapters/chapter-11/brief' }
+            { text: 'Ch. 11: HITL & Accountability', link: '/chapters/chapter-11/' },
+            { text: 'Ch. 11 Brief', link: '/chapters/chapter-11/brief' },
+            { text: 'Ch. 12: 90-Day Roadmap & Evaluation', link: '/chapters/chapter-12/' },
+            { text: 'Ch. 12 Brief', link: '/chapters/chapter-12/brief' }
           ]
         }
       ],
       '/research/': [
         {
-          text: 'Research & Evidence',
+          text: 'Research & Evidence (ADR 0004 Mapped)',
           items: [
             { text: 'Asia & International AI Governance', link: '/research/regulatory-and-standards-landscape' },
-            { text: 'Chapter 1 Evidence Review', link: '/research/chapter-01-evidence' },
-            { text: 'Chapter 2 Evidence Review', link: '/research/chapter-02-evidence' },
-            { text: 'Chapter 3 Evidence Review', link: '/research/chapter-03-evidence' },
-            { text: 'Chapter 4 Evidence Review', link: '/research/chapter-04-evidence' },
-            { text: 'Chapter 5 Evidence Review', link: '/research/chapter-05-evidence' },
-            { text: 'Chapter 6 Evidence Review', link: '/research/chapter-06-evidence' },
-            { text: 'Chapter 7 Evidence Review', link: '/research/chapter-07-evidence' },
-            { text: 'Chapter 8 Evidence Review', link: '/research/chapter-08-evidence' },
-            { text: 'Chapter 9 Evidence Review', link: '/research/chapter-09-evidence' },
-            { text: 'Chapter 10 Evidence Review', link: '/research/chapter-10-evidence' },
-            { text: 'Chapter 11 Evidence Review', link: '/research/chapter-11-evidence' }
+            { text: 'Ch. 1 Evidence (Legacy Ch. 1 Log)', link: '/research/chapter-01-evidence' },
+            { text: 'Ch. 2 Evidence (Legacy Ch. 2 Log)', link: '/research/chapter-02-evidence' },
+            { text: 'Ch. 3 Evidence (Legacy Ch. 5 Log)', link: '/research/chapter-05-evidence' },
+            { text: 'Ch. 4 Evidence (Legacy Ch. 6 Log)', link: '/research/chapter-06-evidence' },
+            { text: 'Ch. 5 Evidence (Legacy Ch. 7 Log)', link: '/research/chapter-07-evidence' },
+            { text: 'Ch. 6 Evidence (Legacy Ch. 8 Log)', link: '/research/chapter-08-evidence' },
+            { text: 'Ch. 7 Evidence (Legacy Ch. 10 Log)', link: '/research/chapter-10-evidence' },
+            { text: 'Ch. 9 Evidence (Legacy Ch. 3 Log)', link: '/research/chapter-03-evidence' },
+            { text: 'Ch. 10 Evidence (Legacy Ch. 4 Log)', link: '/research/chapter-04-evidence' },
+            { text: 'Ch. 11 Evidence (Legacy Ch. 9 Log)', link: '/research/chapter-09-evidence' },
+            { text: 'Ch. 12 Evidence (Legacy Ch. 11 Log)', link: '/research/chapter-11-evidence' }
           ]
         }
       ],

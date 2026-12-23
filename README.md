@@ -2,7 +2,8 @@
 
 **AI-IDSS Strategy & Intelligence Advisor for the Investment Director**
 
-> **Current Recorded Release:** [Release v2.0](releases/release-v2.0.md) *(11 Chapters / 5 Parts + 4-Card Executive Pocket Playbook; English-only canonical edition; Asia Regional & International governance scope)*  
+> **Current Recorded Release:** [Release v2.0](releases/release-v2.0.md) *(originally published as 11 Chapters / 5 Parts + 4-Card Executive Pocket Playbook; English-only canonical edition; Asia Regional & International governance scope)*  
+> **Active Canonical Architecture ([ADR 0004](decisions/0004-executive-first-12-chapter-architecture.md)):** **Executive-First 12 Chapters / 5 Parts** *(structural migration completed in Task 16; [Chapter 8 (W5H1)](chapters/chapter-08/index.md) is currently a CORE structural skeleton pending Task 17 full authoring prior to the next formal release)*  
 > **Strategic Compass:** [AI-IDSS Strategic North Star](foundation/ai-idss-strategic-north-star.md)
 
 ---
@@ -76,12 +77,12 @@ To keep the primary narrative focused on executive judgment rather than software
 |---|---|---|
 | [`START-HERE.md`](START-HERE.md) | Role-based entry guide for Directors, Advisors, Contributors, and IT/Vendors | First-time visitors |
 | [`foundation/`](foundation/ai-idss-strategic-north-star.md) | [Strategic North Star](foundation/ai-idss-strategic-north-star.md), [Book Foundation](foundation/book-foundation.md), [Book Intake](foundation/book-intake.md), [Knowledge Architecture](foundation/architecture.md) | Strategic & editorial anchor |
-| [`chapters/`](chapters/chapter-01/index.md) | Canonical **Release v2.0** handbook: 11 Chapters across 5 Parts *(Ch. 1–11)* | Sequential or topic reading |
-| [`playbook/`](playbook/index.md) | **Executive Pocket Playbook (v2.0)** — 4 field cards for 2–4 minute pre-IC execution | Fast boardroom application |
+| [`chapters/`](chapters/chapter-01/index.md) | Canonical **ADR 0004** handbook: **12 Chapters across 5 Parts** *(Ch. 1–12; Ch. 8 W5H1 skeleton pending Task 17 authoring; Ch. 9–10 ENABLER)* | Sequential or topic reading |
+| [`playbook/`](playbook/index.md) | **Executive Pocket Playbook (v2.0)** — 4 field cards for 2–4 minute pre-IC execution *(Card 5 W5H1 scheduled for Task 17)* | Fast boardroom application |
 | [`references/technical-reference-index.md`](references/technical-reference-index.md) | **Supporting Technical Reference & IT/Vendor Handover Index** *(Task 10, Task 11 Rev 2.0, Pilot Operating Pack, Readiness & Acceptance Specs)* | IT, vendors & solution evaluators |
-| [`research/evidence/`](research/evidence/regulatory-and-standards-landscape.md) | Verified primary-source evidence logs (`E-CH01`–`E-CH11`) and Asia/International AI governance landscape | Evidence verification |
-| [`decisions/`](decisions/0003-v2-academic-and-decision-science-deepening.md) | Architecture Decision Records (`ADR 0001`–`0003`) | Editorial history |
-| [`reviews/`](reviews/task-12-executive-summary.md) | QA reviews, [Task 12 Editorial Alignment Audit](reviews/task-12-editorial-alignment-audit.md) *(incl. proposed 12-chapter architecture pending author approval)*, and v2.1 design reviews | Governance & audit trail |
+| [`research/evidence/`](research/evidence/regulatory-and-standards-landscape.md) | Verified primary-source evidence logs (`chapter-01..11-evidence.md` preserved without rename + mapped to ADR 0004 chapters) and Asia/International AI governance landscape | Evidence verification |
+| [`decisions/`](decisions/0004-executive-first-12-chapter-architecture.md) | Architecture Decision Records (`ADR 0001`–`0004`, incl. approved 12-chapter executive-first architecture) | Editorial history |
+| [`reviews/`](reviews/task-16-structural-migration-verification.md) | QA reviews, [Task 15 Migration Map](reviews/task-15-chapter-migration-map.md), [Task 16 Migration Verification](reviews/task-16-structural-migration-verification.md), and v2.1 design reviews | Governance & audit trail |
 | [`releases/`](releases/release-v2.0.md) | Formal release records (`v1.0`, `v1.1`, `v2.0`) | Release history |
 | [`docs/`](docs/index.md) | VitePress documentation site source mirroring canonical handbook content | Web presentation |
 | [`core/`](core/principles.md), [`workflow/`](workflow/ai-repository-operating-model.md), [`templates/`](templates/chapter-brief.md) | Inherited **Book OS** authoring, epistemic, and QA operating system | Contributors & editors |

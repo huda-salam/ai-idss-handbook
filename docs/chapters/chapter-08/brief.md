@@ -1,76 +1,55 @@
-# Chapter Brief — Chapter 8: Decision Memos & Early Warning Systems
+# Chapter Brief — Chapter 8: Translating Advisory Needs into Solution Briefs (The W5H1 Framework)
 
 ## Identity
 
-- **Chapter:** 8 (Part IV — Executive Operations & Governance; formerly Ch. 5 per ADR 0002)
-- **Purpose:** Turn complex technical, macroeconomic, and investment outputs into high-density executive decision instruments: the *Decision Memo* and the *Early Warning System (EWS)*.
-- **Reader capability improved:** Draft 1–2 page decision briefs that executives can act on immediately while preserving transparency around assumptions, trade-offs, and red flags.
-- **Primary question:** How do we package AI-IDSS signals and uncertainty into executive decision memos and early warning indicators that scan rapidly?
-- **Related questions:** How do we avoid alert fatigue? Which elements are mandatory in every decision memo?
+- **Chapter:** 8 (Part IV — Translating Advisory Needs into Solutions: W5H1 & Technical Enablers)
+- **Content Class:** **CORE** *(NEW chapter established by [ADR 0004](/decisions/0004-executive-first-12-chapter-architecture))*
+- **Authoring Status:** **Task 16 Structural Skeleton Only** — Full chapter prose, worked examples, reusable worksheet (`templates/w5h1-solution-brief.md`), Executive Pocket Playbook Card 5 (`playbook/w5h1-solution-brief-card.md`), and non-colliding evidence log (`research/evidence/w5h1-solution-translation-evidence.md`) are reserved for **Task 17**.
+- **Purpose:** Equip the Investment Director and AI-IDSS Strategy & Intelligence Advisor with a technology-neutral **W5H1 Solution Translation Framework** (*What, Why, Who, Where, When, How*) to specify required intelligence capabilities, separate business/functional requirements from technical implementation, and evaluate IT or vendor proposals without writing software code.
+- **Reader capability improved:** Translate any executive intelligence or decision-support need into an actionable, governance-ready **W5H1 Solution Brief** that IT, vendors, or AI solution providers can build against and leadership can objectively accept or reject.
+- **Primary question:** *How does an Investment Director or Strategy Advisor specify a required AI-IDSS capability and evaluate IT or vendor proposals without designing software code?*
+- **Related questions:** Where does the executive's responsibility end and IT/vendor technical specification begin? How do we prevent vague AI requests from turning into unused chatbots or unverified black boxes?
 
 ## Knowledge
 
 ### Canonical concepts
-- Executive Decision Memo Structure (Context → Recommendation → Evidence/Assumptions → Trade-offs → Unknowns → Decision Needed)
-- Early Warning Indicator (EWI) & Threshold Design
-- Red Flag Escalation Signal
+- **W5H1 Solution Translation Framework** (*What, Why, Who, Where, When, How* — seeded from [`foundation/ai-idss-strategic-north-star.md`](/foundation/ai-idss-strategic-north-star) §4)
+- **Three-Tier Requirement Separation** (*Business/Decision Requirements* vs. *Functional Solution Requirements* vs. *Technical Implementation Specifications*)
+- **W5H1 Solution Brief** (technology-neutral commissioning and evaluation artifact)
+- **Handover Bridge Protocol** (connecting approved W5H1 Briefs to ENABLER Ch. 9–10 and HANDOVER specs in [`references/technical-reference-index.md`](/references/technical-reference-index))
 
-### Claims
-| Claim | Type | Evidence required | Canonical source |
+### Planned Claims & Evidence Plan *(To Be Verified in Task 17)*
+| Claim / Requirement Area | Type | Evidence Plan (Task 17) | Target Evidence Log |
 |---|---|---|---|
-| Executives require decision framing (options, opportunity cost, reversal triggers) rather than raw model metric dumps | Advisory Practice | Executive communication & decision-science literature | `research/evidence/chapter-08-evidence.md` (`E-CH08-01`) |
-| EWIs without pre-agreed action triggers create alert fatigue rather than risk reduction | Operational Inference | Early-warning system design principles & Ch. 5 KLR noise-to-signal framing | `research/evidence/chapter-08-evidence.md` (`E-CH08-02`) + Ch. 5 KLR |
+| Separating business/decision needs and functional behavior from technical implementation reduces specification drift and vendor lock-in | Conceptual / Standards | Systems & requirements engineering standards (ISO/IEC/IEEE 29148) + investment governance sources | `research/evidence/w5h1-solution-translation-evidence.md` (`E-W5H1-01..`, TBD Task 17) |
+| Executive acceptance criteria must test decision usefulness, deterministic math reproducibility, staleness handling, and confidentiality boundaries | Operational / Standard | NIST AI RMF, ISO/IEC 42001, and Phase 1 pilot acceptance framing | `research/evidence/w5h1-solution-translation-evidence.md` (`E-W5H1-01..`, TBD Task 17) |
 
-### Mechanism
-Executive communication runs in two modes: *pull* (decision memos ahead of committee reviews) and *push* (EWIs when macro, micro, or portfolio signals breach thresholds). Both must link every material claim back to traceable evidence.
+### Mechanism *(Outline for Task 17)*
+An executive who hands IT or a vendor a vague AI wish list invites generic demos; an executive who dictates software stacks micromanages engineering and absorbs technical risk. The W5H1 framework structures the boundary: leadership owns **Tier 1 (Business/Decision Requirements)**, co-authors **Tier 2 (Functional Solution Requirements)** via W5H1, and verifies **Tier 3 (Technical Implementation Specifications)** delivered by IT/vendors against explicit governance and acceptance criteria.
 
 ### Requirements / constraints
-- Every memo example must explicitly separate *Fact*, *Inference*, and *Unknown* (referencing Ch. 2) and connect to investment economics (Ch. 5–7).
-
-### Alternatives
-- Sending 40-slide raw dashboard exports before committee meetings.
-
-### Trade-offs
-- Short memos force disciplined pruning, which requires linking technical appendices so depth remains available on demand.
-
-### Failure modes
-- *Alert fatigue:* flooding leadership with unprioritized amber warnings.
-- *Buried decision:* forcing readers to scan five pages to discover what action is requested.
-
-### Counterexamples
-- During acute market shocks, a 3-bullet flash alert outperforms a full 2-page memo.
-
-### Practical implications
-- Provides a reusable *1-Page Executive Decision Memo* template and an *EWI Trigger → Owner → Action* matrix.
+- Keep strictly technology-neutral and vendor-agnostic (CORE executive advisory level; no coding tutorials, database schemas, or API payloads).
+- Anchor directly to [`foundation/ai-idss-strategic-north-star.md`](/foundation/ai-idss-strategic-north-star) §4.
+- Bridge cleanly into ENABLER Chapters 9–10 and HANDOVER [`references/technical-reference-index.md`](/references/technical-reference-index).
 
 ## Evidence boundary
-- **Established:** Executive information-design principles consistent with Ch. 2 epistemic rules and Ch. 5 EWS signal calibration.
-- **Not established:** Specific tooling integrations (e.g., Slack, email, BI connectors).
+- **Established (Task 16 Skeleton):** Structural role, canonical concept ownership, and W5H1 baseline defined in [`foundation/ai-idss-strategic-north-star.md`](/foundation/ai-idss-strategic-north-star) §4 and [ADR 0004](/decisions/0004-executive-first-12-chapter-architecture).
+- **Deferred to Task 17:** Full primary-source evidence verification in `research/evidence/w5h1-solution-translation-evidence.md` (`E-W5H1-01..`), full prose drafting, reusable worksheet, and Pocket Card 5.
 
 ## Cross-references
-- **Depends on:** Ch. 2, Ch. 3, Ch. 5, Ch. 6, Ch. 7
-- **Used by:** Ch. 9, Ch. 10, Ch. 11
-- **Related chapters:** Ch. 2 (claim typing), Ch. 5 (macro EWS signals), Ch. 9 (escalation protocols)
+- **Depends on:** Ch. 1 (Decision Framing & Human Authority), Ch. 2 (Epistemic Discipline), Ch. 3–5 (Strategic & Investment Intelligence needs), Ch. 6–7 (Decision Memos, EWS & Red-Teaming)
+- **Used by:** Ch. 9 (Architectural Boundaries — ENABLER), Ch. 10 (Knowledge & Confidentiality Governance — ENABLER), Ch. 11 (HITL & Decision Accountability), Ch. 12 (90-Day Capability Rollout)
+- **Supporting Handover Bridge:** [`references/technical-reference-index.md`](/references/technical-reference-index)
 
 ## Retrieval metadata
-- **Questions:** How should I format an AI-assisted decision memo? How do I design EWIs without creating alert spam?
-- **Concepts:** Decision Memo, Early Warning Indicator, Red Flag, Alert Fatigue
-- **Cases:** Preparing a regional Investment Committee brief
-- **Red flags:** Memos missing *what would change our mind* triggers
+- **Questions:** How do I specify an AI-IDSS tool for IT or a vendor without writing code? What is a W5H1 Solution Brief? How do Business, Functional, and Technical requirements differ?
+- **Concepts:** W5H1 Solution Translation Framework, Three-Tier Requirement Separation, W5H1 Solution Brief, IT/Vendor Handover Bridge
+- **Cases:** Commissioning an Early Warning Intelligence or Deal-Diligence capability from IT or an external vendor
+- **Red flags:** Buying vendor AI demos without a target decision; executives specifying databases/LLMs instead of decision outcomes; vendors proposing black-box tools without acceptance criteria
 
-## v2.0 Additions (ADR 0003)
-
-- **Strategy Generation Table:** Adds Howard's (1988) structured method to generate genuinely distinct multi-lever alternatives (closing Advisory Workflow Step 6).
-- **Non-False-Precision MCDA Trade-Off & Dominance Protocol:** Operationalizes Keeney & Raiffa (1976) to eliminate dominated options and compare financial vs. non-financial trade-offs without arbitrary weighted-sum theater (closing Step 11).
-- **Bayesian Base-Rate Fallacy & VoI Memo Gate:** Connects KLR noise-to-signal directly to Bayesian Positive Predictive Value (PPV) in §4.1 and surfaces VoI decision-flip status inside the Decision Memo template.
-
-## Chapter gate
-- [x] Purpose is clear
-- [x] Primary question is answerable
-- [x] Concepts have canonical ownership
-- [x] Important claims have evidence plans
-- [x] Mechanism is explained where needed
-- [x] Alternatives / trade-offs are addressed where material
-- [x] Failure modes or boundaries are considered
-- [x] Cross-references are consistent
-- [x] Retrieval metadata is useful
+## Chapter gate *(Pending Task 17 Full Authoring)*
+- [x] Structural slot & canonical ownership locked (ADR 0004 / Task 16)
+- [x] Primary question and CORE scope defined
+- [ ] Full prose & worked examples drafted (Task 17)
+- [ ] Non-colliding evidence log `w5h1-solution-translation-evidence.md` verified (Task 17)
+- [ ] Reusable worksheet `templates/w5h1-solution-brief.md` & Pocket Card 5 published (Task 17)

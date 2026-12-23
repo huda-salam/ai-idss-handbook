@@ -1,5 +1,7 @@
 # Evidence Review — Chapter 7: Portfolio Management, Value Creation, Restructuring & Exit (Post-Investment)
 
+> **ADR 0004 Chapter Mapping:** Backs **Chapter 5** (Part II — *CORE*; migrated from Legacy Ch. 7). Preserved filename & `E-CH07-xx` IDs per ADR 0004.
+
 - **Target chapter:** Chapter 7 (Part III — Core Business: Macro-Micro Economics & Investment Mechanics in Asia)
 - **Reviewer:** Book OS Research & Evidence Pass
 - **Verification date:** December 22, 2026

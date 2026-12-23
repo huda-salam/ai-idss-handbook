@@ -1,5 +1,7 @@
 # Evidence Review — Chapter 5: Country Macroeconomics, Sector Microeconomics & AI-IDSS Signal Transmission
 
+> **ADR 0004 Chapter Mapping:** Backs **Chapter 3** (Part II — *CORE*; migrated from Legacy Ch. 5). Preserved filename & `E-CH05-xx` IDs per ADR 0004.
+
 - **Target chapter:** Chapter 5 (Part III — Core Business: Macro-Micro Economics & Investment Mechanics in Asia)
 - **Reviewer:** Book OS Research & Evidence Pass
 - **Verification date:** December 22, 2026

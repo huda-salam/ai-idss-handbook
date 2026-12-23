@@ -1,173 +1,149 @@
-# Chapter 7: Portfolio Management, Value Creation, Restructuring & Exit (Post-Investment)
+# Chapter 7: Red-Teaming, Failure Modes & Cognitive Bias
 
-> **Status:** v3.0 (v2.0 Academic Deepening — [ADR 0003](/decisions/0003-v2-academic-and-decision-science-deepening): adds Explicit Altman EMS Formula & Scale Reconciliation, Prospect Theory Zombie-Asset Diagnosis, Portfolio Risk Budget/CVaR & Restructuring Bargaining) | **Part III:** Core Business: Macro-Micro Economics & Investment Mechanics in Asia | **Evidence Basis:** [Chapter 7 Evidence Review](/research/chapter-07-evidence)
+> **Status:** v3.0 (v2.0 Academic Deepening — [ADR 0003](/decisions/0003-v2-academic-and-decision-science-deepening): adds Decision Noise Hygiene, Bansal et al. 2021 Explanation-Induced Over-Reliance, Dietvorst et al. 2015 Citation & Repaired Drift/Regime DOIs) | **Part III — Intelligent Advisory & Decision Resilience** | **Class:** **CORE**
 
 ---
 
 ## 1. Executive Snapshot
 
-- **Core Question:** How does an investment organization manage portfolio risk, create operational value, handle distress, and execute exits—and how does AI-IDSS power post-investment monitoring?
-- **Core Mechanism:** Closing a deal (Ch. 6) does not lock in returns; it merely starts the clock. Post-investment management anchors live operating telemetry (Layer 1) directly against the **original underwriting thesis** and **macro baseline** (Ch. 5), runs deterministic covenant-headroom, solvency, and cross-portfolio correlation stress tests (Layer 2), and triggers timely human intervention—whether **value-creation acceleration**, **out-of-court restructuring**, or **exit execution**—long before quarterly audited statements confirm trouble.
-- **Executive Takeaway:** Relying on lagged quarterly PDF board packs and monitoring each company in isolation guarantees late intervention. Advisors must enforce three evergreen post-investment rules: (1) track **operational cash & working-capital telemetry** monthly/weekly rather than waiting for quarterly accounting closes, (2) measure **portfolio-wide downside correlation** across shared FX, rate, and sector shocks, and (3) require **explicit thesis-invalidation and turnaround gates** to prevent zombie assets from draining capital.
+- **Core Question:** How can we systematically break an AI-assisted recommendation before markets or operational reality do it for us?
+- **Core Mechanism:** AI-IDSS failures rarely announce themselves with an error screen; they fail **silently and fluently** through six technical failure modes (*Data Drift, Model/Concept Drift, Structural Regime Shift, Hallucination, Silent Staleness, and Indirect Prompt Injection*) compounded by human cognitive traps (*Automation Bias, Algorithm Aversion, Anchoring, and Redundant-Signal Overconfidence*). **Structured Red-Teaming** inverts normal advocacy by using **Prospective Hindsight (Premortems)** (`E-CH10-02`) to hunt for hidden break-points before capital is committed.
+- **Executive Takeaway:** Never treat a clean historical backtest as proof of future resilience. Before any Tier 3 capital commitment (Ch. 11), run a structured **Red-Team & Premortem Protocol**—starting from the assumption that the investment has *already failed*—to surface the exact macro, micro, data, or governance crack that breaks the thesis.
 
 ::: tip Evidence Boundary
-Post-investment value-creation pillars (financial, governance, and operational engineering) and exit-cycle dynamics are grounded in Kaplan & Strömberg (2009, *Journal of Economic Perspectives*, `E-CH07-01`); composite financial-distress scoring (Emerging Market Score / Z''-Score) is grounded in Altman (1968; 2005, *Emerging Markets Review*, `E-CH07-02`); asymmetric downside correlation in bear markets is grounded in Longin & Solnik (2001, *Journal of Finance*, `E-CH07-03`); prospect-theory loss-domain risk-seeking, portfolio risk budgeting (Markowitz vs. Black-Litterman & CVaR), and restructuring bargaining are grounded in Kahneman & Tversky (1979), Markowitz (1952), Black & Litterman (1992), Rockafellar & Uryasev (2000), Kelly (1956), and Schelling (1960) (`E-CH07-04`). Country-specific insolvency procedures and exact market exit timing are flagged as `Unknown` and require local restructuring counsel and continuous exit readiness.
+Cognitive bias mechanisms (anchoring, representativeness, availability, and redundant-input overconfidence) are grounded in Tversky & Kahneman (1974, *Science*, `E-CH10-01`); decision noise hygiene is grounded in Kahneman, Sibony & Sunstein (2021, `E-CH10-04`); automation bias (*omission* vs. *commission* errors), algorithm aversion, and explanation-induced over-reliance are grounded in Parasuraman & Manzey (2010, `E-CH01-03`), Dietvorst, Simmons & Massey (2015, `E-CH01-06`), and Bansal et al. (2021, *ACM CHI*, `E-CH10-04`); premortem prospective hindsight is grounded in Klein (2007, *Harvard Business Review*, `E-CH10-02`); concept drift and structural regime switching are grounded in Gama et al. (2014, *ACM Computing Surveys*) and Hamilton (1989, *Econometrica*, `E-CH10-03`). Firm-specific loss-reduction rates and novel geopolitical shock timing remain `Unknown`.
 :::
 
 ---
 
-## 2. The Evergreen Post-Investment Radar: What You Must Watch
+## 2. The Evergreen Resilience Radar: What You Must Watch
 
-Once capital is deployed, market headlines fluctuate daily—but the **six structural vital signs** an advisor must monitor across a portfolio remain timeless:
-
-| Post-Investment Lens | What You Must Watch (Time-Independent) | Red Flag (Early Stress Signal) | AI-IDSS Layer & Action |
+| Failure Domain | What You Must Watch (Time-Independent) | Red Flag (Silent Failure Signal) | Required Red-Team Defense |
 |---|---|---|---|
-| **Thesis Drift vs. Underwriting** | Actual revenue, unit margins, and capex vs. the original IC underwriting baseline (Ch. 6) | Repeated "one-time" misses on customer growth, pricing power, or unit economics | Layer 2 auto-diffs monthly actuals against frozen IC baseline; flags drift > tolerance |
-| **Working Capital & Cash Runway** | Days Sales Outstanding (DSO), Days Inventory Outstanding (DIO), Days Payables Outstanding (DPO), 13-week cash flow | Rising DSO (customers paying late) + rising DPO (stretching suppliers) while EBITDA still looks fine | Layer 1 monthly/weekly CFO feed (Ch. 4 ACLs); Layer 2 computes cash conversion cycle & weeks of runway |
-| **Covenant & Solvency Headroom** | Rolling DSCR, ICR, Net Debt / EBITDA, Emerging Market Z''-Score (non-financials), and 12–18 month refinancing walls | DSCR headroom shrinking within 15–20% of covenant breach or Z''-Score sliding into *Gray/Distress* zone | Layer 2 deterministic covenant simulator wired to Ch. 5 FX & interest-rate feeds |
-| **Value-Creation Attribution** | Contribution of operational EBITDA growth vs. debt paydown vs. multiple re-rating | Portfolio marks rising solely from peer-multiple inflation while organic cash flow stagnates | Layer 2 value-bridge decomposition separating operational engineering from market beta |
-| **Cross-Portfolio Correlation** | Shared exposure to a single Asian currency, floating benchmark rate, key supplier, or regulator | Multiple holdings breaching watchlists simultaneously during a regional risk-off shock | Layer 2 portfolio-level stress aggregation (prevents silo blindness per Longin & Solnik) |
-| **Exit Readiness & DPI Path** | Clean audit history, governance independence, customer diversification, DPI vs. RVPI ratio | Aging holding period with high unrealized RVPI, low DPI, and unresolved audit/governance gaps | Layer 3 quarterly Exit-Readiness Scorecard routed to Investment Committee |
+| **Data & Concept Drift (`E-CH10-03`)** | Gradual shift in input distributions, missing fields, or decaying forecast accuracy | Backtest looks pristine, but live error variance widens quarter-over-quarter | Continuous out-of-sample drift tracking & Layer 1 freshness audits (Ch. 10) |
+| **Structural Regime Shift (`E-CH10-03`)** | Abrupt shift in interest rates, FX regime, inflation, or regulatory policy | Model trained exclusively in low-rate/low-vol years extrapolated into tightening | Run nonstationary Ch. 3 macro shock & Ch. 5 bear-market correlation stress tests |
+| **LLM Fluency & Hallucination** | Confident prose without page-level citations or deterministic Layer 2 math | Executive team accepts unverified narrative because it reads smoothly (Ch. 2) | Enforce strict epistemic tagging & source-verification spot checks |
+| **Automation Bias vs. Algorithm Aversion** | **Omission/commission errors** (blind reliance) OR permanent dismissal after one minor miss | 0% override rate (rubber-stamping) OR chronic silent dismissal of valid warnings | Blind human first-pass judgment + transparent Layer 2 math lineage |
+| **Anchoring & Redundant Inputs (`E-CH10-01`)** | Initial pitch/AI numbers dominating debate; 10 correlated metrics all flashing "Green" | IC debates ±5% around seller's valuation instead of challenging base assumptions | Force independent downside build & strip redundant/correlated indicators |
 
 ---
 
-## 3. Value Creation Architecture: The Three Pillars of Active Ownership
+## 3. The AI-IDSS Failure Mode Catalog: Drift vs. Regime Shift
 
-In their canonical study of active private-market ownership, **Steven N. Kaplan (University of Chicago) and Per Strömberg (Stockholm School of Economics) (2009)** (`E-CH07-01`, *Journal of Economic Perspectives*) establish that enduring post-investment value creation rests on **three distinct mechanisms**:
+A critical diagnostic distinction for any advisor is telling **gradual drift** apart from an abrupt **structural regime shift** (`E-CH10-03`):
 
-1. **Financial Engineering:** Structuring debt and capital allocation to enforce cash discipline and reduce free-cash-flow waste—while respecting the sharp boundary where excessive debt inflexibility triggers **costly financial distress** (`E-CH07-01`).
-2. **Governance Engineering:** Active board oversight, concentrated accountability, rapid CEO/CFO intervention when execution lags, and performance-aligned management equity incentives (`E-CH07-01`).
-3. **Operational Engineering:** Deploying genuine industry and operating discipline—pricing optimization, procurement efficiency, working-capital release, commercial expansion, and digital/AI productivity—rather than hoping financial leverage or market multiples carry the return (`E-CH07-01`).
-
-### 3.1 The Deterministic Equity Value Bridge (Layer 2 Attribution)
-To verify whether a portfolio company's valuation gain reflects genuine operational engineering or merely temporary market multiple inflation, Layer 2 decomposes equity value creation deterministically:
-
-$$\Delta \text{Equity Value} = \underbrace{(\Delta \text{EBITDA} \times M_{\text{entry} })}_{\text{Operational Growth} } + \underbrace{(\Delta M \times \text{EBITDA}_{\text{exit} })}_{\text{Multiple Re-Rating} } + \underbrace{(-\Delta \text{Net Debt})}_{\text{De-Leveraging / Cash Generation} }$$
-
-**Control Boundary (Majority vs. Minority Stakes):** Where your organization holds **majority control or strong board rights** (Private Equity / Infrastructure), AI-IDSS tracks all three pillars against an explicit 100-day and annual value-creation plan. Where your organization holds **minority public-equity stakes** without operational control, post-investment AI-IDSS shifts to **thesis-invalidation monitoring, earnings-quality surveillance, and position-sizing discipline**.
+| Failure Mode | Underlying Mechanism | How It Manifests in Investment AI-IDSS | Diagnostic & Remedy |
+|---|---|---|---|
+| **1. Data Drift** | Input feature distributions shift (e.g., new accounting standard, changed customer mix) | Layer 2 ratios subtly misclassify credit or margin health | Audit Layer 1 schema & input distributions (Ch. 10); re-map inputs |
+| **2. Concept / Model Drift (`Gama et al., 2014`)** | Statistical relationship between inputs and target outcomes decays over time | Screening or scoring model loses predictive power on recent deals | Monitor rolling out-of-sample error & override KRI (Ch. 11); retrain/recalibrate |
+| **3. Structural Regime Shift (`Hamilton, 1989`)** | Macro/market environment switches nonstationarily (e.g., easy credit → tightening, FX peg break) | Correlations spike asymmetrically (Ch. 5 Longin & Solnik) and historical backtests fail simultaneously | **Do not merely retrain on old data**—switch to deterministic stress scenarios (Ch. 3–4) and human judgment |
+| **4. Hallucination & Retrieval Miss** | LLM fabricates citations or RAG retrieves superseded draft instead of signed contract (Ch. 9) | IC memo cites wrong covenant clause or outdated revenue figure | Enforce deterministic Layer 2 math, ACL version pinning, and page-level verification |
+| **5. Silent Staleness** | Data pipeline fails quietly without alerting users (Ch. 10) | EWS displays "Green" using 45-day-old FX or reserve data | Hard freshness TTLs that degrade display to `STALE / UNKNOWN` automatically |
+| **6. Indirect Prompt Injection (`OWASP LLM01`, Ch. 10)** | Adversarial instructions embedded in external filings, web pages, or sell-side teasers | LLM alters summary tone, suppresses risk flags, or leaks instructions | Strict separation of untrusted retrieved text from system prompts; human citation check |
 
 ---
 
-## 4. Early Distress Detection: Why Quarterly Statements Arrive Too Late
+## 4. How AI Amplifies Human Cognitive Biases
 
-By the time an audited quarterly or annual income statement reports a net loss or covenant default, a distressed company has typically already exhausted its liquidity buffer.
+AI does not eliminate human bias—poorly designed AI interfaces **turbocharge** the exact heuristics documented by **Tversky & Kahneman (1974)** (`E-CH10-01`) and **Parasuraman & Manzey (2010)** (`E-CH01-03`):
 
-### 4.1 Operational Telemetry vs. Accounting Lag
-- **Leading Operational Signals (Weeks to 1–2 Quarters Early):** Expanding receivables aging (DSO), slow-moving inventory build-up (DIO), stretched supplier payables (DPO), rising customer churn, or sudden CFO/auditor turnover.
-- **Composite Solvency Scoring (Altman, 1968; 2005, `E-CH07-02`):** **Edward I. Altman's (NYU Stern)** four-variable Emerging Market Score (**EMS / $Z''$-Score**) aggregates **working capital / total assets ($X_1$)**, **retained earnings / total assets ($X_2$)**, **EBIT / total assets ($X_3$)**, and **book value of equity / total liabilities ($X_4$)** into a deterministic Layer 2 equation:
-  $$\text{EMS} = 3.25 + 6.56X_1 + 3.26X_2 + 6.72X_3 + 1.05X_4$$
-  - **Scale Discipline (Critical Layer 2 Guardrail):** With the $+3.25$ Emerging Market bond-equivalent constant included (`Altman, 2005`), **Safe Zone** is $\text{EMS} > 5.85$ (investment-grade BBB and above), **Gray Zone** is $4.35 \le \text{EMS} \le 5.85$, and **Distress Zone** is $\text{EMS} < 4.35$ (with `0` approximating Default). Without the $+3.25$ constant (unshifted $Z''$), the exact equivalent thresholds are $> 2.60$, $1.10$–$2.60$, and $< 1.10$. Layer 2 code must enforce one consistent scale—never mix the shifted equation with unshifted cutoffs.
-  - *Sector Scope Boundary:* Altman Z-Score models apply strictly to **non-financial corporate entities**—never apply them to banks, insurers, or financial institutions, where regulatory capital adequacy (CAR), non-performing loans (NPL), and liquidity coverage ratios govern solvency.
-
-::: warning Red Flag — Accounting Distortion Under Acute Distress
-Empirical distress literature warns that weak management teams under acute financial pressure frequently delay write-downs or mask deteriorating working capital (`E-CH07-02`). An AI-IDSS must therefore reconcile reported EBITDA against **hard bank-cash movements and working-capital aging**—never trust income-statement earnings in isolation.
-:::
-
-### 4.2 Portfolio-Wide Correlation Blindness (Longin & Solnik, 2001)
-Monitoring ten portfolio companies in ten separate spreadsheets creates a dangerous illusion of diversification. **François Longin and Bruno Solnik (2001)** (`E-CH07-03`, *Journal of Finance*) proved using extreme value theory that **cross-market correlations spike asymmetrically during bear markets, but not during bull markets** (`Evidence`).
-
-In an Asian regional portfolio, an FX shock or monetary tightening cycle (Ch. 5) simultaneously hits floating-rate borrowers, USD-input importers, and cyclical consumer businesses across countries—even if their quarterly private-market NAVs appear smoothly uncorrelated in calm periods. **AI-IDSS Layer 2 must therefore aggregate risk exposures horizontally across the entire portfolio** (total unhedged USD debt, total refinancing maturing within 18 months, and shared supplier/regulatory dependencies via the Ch. 4 Entity Knowledge Graph).
-
-### 4.3 Portfolio Risk Budgeting, Tail Risk (CVaR) & Stock-and-Flow Liquidity
-Moving from single-deal tracking to portfolio-level capital allocation requires three disciplined quantitative lenses (`E-CH07-04`):
-1. **Limits of Naive Mean-Variance Optimization:** Classical **Markowitz (1952)** optimization is notoriously sensitive to noisy return forecasts and fails when bear-market correlations spike (`E-CH07-03`). Where quantitative portfolio weights are modeled, anchor investor views to market/mandate equilibrium (**Black & Litterman, 1992**) rather than feeding raw optimistic IRR projections into an unconstrained optimizer.
-2. **Conditional Value-at-Risk (CVaR) & Fractional Sizing:** Standard VaR ignores the severity of losses beyond the cutoff; **Conditional Value-at-Risk / Expected Shortfall** (Rockafellar & Uryasev, 2000) measures expected loss *in the tail* coherently. Similarly, while **Kelly (1956)** sizing maximizes long-run compounding under known odds, parameter uncertainty in illiquid Asian assets makes full-Kelly sizing dangerously volatile—enforce **fractional position caps** and hard IPS concentration ceilings.
-3. **Stock-and-Flow Liquidity Contagion (Sterman, 2000):** Treat liquidity as a **stock** (cash + committed undrawn lines) depleted by **flows** (debt service, working-capital outflow, capital calls). During regional stress, multiple portfolio companies draw liquidity simultaneously while exit inflows freeze—requiring horizontal 13-week portfolio cash-runway aggregation.
+1. **Anchoring Amplification (`E-CH10-01`):** Tversky & Kahneman proved that initial reference numbers pull final judgments even when arbitrary—and financial incentives do not erase the effect. When an AI-IDSS displays a single headline valuation or "8.5/10 Deal Score" at the top of a memo, the entire Investment Committee anchors around that number. *Countermeasure:* present **ranges and downside break-points**, never single-point scores, and collect independent human views *before* displaying the AI output.
+2. **Illusion of Validity from Redundant Signals (`E-CH10-01`):** Showing six highly correlated bullish indicators (e.g., GDP growth, retail sales, PMI, equity index, ad spend, consumer confidence—all driven by the same credit cycle) **increases human overconfidence while reducing predictive accuracy** (`E-CH10-01`). *Countermeasure:* require genuinely independent orthogonal checks (macro + micro + cash flow + governance).
+3. **Automation Bias — Omission & Commission (`E-CH01-03`):** Executives commit *omission errors* when they ignore deteriorating off-model governance because the AI dashboard stayed green, and *commission errors* when they approve a flawed AI recommendation despite contradictory footnotes.
+4. **Algorithm Aversion (The Mirror Trap — Dietvorst, Simmons & Massey, 2015, `E-CH01-06`):** The opposite extreme of blind reliance is *executive dismissal*—permanently abandoning a valid deterministic early-warning engine after a single understandable false alarm. Calibrating expectations transparently (noise-to-signal ratio and Bayesian PPV, Ch. 3 & Ch. 6) prevents both blind trust and premature rejection.
+5. **Explanation-Induced Over-Reliance (Bansal et al., 2021, `E-CH10-04`):** A seductive misconception in enterprise AI is that *"asking the LLM to explain its reasoning"* lets executives catch errors. Controlled ACM CHI experiments prove the opposite: **fluent AI explanations systematically increase human acceptance of AI recommendations even when the AI is wrong**, preventing true human–AI complementarity. *Countermeasure:* never rely on narrative explainability as a safety net—enforce **blind first-pass human judgment** before revealing AI prose, and verify deterministic Layer 2 math and primary-source citations independently.
+6. **Decision Noise vs. Cognitive Bias (Kahneman, Sibony & Sunstein, 2021, `E-CH10-04`):** Even an unbiased committee suffers from *decision noise*—unwanted variability where two identical deals receive different verdicts depending on meeting order, reviewer mood, or vocal first-speakers. Apply three lightweight **Decision Hygiene** rules on every Tier 2/3 review: (a) evaluate deals against the same structured multi-attribute criteria (Ch. 4 & Ch. 6), (b) collect independent written risk assessments *before* group debate or AI display, and (c) delay holistic final judgment until verified facts and Layer 2 outputs are on the table.
 
 ---
 
-## 5. Restructuring Triage & Exit Readiness Architecture
+## 5. The Structured Red-Team & Premortem Protocol
 
-### 5.1 Distressed Restructuring Triage: Fix, Restructure, or Cut
-When a portfolio asset enters the *Gray* or *Distress* zone, human leadership (Ch. 9) must classify the root cause cleanly before injecting rescue capital:
-
-| Diagnosis | Economic Reality | Disciplined Institutional Action |
-|---|---|---|
-| **Good Business, Bad Balance Sheet** | Core unit economics & Five Forces moat (Ch. 5) remain sound, but leverage or FX debt structure is broken | **Restructure capital structure** (maturity extension, debt-for-equity swap, FX refinancing, covenant reset) via out-of-court workout or local insolvency process |
-| **Good Business, Bad Execution** | Market demand is intact, but management execution, pricing discipline, or working-capital control failed | **Governance & operational intervention** (board-led turnaround plan, CFO/CEO upgrade, strict 13-week cash controls) |
-| **Broken Business Model** | Structural substitution, regulatory shift, or permanent margin collapse invalidated the underwriting thesis | **Do not throw good money after bad**—halt follow-on capital, protect senior recovery, and execute controlled wind-down or divestiture |
-
-**Behavioral & Strategic Traps in Restructuring (`E-CH07-04`):**
-- **Prospect Theory & Zombie-Asset Drift (Kahneman & Tversky, 1979):** Human decision-makers are risk-averse in the gain domain but **risk-seeking in the loss domain**—preferring a risky bridge loan with a small chance of recovery over realizing a certain markdown. Require an independent Red-Team challenger (Ch. 10) to sign off on *every* rescue-capital injection, testing whether fresh capital would be approved if the firm were a brand-new deal today.
-- **Creditor/Sponsor Bargaining & Holdout Games (Schelling, 1960):** Out-of-court workouts are strategic games among senior lenders, junior creditors, and controlling founders. Map each party's **credible liquidation outside option**, voting-block holdout leverage, and timing incentives before making concessions—never negotiate piecemeal without a binding standstill.
-
-### 5.2 Exit Readiness & Cyclicality (Turning RVPI into Realized DPI)
-As **Kaplan & Strömberg (2009)** demonstrate, private-market activity and valuations move in recurring cycles tied to interest rates and credit availability (`E-CH07-01`). Waiting until the final year of a fund's life to prepare an exit forces the investor to become a **price-taker** in whatever market regime prevails.
-
-An AI-IDSS supports **continuous exit readiness** across four primary exit routes (**Strategic M&A Sale**, **Public IPO**, **Secondary Buyout**, and **Dividend Recapitalization / Refinancing**) by tracking an evergreen **Exit-Readiness Scorecard**:
-1. **Financial & Audit Cleanliness:** Multi-year audited financials with clean cash conversion and normalized NWC (Ch. 6).
-2. **Governance & Key-Person Independence:** Business operates cleanly without single-founder dependency or unresolved related-party entanglements.
-3. **Verifiable Value-Creation Story:** Documented KPI trajectory proving operational engineering—not just financial leverage.
-4. **Market-Window Monitoring:** Tracking public-peer valuation multiples and credit-market openness (Layer 1) so the IC can trigger an exit process opportunistically.
-
----
-
-## 6. Post-Investment AI-IDSS Architecture: Closing the Loop
+Drawing on **Gary Klein's Project Premortem** (2007, *Harvard Business Review*, `E-CH10-02`)—which uses prospective hindsight to boost failure-cause identification by **30%**—and **NIST AI RMF / AI 600-1** adversarial testing (`E-CH10-04`), every Tier 3 decision (Ch. 11) must pass a repeatable **4-Step Red-Team Protocol**:
 
 ```mermaid
 flowchart LR
-    B["Frozen IC Underwriting Baseline<br/>(Ch. 6 Thesis, KPIs, Covenants)"] --> E["AI-IDSS Layer 2<br/>Deterministic Variance, Z''-Score,<br/>Covenant & Portfolio-Correlation Engine"]
-    T["Monthly/Weekly Portfolio Telemetry<br/>(Cash, DSO/DIO/DPO, EBITDA — ACL Isolated)"] --> E
-    M["Ch. 5 Macro/FX/Rate Feeds"] --> E
-    E --> W["AI-IDSS Layer 3<br/>Watchlist EWS & Exit-Readiness Scorecard"]
-    W --> H["Human Intervention Gate (Ch. 9)<br/>Value Creation / Restructuring / Exit"]
+    S1["1. Assign Independent<br/>Red-Team Challenger<br/>(Not Deal Sponsor)"] --> S2["2. Run 20-Min Premortem<br/>'Assume This Deal Failed<br/>Catastrophically in 24 Months'"]
+    S2 --> S3["3. Attack 15-Point<br/>Technical, Economic &<br/>Governance Checklist"]
+    S3 --> S4["4. Log Findings &<br/>Mandatory Mitigations<br/>in Decision Record (Ch. 11)"]
 ```
 
----
+### 5.1 The 15-Question AI-IDSS Red-Team Checklist
 
-## 7. Composite Illustrative Scenario: Catching a Silent Refinancing Squeeze
+**A. Epistemic & Data Integrity (Ch. 2 & Ch. 10)**
+1. Which headline numbers are verified `Fact` from audited sources vs. management `Assumption` or LLM `Inference`?
+2. What is the oldest data timestamp feeding this memo—could any key macro, FX, or working-capital feed be silently stale?
+3. Did RAG retrieval inspect the *final signed* contract/audited footnotes, or could a superseded draft or untrusted external document be contaminating the index?
 
-> **Label:** *Composite Illustrative Scenario* (synthetic figures illustrating post-investment telemetry and correlation mechanics; not a live portfolio company).
+**B. Technical & Model Resilience (Ch. 9 & Ch. 7)**
+4. Were all valuation, WACC/$\lambda$, DSCR, and return calculations executed deterministically in Layer 2 (zero LLM math)?
+5. Does the model rely on historical backtests drawn exclusively from a single benign macro regime?
+6. Are multiple "Green" indicators actually redundant proxies for the same underlying factor (`E-CH10-01`)?
 
-Two years after closing a regional industrial-packaging buyout, reported quarterly EBITDA appears flat and benign. However, the Advisor's AI-IDSS triggers an **Amber-to-Red Portfolio Alert** two quarters before any formal covenant breach:
+**C. Macro, Micro & Core Business Break-Points (Ch. 3–5)**
+7. If local currency depreciates 15% and rates rise 200 bps simultaneously, where does **DSCR break below 1.0x**?
+8. Is Country Risk Premium scaled by company-specific operational exposure ($\lambda$) and currency-consistent with cash flows?
+9. Does Terminal Value respect Damodaran's reinvestment constraint ($\text{RR} = g / \text{ROIC}$), or is perpetual growth fabricated?
+10. If input costs jump, how many quarters of margin compression occur before buyer power allows price pass-through (Porter Five Forces)?
+11. How does this asset correlate with existing portfolio holdings during a regional bear market (Longin & Solnik)?
 
-1. **Layer 1 Working-Capital Telemetry:** Monthly CFO feeds show **DSO lengthening from 48 to 74 days (Illustrative)** as two major retail clients delay payments, while **DPO stretches from 40 to 62 days (Illustrative)** to preserve cash.
-2. **Layer 2 Deterministic Solvency & Correlation Engine:**
-   - Emerging Market **Z''-Score** slips from **2.85 (Safe) to 1.68 (Gray Zone, Illustrative)**.
-   - Cross-portfolio aggregation reveals that **three other portfolio companies** in the same country also face floating-rate refinancing walls within 15 months—exposing a hidden portfolio-wide liquidity correlation (`E-CH07-03`).
-3. **Advisor Escalation (Ch. 8–9):** Instead of waiting for a missed debt payment, the Regional Director initiates a proactive out-of-court maturity extension, tightens receivables collection, and halts non-essential capex—preserving equity value while credit markets remain open.
-
----
-
-## 8. Trade-Offs, Failure Modes & The Strong Counterargument
-
-### 8.1 Core Trade-Offs
-- **Telemetry Frequency vs. Portfolio CFO Friction:** Demanding weekly cash and working-capital feeds improves early warning speed, but poorly scoped templates overwhelm mid-market finance teams. Start with a lean 10-metric monthly core pack and escalate to 13-week weekly cash tracking only upon entering the *Gray Zone*.
-- **Early Exit vs. Compounding Upside:** Exiting a strong performer early locks in DPI and reduces cycle risk, but forfeits further compounding; decision rules must compare **expected forward IRR from today's fair value** against fresh-capital alternatives.
-
-### 8.2 High-Frequency Failure Modes
-1. **Zombie Portfolio Drift:** Keeping stagnant, low-ROIC companies alive indefinitely because no one wants to realize a markdown, consuming management bandwidth and capital.
-2. **Correlation Blindness:** Evaluating portfolio holdings company-by-company while ignoring shared macro, FX, and refinancing correlations (`E-CH07-03`).
-3. **Exit-Window Mirage:** Assuming peak-cycle exit multiples will still be available 3–5 years later regardless of interest-rate regimes (`E-CH07-01`).
-4. **Sunk-Cost Rescue Capital:** Injecting bridge loans into a *broken business model* without proving that core unit economics can recover.
-
-### 8.3 The Strong Counterargument: "Heavy AI Monitoring Micromanages Portfolio CEOs"
-Operating partners sometimes argue: *"Constant AI telemetry and automated variance alerts turn investors into intrusive micromanagers, eroding trust with founders and CEOs who need room to execute."*
-
-**Our Response (`Judgment`):** Monitoring becomes micromanagement only when investors intervene on routine monthly noise. When calibrated cleanly (Ch. 5 noise-to-signal discipline + Ch. 8 escalation tiers), AI-IDSS stays **silent during normal execution**—reducing ad-hoc reporting interruptions for healthy companies—and intervenes only when structural cash, solvency, or thesis-invalidation boundaries are genuinely breached.
+**D. Governance, Bias & Reversibility (Ch. 6 & 11)**
+12. What is the single strongest argument for **passing** on this deal (or **exiting** this holding) today?
+13. Did we form independent human risk judgments *before* anchoring on the AI recommendation?
+14. What undisclosed off-model risk (related-party governance, regulatory cap, promoter integrity), **second-order feedback loop** (Ch. 3/7), or **strategic counterparty/rival reaction** (Ch. 3–5) could invalidate the thesis?
+15. Are our *"What Would Change Our Mind"* kill triggers, **VoI triage verdict**, probabilistic forecast band, and named Accountable (`A`) owner logged in the Decision Record?
 
 ---
 
-## 9. Advisor Action Protocol: 6-Step Post-Investment Audit
+## 6. Composite Illustrative Scenario: A Premortem Saves a Regional Expansion
 
-1. **Freeze the Underwriting Baseline:** Lock the approved Ch. 6 IC thesis, unit-economics assumptions, and covenant schedules inside Layer 2 at closing so variance tracking cannot be quietly rewritten later.
-2. **Enforce Cash & Working-Capital Telemetry:** Require monthly DSO, DIO, DPO, operating cash flow, and bank-cash balances—never rely solely on quarterly adjusted EBITDA.
-3. **Monitor Composite Solvency & Covenant Headroom:** Track rolling DSCR, refinancing walls (12–18 months out), and Emerging Market Z''-Score zones (for non-financials) wired to Ch. 5 macro feeds.
-4. **Run Horizontal Portfolio Stress Tests:** Aggregate unhedged FX debt, floating-rate exposure, and shared regulatory/customer risks across *all* holdings simultaneously (`E-CH07-03`).
-5. **Apply Strict Restructuring Triage:** Before approving any rescue capital, force an explicit classification (*Bad Balance Sheet* vs. *Bad Execution* vs. *Broken Business Model*).
-6. **Score Exit Readiness Continuously:** Track audit cleanliness, governance independence, and DPI/RVPI trajectory every quarter so exits are opportunistic rather than forced.
+> **Label:** *Composite Illustrative Scenario* (synthetic walkthrough demonstrating premortem red-teaming).
+
+An investment team proposes backing a regional consumer-fintech expansion across two ASEAN markets. Historical delinquency models trained on a 4-year post-pandemic credit boom forecast a clean **3.2% default rate (Illustrative)**, and the AI memo recommends approval.
+- **Premortem Challenge (`E-CH10-02`):** The Advisor convenes a 30-minute red-team session assuming *"24 months from now, this portfolio lost 40% of its equity."*
+- **Three Hidden Cracks Surfaced:**
+  1. **Regime Shift Blindness:** The credit-scoring model had never observed a high-inflation / rising-rate tightening cycle (`E-CH10-03`).
+  2. **Redundant Signals:** Four "independent" approval metrics were all proxies for recent urban wage growth (`E-CH10-01`).
+  3. **Omission Error:** The AI stayed green because draft local regulatory caps on consumer-lending APRs were not yet wired into Layer 1.
+- **Outcome:** Instead of rejecting the sector blindly, the IC approves a **capped pilot tranche (30% of original ticket)** gated on a 6-month vintage delinquency audit and formal regulatory-cap clearance.
 
 ---
 
-## 10. Evidence Boundaries, Open Unknowns & Cross-References
+## 7. Trade-Offs, Failure Modes & The Strong Counterargument
+
+### 7.1 Core Trade-Offs
+- **Adversarial Rigor vs. Team Cohesion:** Red-teaming can feel politically abrasive if deal teams interpret challenges as personal attacks; institutionalizing it as a **mandatory, non-personal protocol** on all Tier 3 deals removes personal friction.
+- **Red-Team Scope vs. Speed:** Running a full 15-point premortem on trivial operational updates wastes bandwidth; restrict full red-team sessions to Tier 3 material/irreversible decisions (Ch. 11).
+
+### 7.2 High-Frequency Failure Modes
+1. **Theater Red-Teaming:** Testing only mild, comfortable scenarios guaranteed to pass while avoiding the true thesis-killer.
+2. **Post-Hoc Rationalization:** Dismissing past red-team misses as "unpredictable bad luck" without updating Layer 1 feeds or Layer 2 stress rules.
+3. **Sponsor-Led Red-Teaming:** Asking the deal champion to red-team their own favorite transaction (violating SR 11-7 independence, Ch. 11).
+
+### 7.3 The Strong Counterargument: "Red-Teaming Breeds Cynicism and Paralysis"
+Growth-oriented partners sometimes argue: *"If you always imagine failure first, committees become overly defensive, kill every bold regional opportunity, and underperform competitors."*
+
+**Our Response (`Judgment`):** The goal of red-teaming is **not** to say "no" to every risk—it is to ensure you **only take risks you consciously understand and are paid for**. A deal that survives a rigorous premortem actually earns *higher* IC conviction and cleaner protective covenants than a deal waved through on unchallenged optimism.
+
+---
+
+## 8. Advisor Action Protocol: 6-Step Red-Team Execution
+
+1. **Gate by Materiality:** Mandate full red-team premortems for all Tier 3 capital commitments, restructurings, and major model launches; exempt trivial Tier 1 updates.
+2. **Enforce Challenger Independence:** Appoint a red-team lead outside the deal sponsor's reporting line (Ch. 11).
+3. **Collect Blind First-Pass Views:** Have IC reviewers note key risks *before* seeing the AI recommendation to curb anchoring (`E-CH10-01`).
+4. **Run the 20-Minute Premortem:** Frame the session as *"assume this failed in 24 months—write down why"* (`E-CH10-02`).
+5. **Audit All 15 Checklist Items:** Verify technical drift/regime boundaries, macro/micro break-points, and off-model governance risks.
+6. **Close the Loop in Decision Records:** Log red-team findings, required mitigations, and kill triggers directly into the Ch. 11 Decision Record.
+
+---
+
+## 9. Evidence Boundaries, Open Unknowns & Cross-References
 
 ### Open Unknowns (*And How Your Office Can Know Them*)
-- **Local Insolvency & Workout Enforceability Across Asia (`Unknown`):** Restructuring rules (e.g., Indonesia PKPU, Singapore IRDA, Hong Kong schemes) differ sharply by jurisdiction. *How to know it:* retain local restructuring counsel upon entering the *Gray Zone*, before any default occurs.
-- **Exact Capital-Market Exit Timing (`Unknown`):** IPO and M&A windows are cyclical (`E-CH07-01`). *How to know it:* maintain permanent audit and governance exit-readiness so you can move within 90 days when windows open.
-- **Portfolio ERP & Reporting Reliability (`Unknown`):** Unlisted Asian firms vary widely in financial-control maturity. *How to know it:* mandate standardized monthly cash/working-capital covenants in the investment agreement (Ch. 6) and reconcile against bank statements quarterly.
+- **Empirical Loss-Avoidance ROI of Red-Teaming in Your Specific Portfolio (`Unknown`):** Controlled studies show ~30% higher risk-cause identification (`E-CH10-02`), but exact dollar savings vary by mandate. *How to know it:* track pre-identified red-team risks against realized 12–24 month portfolio outcomes in Decision Records (Ch. 12).
+- **Timing of Novel Geopolitical or Regulatory Shocks (`Unknown`):** Unprecedented shocks cannot be predicted from historical data. *How to know it:* test *portfolio survivability* and liquidity buffers rather than chasing point probabilities.
 
 ### Cross-References
-- **Upstream Foundations:** [Chapter 4 — Data Governance & Security](/chapters/chapter-04/) | [Chapter 5 — Country Macro, Sector Micro & IDSS](/chapters/chapter-05/) | [Chapter 6 — Investment Economics, Deal Sourcing & Underwriting](/chapters/chapter-06/)
-- **Evidence Log:** [Chapter 7 Evidence Review](/research/chapter-07-evidence)
-- **Next in Learning Path:** [Chapter 8 — Decision Memos & Early Warning Systems](/chapters/chapter-08/)
-- **Downstream Application:** [Chapter 9 — HITL & Decision Accountability](/chapters/chapter-09/) | [Chapter 10 — Red-Teaming, Failure Modes & Cognitive Bias](/chapters/chapter-10/) | [Chapter 11 — The 90-Day Roadmap, Evaluation & Maintenance](/chapters/chapter-11/)
+- **Upstream Foundations:** [Chapter 1 — Automation Bias](/chapters/chapter-01/) | [Chapter 2 — Epistemic Discipline](/chapters/chapter-02/) | [Chapter 3 — Macro-Micro Shocks](/chapters/chapter-03/) | [Chapter 11 — HITL & Decision Accountability](/chapters/chapter-11/)
+- **Evidence Log:** [Chapter 10 Evidence Review](/research/chapter-10-evidence)
+- **Next in Learning Path (Final Chapter):** [Chapter 12 — The 90-Day Roadmap, Evaluation & Maintenance](/chapters/chapter-12/)

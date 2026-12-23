@@ -1,5 +1,7 @@
 # Evidence Review — Chapter 8: Decision Memos & Early Warning Systems
 
+> **ADR 0004 Chapter Mapping:** Backs **Chapter 6** (Part III — *CORE*; migrated from Legacy Ch. 8). Preserved filename & `E-CH08-xx` IDs per ADR 0004.
+
 - **Target chapter:** Chapter 8 (Part IV — Executive Operations & Governance)
 - **Reviewer:** Book OS Research & Evidence Pass
 - **Verification date:** December 22, 2026

@@ -1,5 +1,7 @@
 # Evidence Review — Chapter 11: The 90-Day Roadmap, Evaluation & Maintenance
 
+> **ADR 0004 Chapter Mapping:** Backs **Chapter 12** (Part V — *CORE*; migrated from Legacy Ch. 11). Preserved filename & `E-CH11-xx` IDs per ADR 0004.
+
 - **Review ID:** `EV-CH11`
 - **Target Chapter:** `chapters/chapter-11/index.md` (Part V — Risk Resilience & Execution)
 - **Verification Date:** 2026-12-22

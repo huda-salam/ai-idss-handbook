@@ -2,7 +2,7 @@
 
 ## Identity
 
-- **Chapter:** 2 (Part I — Mandate & Reasoning Discipline)
+- **Chapter:** 2 (Part I — Strategic North Star, Mandate & Epistemic Discipline | Class: **CORE**)
 - **Purpose:** Provide a rigorous language enabling advisors to separate facts, evidence, assumptions, inference, interpretation, judgment, recommendations, and unknowns inside AI-assisted analyses.
 - **Reader capability improved:** Audit analyst reports and LLM outputs for overclaiming, false precision, and citation laundering, and establish explicit validity boundaries for every material claim.
 - **Primary question:** How do we prevent probabilistic signals or AI confabulations from being treated as settled facts in the boardroom?
@@ -53,8 +53,8 @@ Language models and analytical pipelines output fluent, confident text. Because 
 
 ## Cross-references
 - **Depends on:** Ch. 1
-- **Used by:** Ch. 3–11 (all downstream chapters)
-- **Related chapters:** Ch. 8 (memo format), Ch. 10 (cognitive bias & red-teaming)
+- **Used by:** Ch. 3–12 (all downstream chapters)
+- **Related chapters:** Ch. 6 (memo format), Ch. 7 (cognitive bias & red-teaming)
 
 ## Retrieval metadata
 - **Questions:** How do I separate facts from inference in AI reports? What is the difference between likelihood and confidence? How do I catch citation laundering?

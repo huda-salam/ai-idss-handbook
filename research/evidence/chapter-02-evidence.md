@@ -1,5 +1,6 @@
 # Evidence Review — Chapter 2: Epistemic Discipline, Estimative Calibration & Fluency Risks
 
+> **ADR 0004 Chapter Mapping:** Backs **Chapter 2** (Part I — *CORE*; unchanged from Legacy Ch. 2). Preserved filename & `E-CH02-xx` IDs per ADR 0004.
 > **Status:** Verified primary-source evidence log for Chapter 2 (December 2026).  
 > **Scope:** Intelligence analytic standards (ICD 203, Sherman Kent), processing fluency psychology, and empirical LLM confabulation/overconfidence findings.
 

@@ -1,12 +1,12 @@
 # Pocket Card 3: Anti-Hallucination Prompting Cheatsheet
 
-> **Use Case:** 6 copy-paste prompts that force any approved enterprise LLM into strict epistemic discipline, source grounding, and adversarial rigor | **Prep Window:** 2–3 Minutes | **Backbone:** Ch. 2, Ch. 3, Ch. 4, Ch. 5, Ch. 7, Ch. 8, Ch. 10
+> **Use Case:** 6 copy-paste prompts that force any approved enterprise LLM into strict epistemic discipline, source grounding, and adversarial rigor | **Prep Window:** 2–3 Minutes | **Backbone:** Ch. 2, Ch. 9, Ch. 10, Ch. 3, Ch. 5, Ch. 6, Ch. 7
 
 ---
 
 ::: warning Mandatory Data-Safety & Regulatory Gate (Read Before Pasting)
 **NEVER paste confidential deal memos, Virtual Data Room (VDR) files, MNPI, client PII, or proprietary portfolio terms into unapproved public LLM interfaces.**
-Only run these prompts inside enterprise-approved, zero-data-retention environments with strict Access Control Lists (Ch. 4) compliant with applicable Asian and international regimes—including Indonesia's *UU PDP* (`UU No. 27/2022`) and OJK's *Tata Kelola Kecerdasan Artifisial Perbankan Indonesia*, Singapore's PDPA and MAS FEAT, and HKMA governance rules. Redact names and sensitive identifiers whenever operating outside a dedicated `Tier 3` Deal-Confidential enclave.
+Only run these prompts inside enterprise-approved, zero-data-retention environments with strict Access Control Lists (Ch. 10) compliant with applicable Asian and international regimes—including Indonesia's *UU PDP* (`UU No. 27/2022`) and OJK's *Tata Kelola Kecerdasan Artifisial Perbankan Indonesia*, Singapore's PDPA and MAS FEAT, and HKMA governance rules. Redact names and sensitive identifiers whenever operating outside a dedicated `Tier 3` Deal-Confidential enclave.
 :::
 
 ---
@@ -54,7 +54,7 @@ INSTRUCTIONS:
 
 ---
 
-## Prompt 3 — Macro-Micro Transmission Scan (Ch. 5)
+## Prompt 3 — Macro-Micro Transmission Scan (Ch. 3)
 
 Use to map how country macro shocks transmit through sector pricing power into a specific company's cash flows.
 
@@ -73,7 +73,7 @@ INSTRUCTIONS:
 
 ---
 
-## Prompt 4 — Contract / Covenant Version Check (Ch. 3, Ch. 4, Ch. 7)
+## Prompt 4 — Contract / Covenant Version Check (Ch. 9, Ch. 10, Ch. 5)
 
 Use to catch draft-vs-signed RAG collisions, missing reserve clauses, and silent carve-outs in facility agreements or leases.
 
@@ -96,7 +96,7 @@ INSTRUCTIONS:
 
 ---
 
-## Prompt 5 — 5-Minute Devil's Advocate / Premortem (Ch. 10)
+## Prompt 5 — 5-Minute Devil's Advocate / Premortem (Ch. 7)
 
 Use to break confirmation bias and anchoring before a `Tier 2` or `Tier 3` vote.
 

@@ -1,5 +1,7 @@
 # Evidence Review — Chapter 10: Red-Teaming, Failure Modes & Cognitive Bias
 
+> **ADR 0004 Chapter Mapping:** Backs **Chapter 7** (Part III — *CORE*; migrated from Legacy Ch. 10). Preserved filename & `E-CH10-xx` IDs per ADR 0004.
+
 - **Target chapter:** Chapter 10 (Part V — Risk Resilience & Execution)
 - **Reviewer:** Book OS Research & Evidence Pass
 - **Verification date:** December 22, 2026

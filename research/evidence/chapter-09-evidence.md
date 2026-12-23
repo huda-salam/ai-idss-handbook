@@ -1,5 +1,7 @@
 # Evidence Review — Chapter 9: Human-in-the-Loop & Decision Accountability
 
+> **ADR 0004 Chapter Mapping:** Backs **Chapter 11** (Part V — *CORE*; migrated from Legacy Ch. 9). Preserved filename & `E-CH09-xx` IDs per ADR 0004.
+
 - **Target chapter:** Chapter 9 (Part IV — Executive Operations & Governance)
 - **Reviewer:** Book OS Research & Evidence Pass
 - **Verification date:** December 22, 2026

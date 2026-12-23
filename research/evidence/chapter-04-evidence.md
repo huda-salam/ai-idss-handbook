@@ -1,5 +1,6 @@
 # Evidence Review — Chapter 4: Data Governance, Signal Quality, RAG Security & Cross-Border Privacy
 
+> **ADR 0004 Chapter Mapping:** Backs **Chapter 10** (Part IV — *ENABLER*; migrated from Legacy Ch. 4). Preserved filename & `E-CH04-xx` IDs per ADR 0004.
 > **Status:** Verified primary-source evidence log for Chapter 4 (December 2026).  
 > **Scope:** Financial risk data aggregation standards (BCBS 239), LLM/RAG sensitive-data and vector-ACL security (OWASP v2025), and Asian cross-border personal data transfer constraints.
 

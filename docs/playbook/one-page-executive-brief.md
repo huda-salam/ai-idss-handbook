@@ -1,6 +1,6 @@
 # Pocket Card 2: 1-Page Executive Brief Template
 
-> **Use Case:** Compress any deal, portfolio escalation, or regional strategy decision into a single scannable brief | **Hard Rule:** Maximum **1 page (~300–450 words)** | **Backbone:** Ch. 2, Ch. 5–7, Ch. 8, Ch. 9
+> **Use Case:** Compress any deal, portfolio escalation, or regional strategy decision into a single scannable brief | **Hard Rule:** Maximum **1 page (~300–450 words)** | **Backbone:** Ch. 2, Ch. 3–5, Ch. 6, Ch. 11
 
 ---
 
@@ -48,8 +48,8 @@ If a brief exceeds **450 words**, move detailed valuation grids, data-room excer
 - **AI-IDSS Pre-Vote Audit:**
   - [ ] Zero LLM arithmetic (all WACC/CRP/λ/DSCR/IRR computed in Layer 2 deterministic model)
   - [ ] Primary sources & final signed contract versions verified (no draft RAG collision)
-  - [ ] Independent human risk view recorded before reviewing AI output (Ch. 10)
-  - [ ] Single named Accountable (`A`) human owner logged in Decision Record (Ch. 9)
+  - [ ] Independent human risk view recorded before reviewing AI output (Ch. 7)
+  - [ ] Single named Accountable (`A`) human owner logged in Decision Record (Ch. 11)
 ```
 
 ---
@@ -75,7 +75,7 @@ Approve **Option A (Modified 60% IDR-Hedged Tranche 1)** rather than the sponsor
 3. **Revenue Pass-Through Lag:** Audited anchor cold-storage contracts reprice electricity and FX pass-through semi-annually (`Fact`, signed Jakarta master leases, 2026-11-30), creating a **2-quarter margin compression lag** during sudden energy shocks (`Inference`).
 
 #### 3. Core Tension & Biggest Open Unknown (`Assumption` vs. `Unknown`)
-- **Core Tension:** Headline USD coupon savings versus severe IDR-revenue / USD-debt currency mismatch under emerging-market FX stress (Ch. 5).
+- **Core Tension:** Headline USD coupon savings versus severe IDR-revenue / USD-debt currency mismatch under emerging-market FX stress (Ch. 3).
 - **Critical Assumption:** Top-3 anchor food-logistics tenants maintain >= 92% utilization through 2027 (`[ILLUSTRATIVE ONLY]`).
 - **Biggest Open Unknowns & VoI Verdict:** (1) The **Surabaya facility lease addendum remains unsigned** (`Unknown` — *High VoI: gate via CP before close*), and (2) the **collateral land parcel appraisal involves a sponsor-related party** without an independent valuer sign-off (`Unknown` — *High VoI: gate via independent MAPPI/RICS appraisal*).
 
@@ -92,8 +92,8 @@ Approve **Option A (Modified 60% IDR-Hedged Tranche 1)** rather than the sponsor
 - **AI-IDSS Pre-Vote Audit:**
   - [x] Zero LLM arithmetic (stressed DSCR 0.94x / 1.28x verified in Layer 2 deterministic model)
   - [x] Primary sources & final signed contract versions checked (unsigned Surabaya addendum isolated)
-  - [x] Independent human risk views logged prior to viewing AI brief (Ch. 10)
-  - [x] Single named Accountable (`A`) owner recorded in `DR-DRY-001` (Ch. 9)
+  - [x] Independent human risk views logged prior to viewing AI brief (Ch. 7)
+  - [x] Single named Accountable (`A`) owner recorded in `DR-DRY-001` (Ch. 11)
 
 ---
 

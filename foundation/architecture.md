@@ -1,7 +1,7 @@
 # Knowledge Architecture & Canonical Ownership
 
-> **Governance Status:** Updated per **[ADR 0004](/decisions/0004-executive-first-12-chapter-architecture)** (*Executive-First 12-Chapter Architecture — Approved 2026-12-23*).  
-> **Migration Notice:** Physical chapter files on disk remain in the **Release v2.0 11-chapter layout** until Task 16 executes the structural migration. Every row below shows both the **Approved Target Chapter (ADR 0004)** and the **Current On-Disk Chapter (Release v2.0)** so canonical ownership stays unambiguous during transition.
+> **Governance Status:** Updated per **[ADR 0004](/decisions/0004-executive-first-12-chapter-architecture)** (*Executive-First 12-Chapter Architecture — Structurally Migrated in Task 16*).  
+> **Migration Notice:** Physical chapter files on disk now follow the **ADR 0004 12-Chapter / 5-Part Architecture** (`chapters/chapter-01..12/`), with **Ch. 8 (W5H1)** currently a CORE structural skeleton awaiting full authoring in Task 17. Legacy Release v2.0 chapter numbers are retained in the rightmost reference column below for historical crosswalk traceability.
 
 ---
 
@@ -16,9 +16,9 @@
 
 ---
 
-## 2. Canonical Ownership Map *(ADR 0004 Target + Current On-Disk Mapping)*
+## 2. Canonical Ownership Map *(Active ADR 0004 Layout + Legacy v2.0 Crosswalk)*
 
-| Canonical Concept | Class | Approved Owner (ADR 0004) | Current File (v2.0) | Allowed Reuse | Prohibited Drift |
+| Canonical Concept | Class | Active Owner (ADR 0004) | Legacy v2.0 Source | Allowed Reuse | Prohibited Drift |
 |---|---|---|---|---|---|
 | AI-IDSS Strategic Identity, Intelligent Advisory & Human-Only Authority | CORE | **Ch. 1** *(+ North Star)* | Ch. 1 | All chapters | Equating AI-IDSS with a generic chatbot or software stack |
 | Decision Lifecycle (6-Stage, incl. Stage 0 Framing) & Decision Framing Charter | CORE | **Ch. 1** | Ch. 1 | Ch. 4, 5, 6, 8, 11 | Dropping Stage 0 framing or the post-decision feedback loop |
@@ -50,23 +50,23 @@
 
 ---
 
-## 3. Retrieval Entry Points *(Current On-Disk Links Active Until Task 16 Migration)*
+## 3. Retrieval Entry Points *(Active ADR 0004 Links)*
 
-| If the reader is facing... | Current Chapter (v2.0) | Approved Target (ADR 0004) |
+| If the reader is facing... | Active Chapter (ADR 0004) | Legacy v2.0 Chapter |
 |---|---|---|
-| "How is AI-IDSS different from BI tools or chatbots, and what stays human-owned?" | Ch. 1 | Ch. 1 |
-| "How do I frame a strategic investment question and constraints before intelligence gathering begins?" | Ch. 1 | Ch. 1 |
-| "The team delivered an AI recommendation that sounds overconfident—or which `Unknown`s matter (VoI)?" | Ch. 2 & Playbook Card 4 | Ch. 2 & Card 4 |
-| "How do country macro shifts, sovereign risk, or industry margins change our AI-IDSS signals?" | Ch. 5 | Ch. 3 |
-| "How does the investment team source, underwrite, and avoid overpaying in Asian M&A auctions?" | Ch. 6 | Ch. 4 |
-| "How do we monitor portfolio companies, manage covenant stress, and plan exits with AI-IDSS?" | Ch. 7 | Ch. 5 |
-| "Leadership wants a 1–2 page decision memo with distinct options and calibrated early warnings." | Ch. 8 | Ch. 6 |
-| "How do we stress-test a thesis for regime shifts, cognitive bias, and decision noise?" | Ch. 10 | Ch. 7 |
-| **"How do I specify an intelligence tool for IT or a vendor without writing code (W5H1)?"** | **North Star §4** | **Ch. 8 *(NEW)* & Card 5** |
-| "I need to evaluate a technical AI-IDSS proposal or data-confidentiality readiness from IT/vendors." | Ch. 3 & Ch. 4 | Ch. 9 & Ch. 10 |
-| "Who is accountable if an AI-assisted recommendation turns out wrong?" | Ch. 9 | Ch. 11 |
-| "How do we launch and measure an AI-IDSS capability in the first 90 days?" | Ch. 11 | Ch. 12 |
-| "Our IT team or vendor needs detailed Phase 1 domain contracts and acceptance specs." | `references/technical-reference-index.md` | `references/technical-reference-index.md` |
+| "How is AI-IDSS different from BI tools or chatbots, and what stays human-owned?" | [Ch. 1](/chapters/chapter-01/) | Ch. 1 |
+| "How do I frame a strategic investment question and constraints before intelligence gathering begins?" | [Ch. 1](/chapters/chapter-01/) | Ch. 1 |
+| "The team delivered an AI recommendation that sounds overconfident—or which `Unknown`s matter (VoI)?" | [Ch. 2](/chapters/chapter-02/) & Playbook Card 4 | Ch. 2 & Card 4 |
+| "How do country macro shifts, sovereign risk, or industry margins change our AI-IDSS signals?" | [Ch. 3](/chapters/chapter-03/) | Ch. 5 |
+| "How does the investment team source, underwrite, and avoid overpaying in Asian M&A auctions?" | [Ch. 4](/chapters/chapter-04/) | Ch. 6 |
+| "How do we monitor portfolio companies, manage covenant stress, and plan exits with AI-IDSS?" | [Ch. 5](/chapters/chapter-05/) | Ch. 7 |
+| "Leadership wants a 1–2 page decision memo with distinct options and calibrated early warnings." | [Ch. 6](/chapters/chapter-06/) | Ch. 8 |
+| "How do we stress-test a thesis for regime shifts, cognitive bias, and decision noise?" | [Ch. 7](/chapters/chapter-07/) | Ch. 10 |
+| **"How do I specify an intelligence tool for IT or a vendor without writing code (W5H1)?"** | **[Ch. 8](/chapters/chapter-08/) *(Skeleton; North Star §4)*** | *North Star §4* |
+| "I need to evaluate a technical AI-IDSS proposal or data-confidentiality readiness from IT/vendors." | [Ch. 9](/chapters/chapter-09/) & [Ch. 10](/chapters/chapter-10/) *(ENABLER)* | Ch. 3 & Ch. 4 |
+| "Who is accountable if an AI-assisted recommendation turns out wrong?" | [Ch. 11](/chapters/chapter-11/) | Ch. 9 |
+| "How do we launch and measure an AI-IDSS capability in the first 90 days?" | [Ch. 12](/chapters/chapter-12/) | Ch. 11 |
+| "Our IT team or vendor needs detailed Phase 1 domain contracts and acceptance specs." | [`references/technical-reference-index.md`](/references/technical-reference-index) | `references/technical-reference-index.md` |
 
 ---
 

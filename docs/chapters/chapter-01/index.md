@@ -1,6 +1,6 @@
 # Chapter 1: The Advisor Mandate & Investment Decision Architecture
 
-> **Part I — Mandate, Framing & Reasoning Discipline**  
+> **Part I — Strategic North Star, Mandate & Epistemic Discipline** | **Content Class:** **CORE**
 > **Primary Question:** *What structurally separates an AI-IDSS from business intelligence (BI) dashboards and generative AI chatbots, and how does the executive advisor turn technology into stronger regional investment decisions?*  
 > **Status:** v3.0 (v2.0 Academic Deepening — [ADR 0003](/decisions/0003-v2-academic-and-decision-science-deepening): adds Stage 0 Strategic Framing, Decision Framing Charter & Dietvorst et al. 2015 citation)
 
@@ -64,10 +64,10 @@ Extending Simon's (1960) classic *Intelligence → Design → Choice* model to i
 ```
 
 0. **Strategic Framing, Objectives & Constraints (Advisor + Investment Director, Pre-Collection):** Decomposes the strategic question before intelligence gathering begins—specifying the decision trigger, objective hierarchy, hard vs. soft constraints (IPS limits, risk budget, regulatory red lines), reversibility tier, and Priority Intelligence Requirements (PIRs). *(Captured in the 1-page Decision Framing Charter below.)*
-1. **Signal Ingestion (AI-assisted, governance-gated):** Collects structured portfolio/macro feeds and unstructured filings, news, or due-diligence notes tied to Stage 0 PIRs. *Advisor check:* Are freshness thresholds and confidentiality/ACL gates enforced? *(Canonical home: Chapter 4.)*
-2. **Analysis & Scenario Modeling (Hybrid: deterministic math + AI):** Runs deterministic financial, sensitivity, and VoI models alongside AI pattern detection and document synthesis. *Advisor check:* Are financial ratios calculated by deterministic code rather than guessed by an LLM? *(Canonical home: Chapter 3.)*
+1. **Signal Ingestion (AI-assisted, governance-gated):** Collects structured portfolio/macro feeds and unstructured filings, news, or due-diligence notes tied to Stage 0 PIRs. *Advisor check:* Are freshness thresholds and confidentiality/ACL gates enforced? *(Canonical home: Chapter 10.)*
+2. **Analysis & Scenario Modeling (Hybrid: deterministic math + AI):** Runs deterministic financial, sensitivity, and VoI models alongside AI pattern detection and document synthesis. *Advisor check:* Are financial ratios calculated by deterministic code rather than guessed by an LLM? *(Canonical home: Chapter 9.)*
 3. **Option Framing (Advisor-led, AI-supported):** Converts technical outputs into 2–4 genuinely distinct capital options using structured option generation and trade-off comparison, explicitly separating *Fact*, *Assumption*, *Evidence*, *Inference*, *Interpretation*, *Judgment*, *Recommendation*, and *Unknown*. *(Canonical homes: Chapters 2 & 8.)*
-4. **Executive Decision & HITL Gate (Human-owned):** The Regional Director or Investment Committee approves, modifies, defers, or rejects the option. *Advisor check:* Does the workflow enforce dedicated review time rather than rubber-stamping? *(Canonical home: Chapter 9.)*
+4. **Executive Decision & HITL Gate (Human-owned):** The Regional Director or Investment Committee approves, modifies, defers, or rejects the option. *Advisor check:* Does the workflow enforce dedicated review time rather than rubber-stamping? *(Canonical home: Chapter 11.)*
 5. **Decision Record & Feedback Loop (Institutional memory):** Logs the decision, assumptions, probability bands, counterevidence, and any override rationale so future outcomes calibrate both the system and leadership judgment. *(Canonical homes: Chapters 9 & 11.)*
 
 ### Stage 0 Artifact: The 1-Page Decision Framing Charter
@@ -76,7 +76,7 @@ Before launching a Tier 2 or Tier 3 diligence or strategic review, lock six fiel
 2. **Objective Hierarchy:** Primary objective (e.g., risk-adjusted Net IRR / principal preservation / strategic market entry) and secondary objectives (liquidity, DPI, portfolio diversification).
 3. **Hard Constraints vs. Soft Preferences:** Non-negotiable floors/caps (ticket ceiling, FX/country cap, DSCR floor, regulatory/ESG red lines) vs. tradable preferences.
 4. **Reversibility & Materiality Tier:** Is this commitment reversible (Tier 1/2) or hard-to-reverse (Tier 3)?
-5. **Priority Intelligence Requirements (PIRs):** The top 3–5 questions whose answers could actually change the decision (feeding Chapter 2 VoI triage and Chapter 5 collection).
+5. **Priority Intelligence Requirements (PIRs):** The top 3–5 questions whose answers could actually change the decision (feeding Chapter 2 VoI triage and Chapter 3 collection).
 6. **Named Accountable (`A`) Owner & Decision Deadline:** Single human owner and target committee date.
 
 ### Illustrative Scenario *(Labeled Example — Multi-Asset Asia Allocation)*
@@ -166,9 +166,9 @@ If any answer is *"we will figure that out after the pilot,"* pause the build un
   - Verified convergence of international and Asian AI governance frameworks as of December 2026.
 - **Evidence boundary on human-factors transfer:** Parasuraman & Manzey (2010) studied primarily aviation, process control, and medical automation with high reliability. Extending those findings to probabilistic LLMs in investment committees is a **well-grounded inference**, not an identical controlled experiment.
 - **Explicit Unknowns & How to Know Them:**
-  - *Cross-firm empirical ROI of AI-IDSS in Asian investment offices:* **Unknown** (no universal benchmark is claimed). **How your office can know it:** baseline three internal metrics for 90 days prior to rollout—(a) average memo revision cycles before Investment Committee sign-off, (b) lead time between early-warning trigger and portfolio action, and (c) Decision Record completeness—then compare post-pilot (detailed in Chapter 11).
+  - *Cross-firm empirical ROI of AI-IDSS in Asian investment offices:* **Unknown** (no universal benchmark is claimed). **How your office can know it:** baseline three internal metrics for 90 days prior to rollout—(a) average memo revision cycles before Investment Committee sign-off, (b) lead time between early-warning trigger and portfolio action, and (c) Decision Record completeness—then compare post-pilot (detailed in Chapter 12).
   - *Transaction-level statutory obligations:* Defer binding legal determinations to local counsel in each target Asian jurisdiction.
 - **Cross-references:**
   - **Next in Learning Path:** [Chapter 2 — Epistemic Discipline & Evidence Boundaries](/chapters/chapter-02/)
-  - **Related Technical Blueprint:** [Chapter 3 — Anatomy of an AI-IDSS](/chapters/chapter-03/)
+  - **Related Technical Blueprint:** [Chapter 9 — Anatomy of an AI-IDSS](/chapters/chapter-09/)
   - **Primary Evidence Logs:** [Chapter 1 Evidence Review](/research/chapter-01-evidence) | [International & Asia AI Governance Landscape](/research/regulatory-and-standards-landscape)

@@ -1,5 +1,7 @@
 # Evidence Review — Chapter 6: Investment Economics, Deal Sourcing & Underwriting (Pre-Investment)
 
+> **ADR 0004 Chapter Mapping:** Backs **Chapter 4** (Part II — *CORE*; migrated from Legacy Ch. 6). Preserved filename & `E-CH06-xx` IDs per ADR 0004.
+
 - **Target chapter:** Chapter 6 (Part III — Core Business: Macro-Micro Economics & Investment Mechanics in Asia)
 - **Reviewer:** Book OS Research & Evidence Pass
 - **Verification date:** December 22, 2026

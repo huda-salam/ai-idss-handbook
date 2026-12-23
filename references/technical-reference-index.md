@@ -7,7 +7,7 @@
 
 ## How to Use This Index
 
-1. **Executive Readers (Investment Directors & Strategy Advisors):** You do **not** need to read these specifications to master the handbook. Start with [`foundation/ai-idss-strategic-north-star.md`](../foundation/ai-idss-strategic-north-star.md), the canonical chapters (`chapters/chapter-01..11/`), and the [Executive Pocket Playbook](../playbook/index.md). Use this index only when handing over requirements to IT or evaluating vendor proposals.
+1. **Executive Readers (Investment Directors & Strategy Advisors):** You do **not** need to read these specifications to master the handbook. Start with [`foundation/ai-idss-strategic-north-star.md`](../foundation/ai-idss-strategic-north-star.md), the canonical chapters (`chapters/chapter-01..12/`), and the [Executive Pocket Playbook](../playbook/index.md). Use this index only when handing over requirements to IT or evaluating vendor proposals.
 2. **IT Departments, Vendors & AI Providers:** Do **not** begin software implementation from these documents alone. Every implementation must start from a sponsor-approved **W5H1 Solution Brief** (*Business / Decision Requirements* + *Functional Solution Requirements*) and formal closure of firm-specific open decisions (`OD-01`–`OD-07`).
 3. **Preservation Notice:** All existing v2.1 technical artifacts remain intact in their original `reviews/` locations; none have been deleted, renamed, or rolled back.
 
@@ -84,7 +84,7 @@
 | **MVP Prioritization Review** | [`reviews/review-v2.1-mvp-prioritization.md`](../reviews/review-v2.1-mvp-prioritization.md) | Independent assessment of MVP scope and dependency boundaries. |
 
 - **What it contains:** Logical decomposition of eight investment capabilities (*Screening, Market/Country Intelligence, Underwriting, Due Diligence/VoI, Acquisition Structuring, Portfolio Monitoring/EWS, Distressed Restructuring, Strategic Alternatives/Exit*) into seven reusable models (`M1`–`M7`), dependency graphs, multi-criteria MVP ranking, and a phased capability roadmap (Phase 1 Single-Deal MVP → Phase 2 Portfolio & Macro Scale → Phase 3 Institutional Compounding).
-- **When it should be used:** During Days 1–30 capability scoping (alongside Chapter 11) when deciding *which* intelligence capability to commission first via a W5H1 Solution Brief and how to sequence future phases without stalling in multi-quarter data-lake builds.
+- **When it should be used:** During Days 1–30 capability scoping (alongside Chapter 12) when deciding *which* intelligence capability to commission first via a W5H1 Solution Brief and how to sequence future phases without stalling in multi-quarter data-lake builds.
 - **Who should use it:** Strategy & Intelligence Advisor, IT Business Analysts, Solution Architects, and Pilot Sponsors.
 - **Business or advisory capability supported:** Multi-capability strategic roadmapping, avoiding premature Knowledge Graph or full-EWS over-engineering, and aligning phased delivery with executive priorities.
 - **What must be defined or approved before IT/vendor implementation:**

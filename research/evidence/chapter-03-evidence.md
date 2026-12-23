@@ -1,5 +1,6 @@
 # Evidence Review — Chapter 3: AI-IDSS Technical Architecture, RAG, Deterministic Math & Agentic Security
 
+> **ADR 0004 Chapter Mapping:** Backs **Chapter 9** (Part IV — *ENABLER*; migrated from Legacy Ch. 3). Preserved filename & `E-CH03-xx` IDs per ADR 0004.
 > **Status:** Verified primary-source evidence log for Chapter 3 (December 2026).  
 > **Scope:** Retrieval-Augmented Generation (RAG) failure modes, deterministic program-aided computation vs. pure-LLM arithmetic, and OWASP/regulatory architectural controls for LLM and agentic applications.
 
