@@ -1,7 +1,7 @@
 # Book Foundation — AI-IDSS Handbook
 
 > **Book Identity:** *AI-IDSS Strategy & Intelligence Advisor for the Investment Director*  
-> **Status:** **Confirmed — Active Canonical Architecture: [ADR 0004](/decisions/0004-executive-first-12-chapter-architecture)** (*Executive-First 12-Chapter / 5-Part Architecture — structurally migrated in Task 16; Ch. 8 W5H1 is a CORE skeleton pending Task 17 full authoring*) | **Current Recorded Release:** [Release v2.0](/releases/release-v2.0) *(11-chapter baseline; next formal release follows Task 17)* — English-only canonical edition with Asia Regional + International governance scope.
+> **Status:** **Confirmed — Active Canonical Architecture: [ADR 0004](/decisions/0004-executive-first-12-chapter-architecture)** (*Executive-First 12-Chapter / 5-Part Architecture — structurally migrated in Task 16; Ch. 8 W5H1, template & Pocket Card 5 authored in Task 17*) | **Current Recorded Release:** [Release v2.0](/releases/release-v2.0) *(11-chapter baseline; next formal release cut pending)* — English-only canonical edition with Asia Regional + International governance scope.
 
 ## 1. Book Thesis
 
@@ -121,7 +121,7 @@ This model separates **intelligence, computation, and synthesis** (AI-IDSS capab
 | Ch. 6: Decision Memos & Early Warning Systems *(Legacy Ch. 8)* | CORE | Convert signals into fast decision instruments | Q6 | Decision Memo, Strategy Generation Table, Dominance & Trade-Off Protocol, Early Warning Indicator (Bayesian PPV), Red Flag | Ch. 2, Ch. 3–5, Ch. 9 |
 | Ch. 7: Red-Teaming, Failure Modes & Cognitive Bias *(Legacy Ch. 10)* | CORE | Stress-test systems before major capital commitments | Q7 | Automation Bias, Regime Shift, Decision Noise & Hygiene, Explanation-Induced Over-Reliance, Red-Team Protocol | Ch. 2, Ch. 3, Ch. 9, Ch. 11 |
 | **Part IV — Translating Advisory Needs into Solutions (W5H1 & Technical Enablers)** | | | | | |
-| Ch. 8: Translating Advisory Needs into Solution Briefs *(The W5H1 Framework — NEW CORE Skeleton)* | CORE | Translate executive intelligence needs into technology-neutral Solution Briefs without designing code *(full authoring in Task 17)* | Q3 | W5H1 Solution Translation Framework, Three-Tier Requirement Separation (*Business / Functional / Technical*), IT/Vendor Handover Bridge | Ch. 1–7 |
+| Ch. 8: Translating Advisory Needs into Solution Briefs *(The W5H1 Framework — CORE)* | CORE | Translate executive intelligence needs into technology-neutral Solution Briefs without designing code | Q3 | W5H1 Solution Translation Framework, Three-Tier Requirement Separation (*Business / Functional / Technical*), Transition Gates, IT/Vendor Handover Bridge | Ch. 1–7 |
 | Ch. 9: Anatomy of an AI-IDSS *(Legacy Ch. 3)* | ENABLER | Explain conceptual AI-IDSS building blocks for solution evaluation | Q3 | Layered Stack × 6 Functions, RAG vs Reasoning, Scenario Engine, Decision-Science Engine, Hybrid Entity Graph, Orchestrator Contract | Ch. 1, Ch. 2, Ch. 8 |
 | Ch. 10: Data Governance, Signal Quality & Security *(Legacy Ch. 4)* | ENABLER | Ensure integrity, confidentiality, and audit readiness | Q3 | Data Lineage, PROV-DM Provenance, Entity Ontology, Signal Freshness, Reference-Class Store, Confidentiality Gate | Ch. 2, Ch. 8, Ch. 9 |
 | **Part V — Governance, Accountability & Capability Rollout** | | | | | |

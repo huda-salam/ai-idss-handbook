@@ -3,7 +3,7 @@
 **AI-IDSS Strategy & Intelligence Advisor for the Investment Director**
 
 > **Current Recorded Release:** [Release v2.0](releases/release-v2.0.md) *(originally published as 11 Chapters / 5 Parts + 4-Card Executive Pocket Playbook; English-only canonical edition; Asia Regional & International governance scope)*  
-> **Active Canonical Architecture ([ADR 0004](decisions/0004-executive-first-12-chapter-architecture.md)):** **Executive-First 12 Chapters / 5 Parts** *(structural migration completed in Task 16; [Chapter 8 (W5H1)](chapters/chapter-08/index.md) is currently a CORE structural skeleton pending Task 17 full authoring prior to the next formal release)*  
+> **Active Canonical Architecture ([ADR 0004](decisions/0004-executive-first-12-chapter-architecture.md)):** **Executive-First 12 Chapters / 5 Parts + 5-Card Executive Pocket Playbook** *(structural migration completed in Task 16; [Chapter 8 (W5H1)](chapters/chapter-08/index.md), [W5H1 Template](templates/w5h1-solution-brief.md), and [Pocket Card 5](playbook/w5h1-solution-brief-card.md) authored in Task 17; next formal release cut pending)*  
 > **Strategic Compass:** [AI-IDSS Strategic North Star](foundation/ai-idss-strategic-north-star.md)
 
 ---
@@ -77,8 +77,8 @@ To keep the primary narrative focused on executive judgment rather than software
 |---|---|---|
 | [`START-HERE.md`](START-HERE.md) | Role-based entry guide for Directors, Advisors, Contributors, and IT/Vendors | First-time visitors |
 | [`foundation/`](foundation/ai-idss-strategic-north-star.md) | [Strategic North Star](foundation/ai-idss-strategic-north-star.md), [Book Foundation](foundation/book-foundation.md), [Book Intake](foundation/book-intake.md), [Knowledge Architecture](foundation/architecture.md) | Strategic & editorial anchor |
-| [`chapters/`](chapters/chapter-01/index.md) | Canonical **ADR 0004** handbook: **12 Chapters across 5 Parts** *(Ch. 1–12; Ch. 8 W5H1 skeleton pending Task 17 authoring; Ch. 9–10 ENABLER)* | Sequential or topic reading |
-| [`playbook/`](playbook/index.md) | **Executive Pocket Playbook (v2.0)** — 4 field cards for 2–4 minute pre-IC execution *(Card 5 W5H1 scheduled for Task 17)* | Fast boardroom application |
+| [`chapters/`](chapters/chapter-01/index.md) | Canonical **ADR 0004** handbook: **12 Chapters across 5 Parts** *(Ch. 1–12; Ch. 8 W5H1 CORE authored in Task 17; Ch. 9–10 ENABLER)* | Sequential or topic reading |
+| [`playbook/`](playbook/index.md) | **Executive Pocket Playbook** — **5 field cards** for 2–4 minute pre-IC & commissioning execution *(incl. Card 5: W5H1 Solution Brief)* | Fast boardroom application |
 | [`references/technical-reference-index.md`](references/technical-reference-index.md) | **Supporting Technical Reference & IT/Vendor Handover Index** *(Task 10, Task 11 Rev 2.0, Pilot Operating Pack, Readiness & Acceptance Specs)* | IT, vendors & solution evaluators |
 | [`research/evidence/`](research/evidence/regulatory-and-standards-landscape.md) | Verified primary-source evidence logs (`chapter-01..11-evidence.md` preserved without rename + mapped to ADR 0004 chapters) and Asia/International AI governance landscape | Evidence verification |
 | [`decisions/`](decisions/0004-executive-first-12-chapter-architecture.md) | Architecture Decision Records (`ADR 0001`–`0004`, incl. approved 12-chapter executive-first architecture) | Editorial history |

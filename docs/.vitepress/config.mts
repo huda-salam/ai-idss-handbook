@@ -30,13 +30,14 @@ export default defineConfig({
     sidebar: {
       '/playbook/': [
         {
-          text: 'Executive Pocket Playbook (v2.0)',
+          text: 'Executive Pocket Playbook (5 Cards)',
           items: [
             { text: 'Overview', link: '/playbook/' },
-            { text: 'Question Bank', link: '/playbook/ic-question-bank' },
-            { text: '1-Page Executive Brief', link: '/playbook/one-page-executive-brief' },
-            { text: 'Anti-Hallucination Prompts', link: '/playbook/anti-hallucination-prompt-cheatsheet' },
-            { text: 'Framing, VoI & Bayesian Card', link: '/playbook/framing-voi-bayesian-card' }
+            { text: 'Card 1: Question Bank', link: '/playbook/ic-question-bank' },
+            { text: 'Card 2: 1-Page Executive Brief', link: '/playbook/one-page-executive-brief' },
+            { text: 'Card 3: Anti-Hallucination Prompts', link: '/playbook/anti-hallucination-prompt-cheatsheet' },
+            { text: 'Card 4: Framing, VoI & Bayesian Card', link: '/playbook/framing-voi-bayesian-card' },
+            { text: 'Card 5: W5H1 Solution Brief Card', link: '/playbook/w5h1-solution-brief-card' }
           ]
         }
       ],
@@ -73,7 +74,7 @@ export default defineConfig({
         {
           text: 'Part IV — Translating Advisory Needs (W5H1 & Technical Enablers)',
           items: [
-            { text: 'Ch. 8: W5H1 Solution Briefs (Skeleton)', link: '/chapters/chapter-08/' },
+            { text: 'Ch. 8: W5H1 Solution Briefs', link: '/chapters/chapter-08/' },
             { text: 'Ch. 8 Brief', link: '/chapters/chapter-08/brief' },
             { text: 'Ch. 9: Anatomy of an AI-IDSS (Enabler)', link: '/chapters/chapter-09/' },
             { text: 'Ch. 9 Brief', link: '/chapters/chapter-09/brief' },
@@ -103,6 +104,7 @@ export default defineConfig({
             { text: 'Ch. 5 Evidence (Legacy Ch. 7 Log)', link: '/research/chapter-07-evidence' },
             { text: 'Ch. 6 Evidence (Legacy Ch. 8 Log)', link: '/research/chapter-08-evidence' },
             { text: 'Ch. 7 Evidence (Legacy Ch. 10 Log)', link: '/research/chapter-10-evidence' },
+            { text: 'Ch. 8 Evidence (W5H1 Translation)', link: '/research/w5h1-solution-translation-evidence' },
             { text: 'Ch. 9 Evidence (Legacy Ch. 3 Log)', link: '/research/chapter-03-evidence' },
             { text: 'Ch. 10 Evidence (Legacy Ch. 4 Log)', link: '/research/chapter-04-evidence' },
             { text: 'Ch. 11 Evidence (Legacy Ch. 9 Log)', link: '/research/chapter-09-evidence' },
@@ -221,6 +223,7 @@ export default defineConfig({
         text: 'Templates',
         items: [
           { text: 'Overview', link: '/templates/' },
+          { text: 'W5H1 Solution Brief', link: '/templates/w5h1-solution-brief' },
           { text: 'Book Intake', link: '/templates/book-intake' },
           { text: 'Book Foundation', link: '/templates/book-foundation' },
           { text: 'Chapter Brief', link: '/templates/chapter-brief' },

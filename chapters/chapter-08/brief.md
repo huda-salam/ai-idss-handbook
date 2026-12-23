@@ -2,54 +2,61 @@
 
 ## Identity
 
-- **Chapter:** 8 (Part IV — Translating Advisory Needs into Solutions: W5H1 & Technical Enablers)
-- **Content Class:** **CORE** *(NEW chapter established by [ADR 0004](/decisions/0004-executive-first-12-chapter-architecture))*
-- **Authoring Status:** **Task 16 Structural Skeleton Only** — Full chapter prose, worked examples, reusable worksheet (`templates/w5h1-solution-brief.md`), Executive Pocket Playbook Card 5 (`playbook/w5h1-solution-brief-card.md`), and non-colliding evidence log (`research/evidence/w5h1-solution-translation-evidence.md`) are reserved for **Task 17**.
-- **Purpose:** Equip the Investment Director and AI-IDSS Strategy & Intelligence Advisor with a technology-neutral **W5H1 Solution Translation Framework** (*What, Why, Who, Where, When, How*) to specify required intelligence capabilities, separate business/functional requirements from technical implementation, and evaluate IT or vendor proposals without writing software code.
-- **Reader capability improved:** Translate any executive intelligence or decision-support need into an actionable, governance-ready **W5H1 Solution Brief** that IT, vendors, or AI solution providers can build against and leadership can objectively accept or reject.
+- **Chapter:** 8 (Part IV — Translating Advisory Needs into Solutions: W5H1 & Technical Enablers | Class: **CORE**)
+- **Authoring Status:** **v1.0 Complete (Task 17)** — Fully authored per [ADR 0004](/decisions/0004-executive-first-12-chapter-architecture), paired with [`templates/w5h1-solution-brief.md`](/templates/w5h1-solution-brief), [`playbook/w5h1-solution-brief-card.md`](/playbook/w5h1-solution-brief-card) (Pocket Card 5), and [`research/evidence/w5h1-solution-translation-evidence.md`](/research/w5h1-solution-translation-evidence).
+- **Purpose:** Equip the Investment Director and AI-IDSS Strategy & Intelligence Advisor with a technology-neutral **W5H1 Solution Translation Framework** (*What, Why, Who, Where, When, How*) to specify required intelligence capabilities, separate business/decision and functional requirements from technical implementation, evaluate IT or vendor proposals, and manage a clean handover without writing software code.
+- **Reader capability improved:** Translate any executive intelligence or decision-support need into a 1–3 page, governance-ready **W5H1 Solution Brief** that IT, vendors, or AI solution providers can build against and leadership can objectively accept or reject.
 - **Primary question:** *How does an Investment Director or Strategy Advisor specify a required AI-IDSS capability and evaluate IT or vendor proposals without designing software code?*
-- **Related questions:** Where does the executive's responsibility end and IT/vendor technical specification begin? How do we prevent vague AI requests from turning into unused chatbots or unverified black boxes?
+- **Related questions:** Where does executive responsibility end and IT/vendor technical specification begin? How do we prevent vague AI requests from turning into unused chatbots or unverified black boxes?
 
 ## Knowledge
 
 ### Canonical concepts
-- **W5H1 Solution Translation Framework** (*What, Why, Who, Where, When, How* — seeded from [`foundation/ai-idss-strategic-north-star.md`](/foundation/ai-idss-strategic-north-star) §4)
-- **Three-Tier Requirement Separation** (*Business/Decision Requirements* vs. *Functional Solution Requirements* vs. *Technical Implementation Specifications*)
-- **W5H1 Solution Brief** (technology-neutral commissioning and evaluation artifact)
-- **Handover Bridge Protocol** (connecting approved W5H1 Briefs to ENABLER Ch. 9–10 and HANDOVER specs in [`references/technical-reference-index.md`](/references/technical-reference-index))
+- **W5H1 Solution Translation Framework** (*What, Why, Who, Where, When, How*)
+- **Three-Tier Requirement Separation** (*Business & Decision Requirements* vs. *Functional Solution Requirements* vs. *Technical Implementation Specifications*)
+- **Transition Requirements** (Stage A Retrospective Replay → Stage B Non-Binding Shadow Mode → Live Go/Kill)
+- **W5H1 Solution Brief** (technology-neutral executive commissioning & acceptance artifact)
+- **Handover Bridge Protocol** (connecting approved W5H1 Briefs → ENABLER Ch. 9–10 audits → HANDOVER [`references/technical-reference-index.md`](/references/technical-reference-index) after closing `OD-01`–`OD-07`)
 
-### Planned Claims & Evidence Plan *(To Be Verified in Task 17)*
-| Claim / Requirement Area | Type | Evidence Plan (Task 17) | Target Evidence Log |
+### Verified Claims & Evidence Plan
+| Claim / Requirement Area | Type | Primary Source | Canonical Evidence ID |
 |---|---|---|---|
-| Separating business/decision needs and functional behavior from technical implementation reduces specification drift and vendor lock-in | Conceptual / Standards | Systems & requirements engineering standards (ISO/IEC/IEEE 29148) + investment governance sources | `research/evidence/w5h1-solution-translation-evidence.md` (`E-W5H1-01..`, TBD Task 17) |
-| Executive acceptance criteria must test decision usefulness, deterministic math reproducibility, staleness handling, and confidentiality boundaries | Operational / Standard | NIST AI RMF, ISO/IEC 42001, and Phase 1 pilot acceptance framing | `research/evidence/w5h1-solution-translation-evidence.md` (`E-W5H1-01..`, TBD Task 17) |
+| Separating business/decision and stakeholder/functional requirements from technical implementation—and keeping executive requirements implementation-free and verifiable—anchors end-to-end traceability | Authoritative Standard | ISO/IEC/IEEE 29148:2018; IIBA BABOK Guide v3 | `research/evidence/w5h1-solution-translation-evidence.md` (`E-W5H1-01`, `E-W5H1-02`) |
+| Institutional accountability does not transfer to third-party AI vendors; external/black-box capabilities require explicit responsibility allocation, independent validation, and empirical replay/shadow testing | Authoritative Standard / Supervisory Guidance | ISO/IEC 42001:2023 (Clause 8.1 & Annex A.10); NIST AI RMF 1.0 & 600-1; Federal Reserve/OCC SR 11-7; Asia regulatory baseline | `research/evidence/w5h1-solution-translation-evidence.md` (`E-W5H1-03`–`E-W5H1-06`) |
 
-### Mechanism *(Outline for Task 17)*
-An executive who hands IT or a vendor a vague AI wish list invites generic demos; an executive who dictates software stacks micromanages engineering and absorbs technical risk. The W5H1 framework structures the boundary: leadership owns **Tier 1 (Business/Decision Requirements)**, co-authors **Tier 2 (Functional Solution Requirements)** via W5H1, and verifies **Tier 3 (Technical Implementation Specifications)** delivered by IT/vendors against explicit governance and acceptance criteria.
+### Mechanism
+An executive who hands IT or a vendor a vague AI wish list invites generic demos; an executive who dictates software stacks micromanages engineering and absorbs technical risk. The W5H1 framework locks the boundary: leadership owns **Tier 1 (Business & Decision Requirements)**, co-authors **Tier 2 (Functional Solution Requirements & Transition Gates)** via W5H1, and verifies **Tier 3 (Technical Implementation Specifications)** delivered by IT/vendors against explicit governance and acceptance criteria.
 
-### Requirements / constraints
-- Keep strictly technology-neutral and vendor-agnostic (CORE executive advisory level; no coding tutorials, database schemas, or API payloads).
-- Anchor directly to [`foundation/ai-idss-strategic-north-star.md`](/foundation/ai-idss-strategic-north-star) §4.
-- Bridge cleanly into ENABLER Chapters 9–10 and HANDOVER [`references/technical-reference-index.md`](/references/technical-reference-index).
+### Worked Examples (`[ILLUSTRATIVE ONLY]`)
+1. **Investment Early Warning Intelligence (`SB-EWI-001`)** — Post-investment portfolio telemetry and macro/FX early warning.
+2. **Pre-Investment Deal Diligence & Underwriting Intelligence (`SB-DD-002`)** — VDR contradiction hunting, deterministic underwriting integrity, and NDA purge governance.
+
+### Trade-offs, Failure Modes & Counterarguments
+- **Trade-offs:** Upfront clarity (2–4 hours) vs. months of misaligned prototype rework; locking outcomes/guardrails vs. leaving technical design open.
+- **Failure modes:** Shelfware Briefs (not scoring proposals against `HOW`), demo-season scope creep, unowned Legal/Compliance gates.
+- **Counterargument:** Waterfall over-specification bureaucracy — mitigated by keeping W5H1 briefs to 1–3 pages and scaling rigor by materiality tier (`Tier 1` lightweight vs. `Tier 2/3` full replay/shadow gating).
 
 ## Evidence boundary
-- **Established (Task 16 Skeleton):** Structural role, canonical concept ownership, and W5H1 baseline defined in [`foundation/ai-idss-strategic-north-star.md`](/foundation/ai-idss-strategic-north-star) §4 and [ADR 0004](/decisions/0004-executive-first-12-chapter-architecture).
-- **Deferred to Task 17:** Full primary-source evidence verification in `research/evidence/w5h1-solution-translation-evidence.md` (`E-W5H1-01..`), full prose drafting, reusable worksheet, and Pocket Card 5.
+- **Established:** Requirements-separation principles, non-delegable third-party AI accountability, independent validation expectations, and Asian supervisory convergence (`E-W5H1-01`–`E-W5H1-06`).
+- **Not established (`Unknown`):** Empirical percentage reduction in AI project failure rates specifically attributable to W5H1 briefs in Asian investment offices (measured per organization in Ch. 12).
 
 ## Cross-references
-- **Depends on:** Ch. 1 (Decision Framing & Human Authority), Ch. 2 (Epistemic Discipline), Ch. 3–5 (Strategic & Investment Intelligence needs), Ch. 6–7 (Decision Memos, EWS & Red-Teaming)
-- **Used by:** Ch. 9 (Architectural Boundaries — ENABLER), Ch. 10 (Knowledge & Confidentiality Governance — ENABLER), Ch. 11 (HITL & Decision Accountability), Ch. 12 (90-Day Capability Rollout)
-- **Supporting Handover Bridge:** [`references/technical-reference-index.md`](/references/technical-reference-index)
+- **Depends on:** Ch. 1 (Decision Framing & Human Authority), Ch. 2 (Epistemic Discipline), Ch. 3–5 (Strategic & Investment Intelligence), Ch. 6–7 (Decision Memos, EWS & Red-Teaming)
+- **Used by:** Ch. 9 (Architectural Boundaries — *ENABLER*), Ch. 10 (Knowledge & Confidentiality Governance — *ENABLER*), Ch. 11 (HITL & Decision Accountability), Ch. 12 (90-Day Capability Rollout)
+- **Paired Artifacts:** [`templates/w5h1-solution-brief.md`](/templates/w5h1-solution-brief) · [`playbook/w5h1-solution-brief-card.md`](/playbook/w5h1-solution-brief-card) · [`references/technical-reference-index.md`](/references/technical-reference-index)
 
 ## Retrieval metadata
-- **Questions:** How do I specify an AI-IDSS tool for IT or a vendor without writing code? What is a W5H1 Solution Brief? How do Business, Functional, and Technical requirements differ?
-- **Concepts:** W5H1 Solution Translation Framework, Three-Tier Requirement Separation, W5H1 Solution Brief, IT/Vendor Handover Bridge
-- **Cases:** Commissioning an Early Warning Intelligence or Deal-Diligence capability from IT or an external vendor
-- **Red flags:** Buying vendor AI demos without a target decision; executives specifying databases/LLMs instead of decision outcomes; vendors proposing black-box tools without acceptance criteria
+- **Questions:** How do I specify an AI-IDSS tool for IT or a vendor without writing code? What is a W5H1 Solution Brief? How do Business, Functional, and Technical requirements differ? How do I evaluate an AI vendor pitch?
+- **Concepts:** W5H1 Solution Translation Framework, Three-Tier Requirement Separation, Transition Requirements, W5H1 Solution Brief, Executive Proposal Scorecard, IT/Vendor Handover Bridge
+- **Cases:** Commissioning an Early Warning Intelligence (`SB-EWI-001`) or Pre-Investment Deal Diligence (`SB-DD-002`) capability from IT or an external vendor
+- **Red flags:** Buying vendor AI demos without a target decision; executives specifying databases/LLMs; vendors claiming LLMs compute financial ratios or refusing independent replay validation
 
-## Chapter gate *(Pending Task 17 Full Authoring)*
-- [x] Structural slot & canonical ownership locked (ADR 0004 / Task 16)
-- [x] Primary question and CORE scope defined
-- [ ] Full prose & worked examples drafted (Task 17)
-- [ ] Non-colliding evidence log `w5h1-solution-translation-evidence.md` verified (Task 17)
-- [ ] Reusable worksheet `templates/w5h1-solution-brief.md` & Pocket Card 5 published (Task 17)
+## Chapter gate
+- [x] Purpose is clear and aligned with ADR 0004
+- [x] Primary question is answered without coding tutorials or software-engineering bloat
+- [x] Concepts have canonical ownership
+- [x] Important claims verified against primary standards (`E-W5H1-01`–`E-W5H1-06`)
+- [x] Mechanism, two worked examples, vendor evaluation, and handover protocol included
+- [x] Trade-offs, failure modes, and proportionality boundary addressed
+- [x] Reusable worksheet (`templates/w5h1-solution-brief.md`) & Pocket Card 5 published
+- [x] Cross-references and retrieval metadata consistent

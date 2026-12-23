@@ -1,0 +1,59 @@
+# Pocket Card 5: W5H1 Solution Brief & Vendor Evaluation Field Card
+
+> **Use Case:** 3-minute pre-commissioning check to scope an AI-IDSS need without writing code, screen vendor pitches, and gate IT/vendor handovers | **Prep Window:** 2–4 Minutes | **Backbone:** Ch. 8 (W5H1 & 3-Tier Requirements), Ch. 9 (ENABLER Architecture Audit), Ch. 10 (ENABLER Data & Confidentiality), Ch. 11 (Human Accountability), Ch. 12 (90-Day Rollout)
+
+---
+
+## 1. The Three-Tier Boundary Rule (Keep Executive & Engineering Separate)
+
+| Tier | Who Owns It | What Belongs Here |
+|---|---|---|
+| **Tier 1: Business & Decision** | **Investment Director (`A`) & Advisor** | Target investment decision, pain point, risk appetite, human owner (`A`), outcome criteria |
+| **Tier 2: Functional & Transition (W5H1)** | **Advisor + Risk/Legal + IT BA** | Inputs/outputs, citations, zero-LLM math, `STALE` handling, confidentiality tier, replay/shadow gates, acceptance tests |
+| **Tier 3: Technical Implementation** | **IT Department & External Vendors** | Code, databases, APIs, LLM adapters, cloud topology, RBAC implementation, automated test harnesses |
+
+*Golden Rule:* **Define, evaluate, and govern the solution — never code the solution.**
+
+---
+
+## 2. The 6-Line W5H1 Rapid Scoping Checklist
+
+Lock all six lines before calling IT or issuing an RFP (full worksheet: [W5H1 Solution Brief Template](/templates/w5h1-solution-brief)):
+
+1. **WHAT:** *Exact investment decision supported + required outputs + explicit Human-Only / Out-of-Scope list.*
+2. **WHY:** *Concrete decision pain point + measurable decision-outcome criteria (never prompt counts or login vanity metrics).*
+3. **WHO:** *Primary users + verification/Risk/Legal roles + **one named human `A`** + strict deal/portfolio access boundaries.*
+4. **WHERE:** *Exact workflow stage + Asian/international jurisdictions + 4-tier confidentiality level + NDA / External-AI egress rule (default `DENIED`).*
+5. **WHEN:** *Pull vs. push cadence + freshness expiry limits + escalation response windows + **Stage A Replay → Stage B Shadow** phasing.*
+6. **HOW:** *Zero LLM arithmetic + exact source citations + `Fact/Assumption/Unknown` split + `STALE` flags + objective pass/fail acceptance tests.*
+
+---
+
+## 3. Five Walk-Away Red Flags in IT / Vendor Proposals
+
+Stop or disqualify any proposal that claims:
+1. **"Our AI calculates WACC/DSCR directly from your PDFs"** → Violates deterministic math boundary (Ch. 9).
+2. **"Our scoring model is proprietary IP — you can't inspect or replay-test it"** → Violates independent validation (Ch. 8 / SR 11-7).
+3. **"Prompt rules keep your VDR private in our shared cloud"** → Prompt-only privacy is not pre-retrieval access control (Ch. 10).
+4. **"Success = daily active prompts and faster slide drafting"** → Vanity metrics detached from capital outcomes (Ch. 12).
+5. **"Sign the enterprise license now; we'll define acceptance tests later"** → Guarantees pilot purgatory.
+
+---
+
+## 4. Mandatory 3-Gate Handover Sequence
+
+Before any engineering build or live-deal use:
+1. **Signed W5H1 Brief** (Investment Director `A` + Legal/Risk sign-off on confidentiality & `OD-01`–`OD-07`).
+2. **ENABLER Audits Passed:** [Ch. 9 Architecture Audit](/chapters/chapter-09/) + [Ch. 10 Data Readiness Check](/chapters/chapter-10/).
+3. **Empirical Proof:** Pass **Stage A Retrospective Replay** and **Stage B Non-Binding Shadow Mode** before any live IC vote. *(Detailed IT specs live strictly in [Technical Reference Index](/references/technical-reference-index).)*
+
+---
+
+## Quick Cross-Links
+- [Executive Pocket Playbook Overview](/playbook/)
+- [Chapter 8: Translating Advisory Needs into Solution Briefs (W5H1)](/chapters/chapter-08/)
+- [W5H1 Solution Brief Template](/templates/w5h1-solution-brief)
+- [Pocket Card 1: IC & Due Diligence Question Bank](/playbook/ic-question-bank)
+- [Pocket Card 2: 1-Page Executive Brief Template](/playbook/one-page-executive-brief)
+- [Pocket Card 3: Anti-Hallucination Prompting Cheatsheet](/playbook/anti-hallucination-prompt-cheatsheet)
+- [Pocket Card 4: Strategic Framing, VoI & Bayesian Calibration](/playbook/framing-voi-bayesian-card)

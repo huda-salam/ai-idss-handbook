@@ -1,7 +1,7 @@
 # Knowledge Architecture & Canonical Ownership
 
 > **Governance Status:** Updated per **[ADR 0004](/decisions/0004-executive-first-12-chapter-architecture)** (*Executive-First 12-Chapter Architecture — Structurally Migrated in Task 16*).  
-> **Migration Notice:** Physical chapter files on disk now follow the **ADR 0004 12-Chapter / 5-Part Architecture** (`chapters/chapter-01..12/`), with **Ch. 8 (W5H1)** currently a CORE structural skeleton awaiting full authoring in Task 17. Legacy Release v2.0 chapter numbers are retained in the rightmost reference column below for historical crosswalk traceability.
+> **Migration Notice:** Physical chapter files on disk follow the **ADR 0004 12-Chapter / 5-Part Architecture** (`chapters/chapter-01..12/`), with **Ch. 8 (W5H1)**, `templates/w5h1-solution-brief.md`, Pocket Card 5, and `research/evidence/w5h1-solution-translation-evidence.md` fully authored in Task 17. Legacy Release v2.0 chapter numbers are retained in the rightmost reference column below for historical crosswalk traceability.
 
 ---
 
@@ -62,7 +62,7 @@
 | "How do we monitor portfolio companies, manage covenant stress, and plan exits with AI-IDSS?" | [Ch. 5](/chapters/chapter-05/) | Ch. 7 |
 | "Leadership wants a 1–2 page decision memo with distinct options and calibrated early warnings." | [Ch. 6](/chapters/chapter-06/) | Ch. 8 |
 | "How do we stress-test a thesis for regime shifts, cognitive bias, and decision noise?" | [Ch. 7](/chapters/chapter-07/) | Ch. 10 |
-| **"How do I specify an intelligence tool for IT or a vendor without writing code (W5H1)?"** | **[Ch. 8](/chapters/chapter-08/) *(Skeleton; North Star §4)*** | *North Star §4* |
+| **"How do I specify an intelligence tool for IT or a vendor without writing code (W5H1)?"** | **[Ch. 8](/chapters/chapter-08/) · [W5H1 Template](/templates/w5h1-solution-brief) · [Card 5](/playbook/w5h1-solution-brief-card)** | *North Star §4* |
 | "I need to evaluate a technical AI-IDSS proposal or data-confidentiality readiness from IT/vendors." | [Ch. 9](/chapters/chapter-09/) & [Ch. 10](/chapters/chapter-10/) *(ENABLER)* | Ch. 3 & Ch. 4 |
 | "Who is accountable if an AI-assisted recommendation turns out wrong?" | [Ch. 11](/chapters/chapter-11/) | Ch. 9 |
 | "How do we launch and measure an AI-IDSS capability in the first 90 days?" | [Ch. 12](/chapters/chapter-12/) | Ch. 11 |

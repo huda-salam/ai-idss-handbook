@@ -4,7 +4,7 @@ Welcome to the **AI-IDSS Handbook** (*AI-IDSS Strategy & Intelligence Advisor fo
 
 This guide routes you directly to the right starting point based on your role and immediate need. For the book's governing strategic identity and scope, read [`foundation/ai-idss-strategic-north-star.md`](foundation/ai-idss-strategic-north-star.md).
 
-> **Architecture & Release Note:** The canonical repository now uses the approved **[ADR 0004](decisions/0004-executive-first-12-chapter-architecture.md) Executive-First 12-Chapter / 5-Part Architecture** *(migrated in Task 16; Chapter 8 W5H1 is a structural skeleton pending Task 17 authoring)*. The latest formally cut release record remains **[Release v2.0](releases/release-v2.0.md)** *(11-chapter baseline)*.
+> **Architecture & Release Note:** The canonical repository uses the approved **[ADR 0004](decisions/0004-executive-first-12-chapter-architecture.md) Executive-First 12-Chapter / 5-Part Architecture** *(Chapter 8 W5H1, reusable template, and Pocket Card 5 authored in Task 17)*. The latest formally cut release record remains **[Release v2.0](releases/release-v2.0.md)** *(11-chapter baseline)*.
 
 ---
 
@@ -31,7 +31,7 @@ Start here if you need fast executive synthesis, clear decision framing, anti-ad
    - [Chapter 6: Decision Memos & Early Warning Systems](chapters/chapter-06/index.md) — Pull-mode decision memos and push-mode early warning discipline
    - [Chapter 7: Red-Teaming, Failure Modes & Cognitive Bias](chapters/chapter-07/index.md) — Premortems, regime shifts, and bias defenses
    - [Chapter 11: Human-in-the-Loop & Decision Accountability](chapters/chapter-11/index.md) — Non-transferable human ownership (`A`), RACI, overrides, and Decision Records
-3. **Commissioning a Capability Without Coding It:** See [Chapter 8: Translating Advisory Needs into Solution Briefs (W5H1 Skeleton)](chapters/chapter-08/index.md) and the adopted **W5H1 Solution Translation Framework** in [`foundation/ai-idss-strategic-north-star.md`](foundation/ai-idss-strategic-north-star.md) (§4) to specify what you need for IT or vendors.
+3. **Commissioning a Capability Without Coding It:** Read [Chapter 8: Translating Advisory Needs into Solution Briefs (W5H1)](chapters/chapter-08/index.md), use the reusable [W5H1 Solution Brief Template](templates/w5h1-solution-brief.md), and keep [Pocket Card 5](playbook/w5h1-solution-brief-card.md) on hand when scoping IT or vendor proposals.
 
 ---
 
@@ -45,7 +45,7 @@ Start here if you act as the strategic and epistemic bridge between Regional Lea
    - **Part III — Intelligent Advisory & Resilience:** [Chapter 6 (Memos & EWS)](chapters/chapter-06/index.md) → [Chapter 7 (Red-Teaming & Bias)](chapters/chapter-07/index.md)
    - **Part V — Governance & Rollout:** [Chapter 11 (HITL & Accountability)](chapters/chapter-11/index.md) → [Chapter 12 (90-Day Roadmap & Evaluation)](chapters/chapter-12/index.md)
 2. **Translate Needs into Solution Briefs & Evaluate Technical Proposals (Part IV):**
-   - [Chapter 8: Translating Advisory Needs into Solution Briefs — W5H1 Framework (Skeleton)](chapters/chapter-08/index.md) *(full authoring in Task 17; baseline in [Strategic North Star §4](foundation/ai-idss-strategic-north-star.md))*
+   - [Chapter 8: Translating Advisory Needs into Solution Briefs — The W5H1 Framework](chapters/chapter-08/index.md) *(paired with [W5H1 Template](templates/w5h1-solution-brief.md) & [Pocket Card 5](playbook/w5h1-solution-brief-card.md))*
    - [Chapter 9: Anatomy of an AI-IDSS *(ENABLER)*](chapters/chapter-09/index.md) — 10-Question Technical Architecture Audit
    - [Chapter 10: Data Governance, Signal Quality & Security *(ENABLER)*](chapters/chapter-10/index.md) — 8-Point Data Readiness Checklist
 3. **Daily Field Tools:** Keep [Executive Pocket Playbook (v2.0)](playbook/index.md) (including [Pocket Card 3: Anti-Hallucination Prompting Cheatsheet](playbook/anti-hallucination-prompt-cheatsheet.md)) on hand before every committee session.

@@ -63,17 +63,17 @@ This handbook equips the **Investment Director** and **AI-IDSS Strategy & Intell
 
 ## Navigate the Handbook (ADR 0004 Executive-First 12-Chapter Architecture)
 
-- **Active Canonical Structure:** **[ADR 0004](/decisions/0004-executive-first-12-chapter-architecture)** — **Executive-First 12 Chapters / 5 Parts** *(structurally migrated in Task 16; [Chapter 8: W5H1 Solution Translation](/chapters/chapter-08/) is currently a CORE structural skeleton awaiting full authoring in Task 17)*.
-- **Current Recorded Release:** **[Release v2.0](/releases/release-v2.0)** — English-only canonical edition with Asia Regional + International governance scope *(originally cut at 11 Chapters / 5 Parts + 4-Card Executive Pocket Playbook; next formal release follows Task 17 W5H1 authoring)*.
+- **Active Canonical Structure:** **[ADR 0004](/decisions/0004-executive-first-12-chapter-architecture)** — **Executive-First 12 Chapters / 5 Parts + 5-Card Executive Pocket Playbook** *(structural migration completed in Task 16; [Chapter 8: W5H1 Solution Translation](/chapters/chapter-08/), [W5H1 Template](/templates/w5h1-solution-brief), and [Pocket Card 5](/playbook/w5h1-solution-brief-card) authored in Task 17)*.
+- **Current Recorded Release:** **[Release v2.0](/releases/release-v2.0)** — English-only canonical edition with Asia Regional + International governance scope *(originally cut at 11 Chapters / 5 Parts + 4-Card Executive Pocket Playbook; next formal release cut pending)*.
 
 | Track | Content Class | Primary Document |
 |---|---|---|
 | **Strategic North Star** | **CORE** | [AI-IDSS Strategic North Star](/foundation/ai-idss-strategic-north-star) · [Book Foundation](/foundation/book-foundation) · [Knowledge Architecture](/foundation/architecture) |
-| **Executive Pocket Playbook (v2.0)** | **CORE** | [Playbook Overview (4 Field Cards)](/playbook/) · [Release v2.0 Record](/releases/release-v2.0) |
+| **Executive Pocket Playbook** | **CORE** | [Playbook Overview (5 Field Cards)](/playbook/) · [Release v2.0 Record](/releases/release-v2.0) |
 | **Part I — Strategic North Star, Mandate & Epistemic Discipline** | **CORE** | [Ch. 1: Advisor Mandate & Decision Architecture](/chapters/chapter-01/) · [Ch. 2: Epistemic & Probabilistic Discipline](/chapters/chapter-02/) |
 | **Part II — Strategic, Investment & Risk Intelligence** | **CORE** | [Ch. 3: Country Macro & Sector Micro](/chapters/chapter-03/) · [Ch. 4: Pre-Investment Underwriting](/chapters/chapter-04/) · [Ch. 5: Post-Investment Portfolio & Exit](/chapters/chapter-05/) |
 | **Part III — Intelligent Advisory & Decision Resilience** | **CORE** | [Ch. 6: Decision Memos & Early Warning Systems](/chapters/chapter-06/) · [Ch. 7: Red-Teaming, Failure Modes & Bias](/chapters/chapter-07/) |
-| **Part IV — Translating Advisory Needs into Solutions (W5H1 & Technical Enablers)** | **CORE / ENABLER** | [Ch. 8: W5H1 Solution Briefs *(CORE Skeleton)*](/chapters/chapter-08/) · [Ch. 9: Anatomy of an AI-IDSS *(ENABLER)*](/chapters/chapter-09/) · [Ch. 10: Data Governance & Security *(ENABLER)*](/chapters/chapter-10/) |
+| **Part IV — Translating Advisory Needs into Solutions (W5H1 & Technical Enablers)** | **CORE / ENABLER** | [Ch. 8: W5H1 Solution Briefs *(CORE)*](/chapters/chapter-08/) · [Ch. 9: Anatomy of an AI-IDSS *(ENABLER)*](/chapters/chapter-09/) · [Ch. 10: Data Governance & Security *(ENABLER)*](/chapters/chapter-10/) |
 | **Part V — Governance, Accountability & Capability Rollout** | **CORE** | [Ch. 11: HITL & Decision Accountability](/chapters/chapter-11/) · [Ch. 12: 90-Day Roadmap & Evaluation](/chapters/chapter-12/) |
 | **Evidence & Governance Research** | **CORE / ENABLER** | [Asia & International AI Governance Landscape](/research/regulatory-and-standards-landscape) *(Preserved legacy evidence logs mapped to ADR 0004)* |
 | **IT & Vendor Handover Specifications** | **HANDOVER** | [Supporting Technical Reference & IT-Vendor Handover Index](/references/technical-reference-index) *(Not primary executive book content)* |

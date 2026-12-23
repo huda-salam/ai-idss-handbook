@@ -1,14 +1,14 @@
-# Executive Pocket Playbook (v2.0)
+# Executive Pocket Playbook
 
-> **Release:** v2.0 Companion ([ADR 0003](/decisions/0003-v2-academic-and-decision-science-deepening)) | **Audience:** Special Assistant to the Regional Director / AI-IDSS Strategy & Intelligence Advisor | **Prep Window:** 2–4 Minutes per Card
+> **Companion Edition:** Aligned with [ADR 0004](/decisions/0004-executive-first-12-chapter-architecture) *(12 Chapters / 5 Parts; expands the v2.0 4-card baseline with Pocket Card 5)* | **Audience:** Investment Director & AI-IDSS Strategy & Intelligence Advisor | **Prep Window:** 2–4 Minutes per Card
 
 ---
 
 ## Why This Playbook Exists
 
-The [AI-IDSS Handbook](/chapters/chapter-01/) spans 11 chapters across 5 parts—built for deep institutional architecture, macro-micro rigor, and regulatory alignment. Before a live Investment Committee (IC) vote, portfolio covenant review, or rapid regional briefing, however, an advisor rarely has an hour to re-read technical chapters.
+The [AI-IDSS Handbook](/chapters/chapter-01/) spans **12 chapters across 5 parts** (per [ADR 0004](/decisions/0004-executive-first-12-chapter-architecture))—built for executive decision framing, macro-micro and investment intelligence, intelligent advisory, W5H1 solution translation, and regulatory alignment. Before a live Investment Committee (IC) vote, portfolio covenant review, or IT/vendor commissioning meeting, however, an advisor rarely has an hour to re-read full chapters.
 
-This **Executive Pocket Playbook** distills the handbook's highest-leverage controls into **four plug-and-play field cards** designed for **2–4 minute pre-meeting execution**. Every card enforces the full Book OS epistemic taxonomy (`Fact`, `Assumption`, `Evidence`, `Inference`, `Interpretation`, `Judgment`, `Recommendation`, `Unknown`), the 3-tier governance model (`Tier 1` / `Tier 2` / `Tier 3`), and single-owner human accountability (`A`).
+This **Executive Pocket Playbook** distills the handbook's highest-leverage controls into **five plug-and-play field cards** designed for **2–4 minute pre-meeting execution**. Every card enforces the full Book OS epistemic taxonomy (`Fact`, `Assumption`, `Evidence`, `Inference`, `Interpretation`, `Judgment`, `Recommendation`, `Unknown`), the 3-tier governance model (`Tier 1` / `Tier 2` / `Tier 3`), and single-owner human accountability (`A`).
 
 ---
 
@@ -20,6 +20,7 @@ This **Executive Pocket Playbook** distills the handbook's highest-leverage cont
 | **Compress complex analysis into an executive-ready decision note** | [Pocket Card 2: 1-Page Executive Brief Template](/playbook/one-page-executive-brief) | 3–4 min | Ch. 2 (Epistemic Discipline), Ch. 3–5 (Core Investment), Ch. 6 (Decision Memos), Ch. 11 (Decision Records) |
 | **Run fast, safe LLM triage, citation checks, or premortems** | [Pocket Card 3: Anti-Hallucination Prompting Cheatsheet](/playbook/anti-hallucination-prompt-cheatsheet) | 2–3 min | Ch. 2 (Evidence Boundaries), Ch. 9 (RAG & Layer 2), Ch. 10 (Data Governance), Ch. 7 (Premortem) |
 | **Frame a decision, triage `Unknown`s via VoI, or run a Bayesian update** | [Pocket Card 4: Strategic Framing, VoI & Bayesian Calibration](/playbook/framing-voi-bayesian-card) | 2–3 min | Ch. 1 (Stage 0), Ch. 2 (VoI, Bayes, ACH), Ch. 4 (Reference Class), Ch. 6 (Strategy Table), Ch. 11 (Brier Calibration) |
+| **Scope an AI-IDSS need without coding, screen vendors, or gate handover** | [Pocket Card 5: W5H1 Solution Brief & Vendor Evaluation](/playbook/w5h1-solution-brief-card) | 2–4 min | Ch. 8 (W5H1 & 3-Tier Requirements), Ch. 9–10 (ENABLER Audits), Ch. 11 (Accountability), Ch. 12 (Rollout) |
 
 ---
 

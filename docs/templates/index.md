@@ -2,8 +2,9 @@
 
 Templates are reusable scaffolding, not mandatory prose shapes.
 
-Planned templates:
+Planned and active templates:
 
+- [W5H1 Solution Brief](/templates/w5h1-solution-brief) *(Executive AI-IDSS Commissioning Worksheet — Chapter 8)*
 - Book Intake
 - Book Foundation
 - Chapter Brief
