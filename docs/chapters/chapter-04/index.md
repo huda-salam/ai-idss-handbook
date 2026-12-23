@@ -7,7 +7,7 @@
 ## 1. Executive Snapshot
 
 - **Core Question:** How does an investment organization source, screen, underwrite, and structure deals—and how should AI-IDSS support each pre-investment stage without corrupting valuation discipline?
-- **Core Mechanism:** Pre-investment is a progressive **uncertainty-reduction funnel**. Early stages (*sourcing and screening*) optimize **recall** across a wide deal universe; late stages (*due diligence, underwriting, and structuring*) optimize **downside precision** and capital preservation. An AI-IDSS accelerates document triage and cross-source contradiction hunting (Layer 1–2 RAG), while **valuation math remains strictly deterministic** (Layer 2) and **capital commitment remains human-owned** at the Investment Committee (IC) gate (Ch. 11).
+- **Core Mechanism:** Pre-investment is a progressive **uncertainty-reduction funnel**. Early stages (*sourcing and screening*) optimize **recall** across a wide deal universe; late stages (*due diligence, underwriting, and structuring*) optimize **downside precision** and capital preservation. Using the 3-Layer Executive Mental Model (Ch. 1; detailed in ENABLER Ch. 9–10), an AI-IDSS accelerates document triage and cross-source contradiction hunting (Layer 1 governed feeds + Layer 2 cited retrieval), while **valuation math remains strictly deterministic** (Layer 2) and **capital commitment remains human-owned** at the Investment Committee (IC) gate (Ch. 11).
 - **Executive Takeaway:** Never let an AI-IDSS blur *screening scores* with *underwriting approval*. Advisors must audit four evergreen pillars before any IC vote: (1) **cash conversion & working-capital integrity** (adjusted EBITDA vs. real free cash flow), (2) **terminal-value reinvestment discipline** ($\text{RR} = g / \text{ROIC}$), (3) **return triangulation** (Gross vs. Net IRR, MOIC/TVPI, and DPI, adjusted for subscription lines), and (4) **downside coverage floor** (DSCR under rate and FX stress).
 
 ::: tip Evidence Boundary
@@ -193,7 +193,8 @@ Before any AI-assisted deal pack reaches the Investment Committee, run this 6-st
 - **Local Collateral & Insolvency Enforceability (`Unknown`):** Recovery outcomes vary dramatically across Asian jurisdictions. *How to know it:* require local-counsel enforceability opinions before relying on collateral value in downside models.
 
 ### Cross-References
-- **Upstream Foundations:** [Chapter 2 — Epistemic Discipline](/chapters/chapter-02/) | [Chapter 9 — Anatomy of an AI-IDSS](/chapters/chapter-09/) | [Chapter 10 — Data Governance & Security](/chapters/chapter-10/) | [Chapter 3 — Country Macro, Sector Micro & IDSS](/chapters/chapter-03/)
-- **Evidence Log:** [Chapter 6 Evidence Review](/research/chapter-06-evidence)
+- **Previous Chapter:** [Chapter 3 — Country Macroeconomics, Sector Microeconomics & AI-IDSS Signal Transmission](/chapters/chapter-03/)
 - **Next in Learning Path:** [Chapter 5 — Portfolio Management, Value Creation, Restructuring & Exit (Post-Investment)](/chapters/chapter-05/)
+- **Upstream & Enabler References:** [Chapter 2 — Epistemic Discipline](/chapters/chapter-02/) | [Chapter 9 — Anatomy of an AI-IDSS](/chapters/chapter-09/) | [Chapter 10 — Data Governance & Security](/chapters/chapter-10/)
+- **Evidence Log:** [Chapter 6 Evidence Review](/research/chapter-06-evidence)
 - **Downstream Application:** [Chapter 6 — Decision Memos & Early Warning Systems](/chapters/chapter-06/) | [Chapter 11 — HITL & Decision Accountability](/chapters/chapter-11/) | [Chapter 7 — Red-Teaming, Failure Modes & Cognitive Bias](/chapters/chapter-07/)

@@ -32,7 +32,7 @@ Regardless of market cycle, foundation-model generation, or Asian jurisdiction, 
 Michael Watkins's *The First 90 Days* (`E-CH11-03`) demonstrates that executive transitions fail when leaders impose a uniform playbook without diagnosing institutional reality. Before proposing a single AI workflow, the advisor classifies the regional office using Watkins's **STARS** lens:
 
 - **Start-up:** No existing AI-IDSS, fragmented data rooms, informal IC memos. *Priority:* Build foundational data hygiene (Ch. 10) and one narrow Tier 2 workflow before touching Tier 3 capital decisions.
-- **Turnaround:** A prior vendor AI tool failed, hallucinated in front of the Regional Director, or triggered a compliance freeze. *Priority:* Audit failure root causes, lock down RBAC and epistemic labeling (Ch. 2, 4), and rebuild trust through verifiable provenance.
+- **Turnaround:** A prior vendor AI tool failed, hallucinated in front of the Regional Director, or triggered a compliance freeze. *Priority:* Audit failure root causes, lock down RBAC and epistemic labeling (Ch. 2, Ch. 10), and rebuild trust through verifiable provenance.
 - **Realignment:** Existing BI dashboards and analysts work well, but regional cross-border risks (macro/FX/regulatory) are surfacing too late. *Priority:* Wire an Early Warning System (Ch. 6) into existing portfolio reviews rather than replacing core underwriting tools.
 - **Sustaining Success / Accelerated Growth:** Mature data warehouse and disciplined IC already exist. *Priority:* Compress the Days 1–30 audit and focus on scaling red-team premortems (Ch. 7) and multi-market coverage across Asia.
 
@@ -40,23 +40,23 @@ Michael Watkins's *The First 90 Days* (`E-CH11-03`) demonstrates that executive 
 
 ```mermaid
 flowchart LR
-    P1["Phase 1: Days 1–30<br/>Audit, Baseline & Alignment"] --> G1{"Gate 1:<br/>Sponsor Sign-Off<br/>& Baseline Locked?"}
+    P1["Phase 1: Days 1–30<br/>Audit, Baseline, W5H1 Brief & OD-01–07"] --> G1{"Gate 1:<br/>W5H1 Signed, OD-01–07 Closed<br/>& Baseline Locked?"}
     G1 -- "Yes" --> P2["Phase 2: Days 31–60<br/>Narrow High-Signal Pilot"]
-    G1 -- "No" --> R1["Remediate Data/RBAC<br/>or Narrow Scope"]
+    G1 -- "No" --> R1["Remediate Data/Legal/RBAC<br/>or Narrow Scope"]
     P2 --> G2{"Gate 2 (Day 60):<br/>Scale, Iterate,<br/>or Kill?"}
     G2 -- "Clears KPIs" --> P3["Phase 3: Days 61–90<br/>Live IC Cadence & Living Governance"]
     G2 -- "Fails KPIs" --> K1["Retire Pilot Cleanly<br/>& Log Post-Mortem"]
 ```
 
-#### Phase 1 (Days 1–30): Audit, Baseline & Sponsor Alignment
-1. **Negotiate the Mandate (Ch. 1):** Align explicitly with the Regional Director on what the AI-IDSS will *and will not* decide (Decision Rights RACI from Ch. 11).
-2. **Inventory Data & Regulatory Boundaries (Ch. 10):** Map which data sources are confidential, cross-border restricted (e.g., Indonesia UU PDP, Singapore PDPA, China PIPL/CAC), or stale.
+#### Phase 1 (Days 1–30): Audit, Baseline, W5H1 Brief & Pre-Pilot Sign-Off
+1. **Negotiate the Mandate (Ch. 1 & Ch. 11):** Align explicitly with the Investment Director (`A` for commercial/capital/portfolio-intervention decisions) and Legal/Compliance (`A` for privacy, external-AI permission & NDA purge) on gate-separated Decision Rights RACI (Ch. 8 & Ch. 11).
+2. **Inventory Data & Regulatory Boundaries (Ch. 10):** Map which data sources are confidential, cross-border restricted (e.g., Indonesia UU PDP, Singapore PDPA, South Korea AI Basic Act, China PIPL/CAC), or stale.
 3. **Lock the Pre-Deployment Baseline (`E-CH11-02`):** Following Kaplan & Norton's baseline-before-target rule, measure 30 days of *current* IC operations before introducing AI: average memo turnaround time, IC rework/clarification cycles, EWS false-alarm rate, and completeness of risk documentation. Without a baseline, post-launch ROI claims are unfalsifiable.
-4. **Select One Narrow High-Signal Pilot:** Choose a medium-frequency, bounded-risk (Tier 2) workflow — such as automated covenant-headroom extraction for monthly portfolio monitoring (Ch. 5) or structured country-macro stress briefs (Ch. 3) — rather than an irreversible Tier 3 deal-approval engine.
+4. **Select One Narrow High-Signal Pilot & Sign the W5H1 Solution Brief (Ch. 8):** Choose a medium-frequency, bounded-risk (Tier 2) workflow — such as automated covenant-headroom extraction for monthly portfolio monitoring (Ch. 5) or structured country-macro stress briefs (Ch. 3) — rather than an irreversible Tier 3 deal-approval engine. Before engaging IT or vendors, author and sign a technology-neutral **W5H1 Solution Brief** ([Ch. 8](/chapters/chapter-08/), [W5H1 Template](/templates/w5h1-solution-brief), [Pocket Card 5](/playbook/w5h1-solution-brief-card)) and formally close firm-specific **Open Decisions (`OD-01`–`OD-07`)** (Delegated Authority Matrix mapping, IPS hard rules, External-AI Permission Policy, freshness limits, numeric rounding tolerances, legally cleared replay cases, and NDA purge standards per [`references/technical-reference-index.md`](/references/technical-reference-index)).
 
 #### Phase 2 (Days 31–60): Narrow High-Signal Pilot & Guardrails
 1. **Deploy Inside the Real Workflow (Not a Toy Sandbox):** Run the pilot on live deals or portfolio companies in *shadow-then-assisted* mode alongside existing analysts for 3–5 full committee cycles.
-2. **Enforce Epistemic & HITL Discipline from Day 1 (Ch. 2, 8, 9):** Require every AI-assisted brief to separate `[Fact]`, `[Assumption]`, `[Inference]`, and `[Unknown]`, link primary citations, and attach a lightweight Decision Record.
+2. **Enforce Epistemic & HITL Discipline from Day 1 (Ch. 2, Ch. 6, Ch. 11):** Require every AI-assisted brief to separate `[Fact]`, `[Assumption]`, `[Inference]`, and `[Unknown]`, link primary citations, and attach a lightweight Decision Record.
 3. **Run One Red-Team Premortem (Ch. 7):** Before presenting pilot outputs to the full IC, subject the workflow to a 20-minute red-team stress test to expose hallucination, data-freshness, or prompt-injection flaws.
 4. **Enforce the Day-60 Scale-or-Kill Gate:** Evaluate the pilot strictly against pre-agreed exit criteria:
    - **Promote to Phase 3** if provenance accuracy, analyst time-to-verified-brief, and IC utility clear target thresholds with zero unmitigated security/compliance breaches.
@@ -115,9 +115,9 @@ An AI-IDSS handbook written once and shelved becomes dangerous within two quarte
 Do **not** wait for the quarterly review when any of the following four events occurs:
 
 1. **Model or Concept Drift Trigger (Ch. 7):** Out-of-sample error breaches tolerance, or a foundation-model provider deprecates/updates a model checkpoint. *Action:* Freeze automated scoring, run regression benchmarks, and update prompt/model cards.
-2. **Macro or Sector Regime Shift Trigger (Ch. 3, 10):** Central-bank policy shock, sovereign rating action, currency crisis, or sudden regulatory overhaul in a core Asian market. *Action:* Re-test portfolio stress assumptions and suspend historical correlation defaults.
-3. **Regulatory or Compliance Update Trigger (Ch. 10, 9):** New binding rule or supervisory circular from OJK, MAS, HKMA, or local data-protection authorities. *Action:* Map delta against current data-residency, audit-trail, and HITL controls within 15 business days.
-4. **Post-Mortem / Near-Miss Trigger (Ch. 11, 10):** A realized investment loss, missed covenant breach, or severe AI hallucination caught late in IC review. *Action:* Log a root-cause Decision Record amendment and update the relevant chapter checklist so the failure cannot recur.
+2. **Macro or Sector Regime Shift Trigger (Ch. 3, Ch. 7):** Central-bank policy shock, sovereign rating action, currency crisis, or sudden regulatory overhaul in a core Asian market. *Action:* Re-test portfolio stress assumptions and suspend historical correlation defaults.
+3. **Regulatory or Compliance Update Trigger (Ch. 10, Ch. 11):** New binding rule or supervisory circular from OJK, MAS, HKMA, or local data-protection authorities. *Action:* Map delta against current data-residency, audit-trail, and HITL controls within 15 business days.
+4. **Post-Mortem / Near-Miss Trigger (Ch. 11, Ch. 7):** A realized investment loss, missed covenant breach, or severe AI hallucination caught late in IC review. *Action:* Log a root-cause Decision Record amendment and update the relevant chapter checklist so the failure cannot recur.
 
 ---
 
@@ -154,11 +154,11 @@ Do **not** wait for the quarterly review when any of the following four events o
 - [ ] Sign off on the **Decision Rights RACI** and Tier 1/2/3 materiality boundaries with the Regional Director (Ch. 11).
 - [ ] Complete **Data Classification & Cross-Border Regulatory Audit** (Ch. 10: UU PDP, PDPA, MAS, OJK, HKMA).
 - [ ] Lock the **30-Day Pre-Deployment Baseline** (IC rework rate, EWS false-alarm rate, time-to-verified-brief).
-- [ ] Select **one narrow Tier 2 pilot** and pre-publish its **Day-60 Scale-or-Kill Criteria**.
+- [ ] Select **one narrow Tier 2 pilot**, sign its **W5H1 Solution Brief** ([Ch. 8](/chapters/chapter-08/) / [Template](/templates/w5h1-solution-brief)), formally close firm-specific **Open Decisions (`OD-01`–`OD-07`)**, and pre-publish its **Day-60 Scale-or-Kill Criteria**.
 
 ### Phase 2: Days 31–60 (Narrow High-Signal Pilot & Guardrails)
 - [ ] Run the pilot on live committee inputs for **3–5 full decision cycles**.
-- [ ] Enforce mandatory **Epistemic Tagging** (`Fact / Assumption / Inference / Unknown`) and primary citations (Ch. 2, 8).
+- [ ] Enforce mandatory **Epistemic Tagging** (`Fact / Assumption / Inference / Unknown`) and primary citations (Ch. 2, Ch. 6).
 - [ ] Attach a **Decision Record** to every pilot output (Ch. 11).
 - [ ] Conduct at least one **20-Minute Red-Team Premortem** before full IC presentation (Ch. 7).
 - [ ] Execute the **Day-60 Gate**: Promote, Iterate (once), or Kill cleanly.
@@ -179,6 +179,8 @@ Do **not** wait for the quarterly review when any of the following four events o
 - **Long-Horizon Attribution to Realized Fund IRR / MOIC (`Unknown`):** Because private-market and infrastructure investments take 3–7 years to realize, attributing realized IRR directly to AI-IDSS in Year 1 is epistemically invalid. *How to know it:* evaluate Year 1 on validated leading decision-quality indicators (rework, provenance, early-warning lead time) while logging Decision Records for multi-year attribution.
 
 ### Cross-References
-- **Full Handbook Integration:** [Ch. 1 — Mandate](/chapters/chapter-01/) | [Ch. 2 — Epistemic Discipline](/chapters/chapter-02/) | [Ch. 10 — Data & Security](/chapters/chapter-10/) | [Ch. 3 — Macro-Micro Signals](/chapters/chapter-03/) | [Ch. 6 — Memos & EWS](/chapters/chapter-06/) | [Ch. 11 — HITL & Accountability](/chapters/chapter-11/) | [Ch. 7 — Red-Teaming & Bias](/chapters/chapter-07/)
+- **Previous Chapter:** [Chapter 11 — Human-in-the-Loop & Decision Accountability](/chapters/chapter-11/)
+- **Full Handbook Integration:** [Ch. 1 — Mandate](/chapters/chapter-01/) | [Ch. 2 — Epistemic Discipline](/chapters/chapter-02/) | [Ch. 3 — Macro-Micro Signals](/chapters/chapter-03/) | [Ch. 6 — Memos & EWS](/chapters/chapter-06/) | [Ch. 7 — Red-Teaming & Bias](/chapters/chapter-07/) | [Ch. 8 — W5H1 Solution Briefs](/chapters/chapter-08/) | [Ch. 10 — Data & Security](/chapters/chapter-10/) | [Ch. 11 — HITL & Accountability](/chapters/chapter-11/)
+- **Supporting Technical Handover:** [Technical Reference & IT-Vendor Handover Index](/references/technical-reference-index)
 - **Evidence Log:** [Chapter 11 Evidence Review](/research/chapter-11-evidence)
-- **Release & Governance Record:** [Release v1.0 — Complete Handbook](/releases/release-v1.0)
+- **Architecture & Release Record:** [ADR 0004 — 12-Chapter Architecture](/decisions/0004-executive-first-12-chapter-architecture) | [Release v2.0](/releases/release-v2.0)

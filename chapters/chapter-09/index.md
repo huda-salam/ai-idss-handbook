@@ -183,7 +183,7 @@ Use these ten questions in every engineering design review or vendor demo:
 - **Explicit Unknowns & How to Know Them:**
   - *Best commercial LLM, embedding model, or vector database for your specific Asian deal corpus:* **Unknown / Dynamic** (shifts every 3–6 months). **How your office can know it:** maintain a 30-question anonymized golden evaluation suite of real regional deal documents (including tables, bilingual footnotes, and multi-version contracts) and benchmark candidate stacks quarterly on recall, groundedness, math exactness, and latency.
 - **Cross-references:**
-  - **Previous Chapter:** [Chapter 2 — Epistemic Discipline & Evidence Boundaries](/chapters/chapter-02/)
-  - **Next in Learning Path:** [Chapter 10 — Data Governance, Signal Quality & Security](/chapters/chapter-10/)
+  - **Previous Chapter:** [Chapter 8 — Translating Advisory Needs into Solution Briefs (The W5H1 Framework)](/chapters/chapter-08/)
+  - **Next in Learning Path:** [Chapter 10 — Data Governance, Signal Quality & Security *(ENABLER)*](/chapters/chapter-10/)
   - **Downstream Controls:** [Chapter 11 — Human-in-the-Loop & Decision Accountability](/chapters/chapter-11/) | [Chapter 7 — Red-Teaming, Failure Modes & Cognitive Bias](/chapters/chapter-07/)
   - **Primary Evidence Log:** [Chapter 3 Evidence Review](/research/chapter-03-evidence)

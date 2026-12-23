@@ -59,19 +59,20 @@ flowchart LR
 
 ---
 
-## 4. Decision Rights Matrix (RACI for AI-IDSS)
+## 4. Decision Rights Matrix (Gate-Separated RACI for AI-IDSS)
 
-Per **SR 11-7** (`E-CH09-03`) and Asian supervisory frameworks (MAS FEAT, Indonesia OJK 2025, HKMA ART, Japan METI/FSA), senior management and the board retain **non-transferable accountability** for model-supported decisions.
+Per **SR 11-7** (`E-CH09-03`), **Chapter 8** (W5H1 Commissioning), and Asian supervisory frameworks (MAS FEAT, Indonesia OJK 2025, HKMA ART, Japan METI/FSA), senior management and the board retain **non-transferable accountability** for model-supported decisions. Consistent with Chapter 8, this matrix enforces **strictly one human Accountable (`A`) per specific decision or governance gate**—limiting the **Investment Director / IC Chair's `A`** to commercial, capital, and portfolio-intervention decisions, preserving **separate Legal/Compliance `A`** for privacy, external-AI permission, and NDA purge gates, and keeping the **Strategy & Intelligence Advisor strictly `R`** (Responsible for drafting, challenge coordination, and audit stewardship):
 
-| Workflow Stage | Regional Director / IC | Strategy & Intelligence Advisor | Deal / Portfolio Lead | Data / AI Engineering | Risk / Legal / Compliance | AI-IDSS System |
+| Decision / Governance Gate | Investment Director / IC Chair | Strategy & Intelligence Advisor | Deal / Portfolio Lead | Data / AI Engineering | Risk / Legal / Compliance | AI-IDSS System |
 |---|---|---|---|---|---|---|
-| **Data Lineage, ACLs & Model Integrity (Ch. 9–10)** | `I` | `C` | `I` | `R` | `A` *(Policy/Audit)* | *Tool Only* |
-| **Macro/Micro & Underwriting Analysis (Ch. 3–5)** | `I` | `C` *(Challenge)* | `R` / `A` *(Analysis)* | `C` *(Layer 2 Code)* | `C` | *Tool Only* |
-| **Decision Memo & EWS Packaging (Ch. 6)** | `I` | `R` / `A` *(Epistemic Gate)* | `C` | `I` | `C` | *Drafting Aid Only* |
-| **Capital Commitment / Restructuring / Override** | **`A` / `R` *(Final Owner)*** | `C` *(Logs Record)* | `R` *(Execution)* | `I` | `C` *(Sign-off/Veto on Compliance)* | **Never `R` or `A`** |
-| **Quarterly Override-KRI & Model Review** | `I` | `R` | `C` | `C` | `A` *(Independent Validation)* | *Telemetry Only* |
+| **Privacy, External-AI Permission, NDA Purge & ACL Policy Gate (Ch. 8 & 10)** | `I` | `C` | `I` | `R` *(Tech Controls)* | **`A` *(Legal / Compliance)*** | *Tool Only* |
+| **W5H1 Solution Brief & Pilot Go/Kill Commercial Gate (Ch. 8 & 12)** | **`A` *(Commercial / Adoption)*** | `R` *(Author & Audit)* | `C` | `C` *(Feasibility)* | `C` *(Risk)* | *Tool Only* |
+| **Macro/Micro & Underwriting Analysis Execution (Ch. 3–5)** | `I` | `C` *(Challenge)* | `R` *(Execution)* | `C` *(Layer 2 Code)* | `A` *(Independent Risk Validation)* | *Tool Only* |
+| **Decision Memo & EWS Epistemic Packaging (Ch. 6)** | `I` | `R` *(Epistemic Gate & Synthesis)* | `C` | `I` | `A` *(Policy / Challenge Compliance)* | *Drafting Aid Only* |
+| **Commercial, Capital & Portfolio-Intervention Decision / Override** | **`A` *(Final Capital Owner)*** | `R` *(Logs Decision Record)* | `R` *(Execution)* | `I` | `C` *(Compliance Sign-Off)* | **Never `R` or `A`** |
+| **Quarterly Override-KRI & Model Re-Validation Gate** | `I` | `R` | `C` | `C` | **`A` *(Independent Risk Validation)*** | *Telemetry Only* |
 
-> **Legend:** `R` = Responsible (does the work), `A` = Accountable (single final human owner), `C` = Consulted (mandatory input/challenge), `I` = Informed.
+> **Legend:** `A` = Accountable (**strictly one named human owner per specific gate**; never AI or a vendor), `R` = Responsible (does the work), `C` = Consulted (mandatory input/challenge), `I` = Informed.
 
 **Third-Party & Vendor Accountability Rule (`E-CH09-03`):** Buying a third-party LLM, data feed, or valuation platform does **not** transfer model risk or fiduciary accountability to the vendor. Every vendor-supplied AI component remains subject to internal inventorying, independent validation, and named human `A` ownership.
 
@@ -155,8 +156,8 @@ Senior executives sometimes resist formal Decision Records: *"If every time I us
 - **Binding Local Fiduciary & Statutory Liability (`Unknown`):** Legal accountability rules differ across Indonesia, Singapore, Hong Kong, Japan, South Korea, and China. *How to know it:* obtain formal General Counsel sign-off on your RACI and Decision Record retention policy.
 
 ### Cross-References
-- **Upstream Foundations:** [Chapter 1 — The Advisor Mandate](/chapters/chapter-01/) | [Chapter 10 — Data Governance & Security](/chapters/chapter-10/) | [Chapter 6 — Decision Memos & Early Warning Systems](/chapters/chapter-06/)
+- **Previous Chapter:** [Chapter 10 — Data Governance, Signal Quality & Security *(ENABLER)*](/chapters/chapter-10/)
+- **Next in Learning Path:** [Chapter 12 — The 90-Day Roadmap, Evaluation & Maintenance](/chapters/chapter-12/)
+- **Upstream Foundations:** [Chapter 1 — The Advisor Mandate](/chapters/chapter-01/) | [Chapter 6 — Decision Memos & Early Warning Systems](/chapters/chapter-06/) | [Chapter 7 — Red-Teaming, Failure Modes & Cognitive Bias](/chapters/chapter-07/) | [Chapter 8 — W5H1 Solution Translation](/chapters/chapter-08/)
 - **Regulatory Context:** [Asia & International AI Governance Landscape](/research/regulatory-and-standards-landscape)
 - **Evidence Log:** [Chapter 9 Evidence Review](/research/chapter-09-evidence)
-- **Next in Learning Path:** [Chapter 7 — Red-Teaming, Failure Modes & Cognitive Bias](/chapters/chapter-07/)
-- **Downstream Application:** [Chapter 12 — The 90-Day Roadmap, Evaluation & Maintenance](/chapters/chapter-12/)

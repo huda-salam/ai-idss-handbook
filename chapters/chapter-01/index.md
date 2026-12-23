@@ -70,6 +70,13 @@ Extending Simon's (1960) classic *Intelligence → Design → Choice* model to i
 4. **Executive Decision & HITL Gate (Human-owned):** The Regional Director or Investment Committee approves, modifies, defers, or rejects the option. *Advisor check:* Does the workflow enforce dedicated review time rather than rubber-stamping? *(Canonical home: Chapter 11.)*
 5. **Decision Record & Feedback Loop (Institutional memory):** Logs the decision, assumptions, probability bands, counterevidence, and any override rationale so future outcomes calibrate both the system and leadership judgment. *(Canonical homes: Chapters 11 & 12.)*
 
+::: tip 3-Layer Executive Mental Model (Quick Reference for Parts II–III)
+Throughout Parts II and III (Chapters 3–7), this handbook refers to three conceptual layers of an AI-IDSS so you can separate *data*, *math*, and *human judgment* without needing technical jargon:
+- **Layer 1 — Governed Data & Evidence Feeds:** Verified market, macro, portfolio, and deal-room sources with freshness timestamps and access controls *(conceptual ENABLER details in Ch. 10)*.
+- **Layer 2 — Deterministic Models & Grounded Synthesis:** Audited financial/stress calculations (never guessed by an LLM) paired with citation-linked document retrieval *(conceptual ENABLER details in Ch. 9)*.
+- **Layer 3 — Intelligent Advisory & Human Gates:** Executive Decision Memos, Early Warning alerts, and mandatory human approval (`A`) & Decision Records *(Ch. 6, Ch. 7, Ch. 11)*.
+:::
+
 ### Stage 0 Artifact: The 1-Page Decision Framing Charter
 Before launching a Tier 2 or Tier 3 diligence or strategic review, lock six fields with the Investment Director in under 15 minutes:
 1. **Exact Strategic Question & Trigger:** What choice must be made, why now, and what is explicitly *out of scope*?
@@ -161,7 +168,7 @@ If any answer is *"we will figure that out after the pilot,"* pause the build un
 
 - **What this chapter establishes:**
   - The canonical taxonomy (BI vs. Predictive Analytics vs. GenAI vs. AI-IDSS) anchored in Gorry & Scott Morton (1971) / Simon (1960).
-  - The five-stage Investment Decision Lifecycle and the advisor's mandate as an *epistemic bridge*.
+  - The six-stage Investment Decision Lifecycle (Stages 0–5) and the advisor's mandate as an *epistemic bridge*.
   - Verified empirical basis for automation bias/complacency in traditional decision aids (Parasuraman & Manzey, 2010) and NIST's generative AI risk framing (NIST AI 100-1, 2023; NIST AI 600-1, 2024).
   - Verified convergence of international and Asian AI governance frameworks as of December 2026.
 - **Evidence boundary on human-factors transfer:** Parasuraman & Manzey (2010) studied primarily aviation, process control, and medical automation with high reliability. Extending those findings to probabilistic LLMs in investment committees is a **well-grounded inference**, not an identical controlled experiment.

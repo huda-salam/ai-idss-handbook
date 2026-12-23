@@ -7,7 +7,7 @@
 ## 1. Executive Snapshot
 
 - **Core Question:** How can we systematically break an AI-assisted recommendation before markets or operational reality do it for us?
-- **Core Mechanism:** AI-IDSS failures rarely announce themselves with an error screen; they fail **silently and fluently** through six technical failure modes (*Data Drift, Model/Concept Drift, Structural Regime Shift, Hallucination, Silent Staleness, and Indirect Prompt Injection*) compounded by human cognitive traps (*Automation Bias, Algorithm Aversion, Anchoring, and Redundant-Signal Overconfidence*). **Structured Red-Teaming** inverts normal advocacy by using **Prospective Hindsight (Premortems)** (`E-CH10-02`) to hunt for hidden break-points before capital is committed.
+- **Core Mechanism:** Across all three layers of the 3-Layer Executive Mental Model (Ch. 1; technical enablers detailed in Ch. 9–10), AI-IDSS failures rarely announce themselves with an error screen; they fail **silently and fluently** through six technical failure modes (*Data Drift, Model/Concept Drift, Structural Regime Shift, Hallucination, Silent Staleness, and Indirect Prompt Injection*) compounded by human cognitive traps (*Automation Bias, Algorithm Aversion, Anchoring, and Redundant-Signal Overconfidence*). **Structured Red-Teaming** inverts normal advocacy by using **Prospective Hindsight (Premortems)** (`E-CH10-02`) to hunt for hidden break-points before capital is committed.
 - **Executive Takeaway:** Never treat a clean historical backtest as proof of future resilience. Before any Tier 3 capital commitment (Ch. 11), run a structured **Red-Team & Premortem Protocol**—starting from the assumption that the investment has *already failed*—to surface the exact macro, micro, data, or governance crack that breaks the thesis.
 
 ::: tip Evidence Boundary
@@ -144,6 +144,8 @@ Growth-oriented partners sometimes argue: *"If you always imagine failure first,
 - **Timing of Novel Geopolitical or Regulatory Shocks (`Unknown`):** Unprecedented shocks cannot be predicted from historical data. *How to know it:* test *portfolio survivability* and liquidity buffers rather than chasing point probabilities.
 
 ### Cross-References
-- **Upstream Foundations:** [Chapter 1 — Automation Bias](/chapters/chapter-01/) | [Chapter 2 — Epistemic Discipline](/chapters/chapter-02/) | [Chapter 3 — Macro-Micro Shocks](/chapters/chapter-03/) | [Chapter 11 — HITL & Decision Accountability](/chapters/chapter-11/)
+- **Previous Chapter:** [Chapter 6 — Decision Memos & Early Warning Systems](/chapters/chapter-06/)
+- **Next in Learning Path:** [Chapter 8 — Translating Advisory Needs into Solution Briefs (The W5H1 Framework)](/chapters/chapter-08/)
+- **Upstream Foundations:** [Chapter 1 — Automation Bias](/chapters/chapter-01/) | [Chapter 2 — Epistemic Discipline](/chapters/chapter-02/) | [Chapter 3 — Macro-Micro Shocks](/chapters/chapter-03/)
 - **Evidence Log:** [Chapter 10 Evidence Review](/research/chapter-10-evidence)
-- **Next in Learning Path (Final Chapter):** [Chapter 12 — The 90-Day Roadmap, Evaluation & Maintenance](/chapters/chapter-12/)
+- **Downstream Governance & Rollout:** [Chapter 11 — HITL & Decision Accountability](/chapters/chapter-11/) | [Chapter 12 — The 90-Day Roadmap, Evaluation & Maintenance](/chapters/chapter-12/)

@@ -7,7 +7,7 @@
 ## 1. Executive Snapshot
 
 - **Core Question:** How does an investment organization manage portfolio risk, create operational value, handle distress, and execute exits—and how does AI-IDSS power post-investment monitoring?
-- **Core Mechanism:** Closing a deal (Ch. 4) does not lock in returns; it merely starts the clock. Post-investment management anchors live operating telemetry (Layer 1) directly against the **original underwriting thesis** and **macro baseline** (Ch. 3), runs deterministic covenant-headroom, solvency, and cross-portfolio correlation stress tests (Layer 2), and triggers timely human intervention—whether **value-creation acceleration**, **out-of-court restructuring**, or **exit execution**—long before quarterly audited statements confirm trouble.
+- **Core Mechanism:** Closing a deal (Ch. 4) does not lock in returns; it merely starts the clock. Following the 3-Layer Executive Mental Model (Ch. 1; detailed in ENABLER Ch. 9–10), post-investment management anchors live operating telemetry (Layer 1 governed feeds) directly against the **original underwriting thesis** and **macro baseline** (Ch. 3), runs deterministic covenant-headroom, solvency, and cross-portfolio correlation stress tests (Layer 2), and triggers timely human intervention (Layer 3)—whether **value-creation acceleration**, **out-of-court restructuring**, or **exit execution**—long before quarterly audited statements confirm trouble.
 - **Executive Takeaway:** Relying on lagged quarterly PDF board packs and monitoring each company in isolation guarantees late intervention. Advisors must enforce three evergreen post-investment rules: (1) track **operational cash & working-capital telemetry** monthly/weekly rather than waiting for quarterly accounting closes, (2) measure **portfolio-wide downside correlation** across shared FX, rate, and sector shocks, and (3) require **explicit thesis-invalidation and turnaround gates** to prevent zombie assets from draining capital.
 
 ::: tip Evidence Boundary
@@ -167,7 +167,8 @@ Operating partners sometimes argue: *"Constant AI telemetry and automated varian
 - **Portfolio ERP & Reporting Reliability (`Unknown`):** Unlisted Asian firms vary widely in financial-control maturity. *How to know it:* mandate standardized monthly cash/working-capital covenants in the investment agreement (Ch. 4) and reconcile against bank statements quarterly.
 
 ### Cross-References
-- **Upstream Foundations:** [Chapter 10 — Data Governance & Security](/chapters/chapter-10/) | [Chapter 3 — Country Macro, Sector Micro & IDSS](/chapters/chapter-03/) | [Chapter 4 — Investment Economics, Deal Sourcing & Underwriting](/chapters/chapter-04/)
-- **Evidence Log:** [Chapter 7 Evidence Review](/research/chapter-07-evidence)
+- **Previous Chapter:** [Chapter 4 — Investment Economics, Deal Sourcing & Underwriting (Pre-Investment)](/chapters/chapter-04/)
 - **Next in Learning Path:** [Chapter 6 — Decision Memos & Early Warning Systems](/chapters/chapter-06/)
-- **Downstream Application:** [Chapter 11 — HITL & Decision Accountability](/chapters/chapter-11/) | [Chapter 7 — Red-Teaming, Failure Modes & Cognitive Bias](/chapters/chapter-07/) | [Chapter 12 — The 90-Day Roadmap, Evaluation & Maintenance](/chapters/chapter-12/)
+- **Upstream & Enabler References:** [Chapter 3 — Country Macro, Sector Micro & IDSS](/chapters/chapter-03/) | [Chapter 9 — Anatomy of an AI-IDSS](/chapters/chapter-09/) | [Chapter 10 — Data Governance & Security](/chapters/chapter-10/)
+- **Evidence Log:** [Chapter 7 Evidence Review](/research/chapter-07-evidence)
+- **Downstream Application:** [Chapter 7 — Red-Teaming, Failure Modes & Cognitive Bias](/chapters/chapter-07/) | [Chapter 11 — HITL & Decision Accountability](/chapters/chapter-11/) | [Chapter 12 — The 90-Day Roadmap, Evaluation & Maintenance](/chapters/chapter-12/)

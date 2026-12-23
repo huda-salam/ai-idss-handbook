@@ -204,6 +204,6 @@ Before forwarding any AI-assisted brief to the Regional Director, run this check
   - *Exact error-reduction rate from epistemic tagging inside Asian investment committees:* **Unknown** in open peer-reviewed literature. **How your office can know it:** audit Decision Records across 4–6 quarters comparing post-mortem surprise rates and covenant/forecast misses on epistemically audited briefs versus legacy untagged decks (Chapter 12).
 - **Cross-references:**
   - **Previous Chapter:** [Chapter 1 — The Advisor Mandate & Investment Decision Architecture](/chapters/chapter-01/)
-  - **Next in Learning Path:** [Chapter 9 — Anatomy of an AI-IDSS](/chapters/chapter-09/)
-  - **Downstream Application:** [Chapter 3 — Country Macroeconomics, Sector Microeconomics & AI-IDSS Signal Transmission](/chapters/chapter-03/) | [Chapter 6 — Decision Memos & Early Warning Systems](/chapters/chapter-06/) | [Chapter 7 — Red-Teaming, Failure Modes & Cognitive Bias](/chapters/chapter-07/)
+  - **Next in Learning Path:** [Chapter 3 — Country Macroeconomics, Sector Microeconomics & AI-IDSS Signal Transmission](/chapters/chapter-03/)
+  - **Downstream Application:** [Chapter 6 — Decision Memos & Early Warning Systems](/chapters/chapter-06/) | [Chapter 7 — Red-Teaming, Failure Modes & Cognitive Bias](/chapters/chapter-07/) | [Chapter 9 — Anatomy of an AI-IDSS](/chapters/chapter-09/)
   - **Primary Evidence Log:** [Chapter 2 Evidence Review](/research/chapter-02-evidence)

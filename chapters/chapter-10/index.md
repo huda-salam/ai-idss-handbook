@@ -155,7 +155,7 @@ Require engineering and data owners to sign off on all eight items before approv
 - **Explicit Unknowns & How to Know Them:**
   - *Whether dense vector embeddings legally constitute personal data under every Asian privacy regulator's enforcement practice:* **Unknown / Evolving**. **How your office should handle it:** treat embeddings generated from Tier 4 PII as PII (encrypt, enforce ACLs, honor deletion requests) and review quarterly with regional legal counsel.
 - **Cross-references:**
-  - **Previous Chapter:** [Chapter 9 — Anatomy of an AI-IDSS](/chapters/chapter-09/)
-  - **Next in Learning Path:** [Chapter 3 — Country Macroeconomics, Sector Microeconomics & AI-IDSS Signal Transmission](/chapters/chapter-03/)
-  - **Governance & Audit Logs:** [Chapter 11 — Human-in-the-Loop & Decision Accountability](/chapters/chapter-11/)
+  - **Previous Chapter:** [Chapter 9 — Anatomy of an AI-IDSS *(ENABLER)*](/chapters/chapter-09/)
+  - **Next in Learning Path:** [Chapter 11 — Human-in-the-Loop & Decision Accountability](/chapters/chapter-11/)
+  - **Related Economic Signal Feeds:** [Chapter 3 — Country Macroeconomics, Sector Microeconomics & AI-IDSS Signal Transmission](/chapters/chapter-03/)
   - **Primary Evidence Logs:** [Chapter 4 Evidence Review](/research/chapter-04-evidence) | [International & Asia AI Governance Landscape](/research/regulatory-and-standards-landscape)

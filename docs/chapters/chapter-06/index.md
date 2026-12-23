@@ -7,7 +7,7 @@
 ## 1. Executive Snapshot
 
 - **Core Question:** How do we package AI-IDSS signals and uncertainty into executive decision memos and early warning indicators that scan rapidly without triggering alert fatigue?
-- **Core Mechanism:** Executive intelligence operates in two distinct modes: **Pull Mode** (*Decision Memos* prepared ahead of committee reviews) and **Push Mode** (*Early Warning Systems [EWS]* that interrupt leadership when macro, micro, or portfolio thresholds breach). Both modes fail if they dump raw metrics without decision framing: memos must satisfy the **Six Elements of Decision Quality** (`E-CH08-01`), and EWS alerts must respect **human alarm-reliability limits** to prevent the **cry-wolf effect** (`E-CH08-02`).
+- **Core Mechanism:** Operating at **Layer 3** of the 3-Layer Executive Mental Model (Ch. 1; technical enablers detailed in Ch. 9–10), executive intelligence runs in two distinct modes: **Pull Mode** (*Decision Memos* prepared ahead of committee reviews) and **Push Mode** (*Early Warning Systems [EWS]* that interrupt leadership when macro, micro, or portfolio thresholds breach). Both modes fail if they dump raw metrics without decision framing: memos must satisfy the **Six Elements of Decision Quality** (`E-CH08-01`), and EWS alerts must respect **human alarm-reliability limits** to prevent the **cry-wolf effect** (`E-CH08-02`).
 - **Executive Takeaway:** Never send a 40-slide dashboard dump before an Investment Committee meeting, and never deploy an EWS alert that lacks a **named owner and pre-agreed action**. A 1–2 page Decision Memo with explicit alternatives, epistemic tags (Ch. 2), and *"What Would Change Our Mind"* triggers beats an exhaustive report every time.
 
 ::: tip Evidence Boundary
@@ -152,7 +152,8 @@ Analysts often push back: *"If I send a 1–2 page memo, our Regional Director w
 - **Internal Distribution Channel Fit (`Unknown`):** Optimal delivery (portal, encrypted email, chat) depends on firm InfoSec and MNPI rules (Ch. 10). *How to know it:* finalize the *Trigger → Owner → Action* contract first, then clear channels with InfoSec.
 
 ### Cross-References
-- **Upstream Foundations:** [Chapter 2 — Epistemic Discipline](/chapters/chapter-02/) | [Chapter 3 — Country Macro, Sector Micro & IDSS](/chapters/chapter-03/) | [Chapter 4 — Pre-Investment Underwriting](/chapters/chapter-04/) | [Chapter 5 — Post-Investment Portfolio & Exit](/chapters/chapter-05/)
+- **Previous Chapter:** [Chapter 5 — Portfolio Management, Value Creation, Restructuring & Exit (Post-Investment)](/chapters/chapter-05/)
+- **Next in Learning Path:** [Chapter 7 — Red-Teaming, Failure Modes & Cognitive Bias](/chapters/chapter-07/)
+- **Upstream Foundations:** [Chapter 2 — Epistemic Discipline](/chapters/chapter-02/) | [Chapter 3 — Country Macro, Sector Micro & IDSS](/chapters/chapter-03/) | [Chapter 4 — Pre-Investment Underwriting](/chapters/chapter-04/)
 - **Evidence Log:** [Chapter 8 Evidence Review](/research/chapter-08-evidence)
-- **Next in Learning Path:** [Chapter 11 — Human-in-the-Loop & Decision Accountability](/chapters/chapter-11/)
-- **Downstream Application:** [Chapter 7 — Red-Teaming, Failure Modes & Cognitive Bias](/chapters/chapter-07/) | [Chapter 12 — The 90-Day Roadmap, Evaluation & Maintenance](/chapters/chapter-12/)
+- **Downstream Application:** [Chapter 8 — Translating Advisory Needs into Solution Briefs (W5H1)](/chapters/chapter-08/) | [Chapter 11 — Human-in-the-Loop & Decision Accountability](/chapters/chapter-11/) | [Chapter 12 — The 90-Day Roadmap, Evaluation & Maintenance](/chapters/chapter-12/)

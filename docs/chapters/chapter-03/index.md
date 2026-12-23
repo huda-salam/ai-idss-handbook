@@ -18,7 +18,7 @@ Macro leading-indicator mechanics and noise-to-signal calibration are grounded i
 
 ## 2. Why Macro & Micro Economics Belong Inside AI-IDSS Architecture
 
-Parts I and II established *how to reason* (epistemic discipline) and *how the AI-IDSS stack works* (3-layer architecture and data governance). Yet an AI-IDSS with spotless RAG citations and strict access controls will still fail an Investment Committee if its underlying economic logic is naive.
+Part I established the advisor mandate, the **3-Layer Executive Mental Model** (Ch. 1: *Layer 1* governed data feeds, *Layer 2* deterministic financial models & grounded synthesis, *Layer 3* advisory & human gates), and epistemic discipline (Ch. 2). Before examining conceptual technical enablers in Part IV (Ch. 9–10), Part II grounds AI-IDSS directly in core economic and investment reality—because even a system with spotless citations and strict access controls will fail an Investment Committee if its underlying economic logic is naive.
 
 In Asian regional investment offices—where portfolios span distinct monetary regimes (from floating JPY and KRW to managed-float SGD, IDR, THB, VND, and pegged HKD) and uneven regulatory markets—investment returns are shaped by two interacting layers:
 
@@ -228,7 +228,8 @@ Before signing off on any AI-IDSS macro module or country-level investment brief
 - **Timing of Discrete Political-Economy Interventions (`Unknown`):** Export bans, windfall taxes, or capital controls cannot be predicted reliably by time-series models. *How to know it:* pair quantitative macro feeds with structured local regulatory-gazette monitoring and human counsel review.
 
 ### Cross-References
-- **Upstream Foundations:** [Chapter 2 — Epistemic Discipline](/chapters/chapter-02/) | [Chapter 9 — Anatomy of an AI-IDSS](/chapters/chapter-09/) | [Chapter 10 — Data Governance & Security](/chapters/chapter-10/)
-- **Evidence Log:** [Chapter 5 Evidence Review](/research/chapter-05-evidence)
+- **Previous Chapter:** [Chapter 2 — Epistemic Discipline, Probabilistic Reasoning & Evidence Boundaries](/chapters/chapter-02/)
 - **Next in Learning Path:** [Chapter 4 — Investment Economics, Deal Sourcing & Underwriting (Pre-Investment)](/chapters/chapter-04/)
+- **Technical Enabler Details (Part IV):** [Chapter 9 — Anatomy of an AI-IDSS](/chapters/chapter-09/) | [Chapter 10 — Data Governance & Security](/chapters/chapter-10/)
+- **Evidence Log:** [Chapter 5 Evidence Review](/research/chapter-05-evidence)
 - **Downstream Application:** [Chapter 5 — Portfolio Management, Value Creation, Restructuring & Exit](/chapters/chapter-05/) | [Chapter 6 — Decision Memos & Early Warning Systems](/chapters/chapter-06/) | [Chapter 7 — Red-Teaming, Failure Modes & Cognitive Bias](/chapters/chapter-07/)
