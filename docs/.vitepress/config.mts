@@ -1,19 +1,143 @@
 import { defineConfig } from 'vitepress'
 
 export default defineConfig({
-  title: 'Book OS',
-  description: 'A reusable operating system for building high-quality books.',
-  base: '/book-os/',
+  title: 'AI-IDSS Handbook',
+  description: 'The AI-IDSS Playbook for Executive Advisors — Asia & International Edition, built on Book OS.',
+  base: '/ai-idss-handbook/',
   themeConfig: {
     nav: [
-      { text: 'Guide', link: '/core/principles' },
-      { text: 'Workflow', link: '/workflow/ai-repository-operating-model' },
-      { text: 'Templates', link: '/templates/' },
-      { text: 'Visuals', link: '/presentation/' }
+      { text: 'Chapters', link: '/chapters/chapter-01/' },
+      { text: 'Research', link: '/research/regulatory-and-standards-landscape' },
+      { text: 'Foundation', link: '/foundation/book-foundation' },
+      { text: 'Reviews', link: '/reviews/review-011-chapter-11-and-release' },
+      { text: 'Release v1.0', link: '/releases/release-v1.0' },
+      {
+        text: 'Book OS',
+        items: [
+          { text: 'Decision Records', link: '/decisions/0002-core-business-and-macro-micro-expansion' },
+          { text: 'Core Principles', link: '/core/principles' },
+          { text: 'Workflow', link: '/workflow/ai-repository-operating-model' },
+          { text: 'Templates', link: '/templates/' },
+          { text: 'Visuals', link: '/presentation/' }
+        ]
+      }
     ],
     sidebar: {
+      '/chapters/': [
+        {
+          text: 'Part I — Mandate & Reasoning Discipline',
+          items: [
+            { text: 'Ch. 1: The Advisor Mandate', link: '/chapters/chapter-01/' },
+            { text: 'Ch. 1 Brief', link: '/chapters/chapter-01/brief' },
+            { text: 'Ch. 2: Epistemic Discipline', link: '/chapters/chapter-02/' },
+            { text: 'Ch. 2 Brief', link: '/chapters/chapter-02/brief' }
+          ]
+        },
+        {
+          text: 'Part II — Technical Architecture & Data',
+          items: [
+            { text: 'Ch. 3: Anatomy of an AI-IDSS', link: '/chapters/chapter-03/' },
+            { text: 'Ch. 3 Brief', link: '/chapters/chapter-03/brief' },
+            { text: 'Ch. 4: Data Governance & Security', link: '/chapters/chapter-04/' },
+            { text: 'Ch. 4 Brief', link: '/chapters/chapter-04/brief' }
+          ]
+        },
+        {
+          text: 'Part III — Core Business: Macro-Micro & Investment',
+          items: [
+            { text: 'Ch. 5: Country Macro, Sector Micro & IDSS', link: '/chapters/chapter-05/' },
+            { text: 'Ch. 5 Brief', link: '/chapters/chapter-05/brief' },
+            { text: 'Ch. 6: Deal Sourcing & Underwriting', link: '/chapters/chapter-06/' },
+            { text: 'Ch. 6 Brief', link: '/chapters/chapter-06/brief' },
+            { text: 'Ch. 7: Portfolio, Restructuring & Exit', link: '/chapters/chapter-07/' },
+            { text: 'Ch. 7 Brief', link: '/chapters/chapter-07/brief' }
+          ]
+        },
+        {
+          text: 'Part IV — Executive Operations & Governance',
+          items: [
+            { text: 'Ch. 8: Decision Memos & EWS', link: '/chapters/chapter-08/' },
+            { text: 'Ch. 8 Brief', link: '/chapters/chapter-08/brief' },
+            { text: 'Ch. 9: HITL & Accountability', link: '/chapters/chapter-09/' },
+            { text: 'Ch. 9 Brief', link: '/chapters/chapter-09/brief' }
+          ]
+        },
+        {
+          text: 'Part V — Risk Resilience & Execution',
+          items: [
+            { text: 'Ch. 10: Red-Teaming & Bias', link: '/chapters/chapter-10/' },
+            { text: 'Ch. 10 Brief', link: '/chapters/chapter-10/brief' },
+            { text: 'Ch. 11: 90-Day Roadmap & Evaluation', link: '/chapters/chapter-11/' },
+            { text: 'Ch. 11 Brief', link: '/chapters/chapter-11/brief' }
+          ]
+        }
+      ],
+      '/research/': [
+        {
+          text: 'Research & Evidence',
+          items: [
+            { text: 'Asia & International AI Governance', link: '/research/regulatory-and-standards-landscape' },
+            { text: 'Chapter 1 Evidence Review', link: '/research/chapter-01-evidence' },
+            { text: 'Chapter 2 Evidence Review', link: '/research/chapter-02-evidence' },
+            { text: 'Chapter 3 Evidence Review', link: '/research/chapter-03-evidence' },
+            { text: 'Chapter 4 Evidence Review', link: '/research/chapter-04-evidence' },
+            { text: 'Chapter 5 Evidence Review', link: '/research/chapter-05-evidence' },
+            { text: 'Chapter 6 Evidence Review', link: '/research/chapter-06-evidence' },
+            { text: 'Chapter 7 Evidence Review', link: '/research/chapter-07-evidence' },
+            { text: 'Chapter 8 Evidence Review', link: '/research/chapter-08-evidence' },
+            { text: 'Chapter 9 Evidence Review', link: '/research/chapter-09-evidence' },
+            { text: 'Chapter 10 Evidence Review', link: '/research/chapter-10-evidence' },
+            { text: 'Chapter 11 Evidence Review', link: '/research/chapter-11-evidence' }
+          ]
+        }
+      ],
+      '/reviews/': [
+        {
+          text: 'Quality Assurance Reviews',
+          items: [
+            { text: 'Review 001 — Foundation & Ch. 1', link: '/reviews/review-001-foundation-and-ch01' },
+            { text: 'Review 002 — Chapter 2', link: '/reviews/review-002-chapter-02' },
+            { text: 'Review 003 — Chapter 3', link: '/reviews/review-003-chapter-03' },
+            { text: 'Review 004 — Chapter 4', link: '/reviews/review-004-chapter-04' },
+            { text: 'Review 005 — ADR 0002 & Ch. 5', link: '/reviews/review-005-chapter-05' },
+            { text: 'Review 006 — Chapter 6', link: '/reviews/review-006-chapter-06' },
+            { text: 'Review 007 — Chapter 7', link: '/reviews/review-007-chapter-07' },
+            { text: 'Review 008 — Chapter 8', link: '/reviews/review-008-chapter-08' },
+            { text: 'Review 009 — Chapter 9', link: '/reviews/review-009-chapter-09' },
+            { text: 'Review 010 — Chapter 10', link: '/reviews/review-010-chapter-10' },
+            { text: 'Review 011 — Chapter 11 & Release v1.0', link: '/reviews/review-011-chapter-11-and-release' }
+          ]
+        }
+      ],
+      '/releases/': [
+        {
+          text: 'Releases',
+          items: [
+            { text: 'Release v1.0 — Complete Handbook', link: '/releases/release-v1.0' }
+          ]
+        }
+      ],
+      '/foundation/': [
+        {
+          text: 'Foundation',
+          items: [
+            { text: 'Book Intake', link: '/foundation/book-intake' },
+            { text: 'Book Foundation', link: '/foundation/book-foundation' },
+            { text: 'Knowledge Architecture', link: '/foundation/architecture' }
+          ]
+        }
+      ],
+      '/decisions/': [
+        {
+          text: 'Decision Records',
+          items: [
+            { text: '0001 — Bootstrap Architecture', link: '/decisions/0001-bootstrap-decisions' },
+            { text: '0002 — Core Business & Macro-Micro Expansion', link: '/decisions/0002-core-business-and-macro-micro-expansion' }
+          ]
+        }
+      ],
       '/core/': [{
-        text: 'Core',
+        text: 'Book OS — Core',
         items: [
           { text: 'Principles', link: '/core/principles' },
           { text: 'Epistemic Model', link: '/core/epistemic-model' },
@@ -29,7 +153,7 @@ export default defineConfig({
         ]
       }],
       '/workflow/': [{
-        text: 'Workflow',
+        text: 'Book OS — Workflow',
         items: [
           { text: 'AI & Repository Operating Model', link: '/workflow/ai-repository-operating-model' },
           { text: 'AI Quality Assurance', link: '/workflow/ai-quality-assurance' },

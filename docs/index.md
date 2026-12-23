@@ -2,62 +2,56 @@
 layout: home
 
 hero:
-  name: Book OS
-  text: A reusable operating system for building books
-  tagline: Rigorous knowledge. Better reader experience. AI-ready workflows.
+  name: AI-IDSS Handbook
+  text: The Playbook for Executive Advisors
+  tagline: A technical and non-technical guidebook for the Special Assistant to the Regional Director – AI-IDSS Strategy & Intelligence Advisor across Asia's investment and capital markets.
   actions:
     - theme: brand
-      text: Start with the Principles
-      link: /core/principles
+      text: Start Reading Chapter 1
+      link: /chapters/chapter-01/
     - theme: alt
-      text: See the Workflow
-      link: /workflow/bootstrap-protocol
+      text: Read Release v1.0 Notes
+      link: /releases/release-v1.0
 
 features:
-  - icon: 🧠
-    title: Intellectual discipline
-    details: Mechanism before judgment, explicit assumptions, evidence boundaries, alternatives, trade-offs, and uncertainty.
-  - icon: 📚
-    title: Knowledge architecture
-    details: Canonical concepts, claims, evidence, questions, cases, and cross-chapter relationships.
-  - icon: ✍️
-    title: Adaptive expression
-    details: Language and style can adapt to executives, practitioners, general readers, or younger audiences without weakening the knowledge.
-  - icon: 🤖
-    title: AI-ready
-    details: Designed so AI can retrieve what the book says without confusing it with inference or recommendation.
-  - icon: 🔎
-    title: Quality assurance
-    details: Structural, conceptual, evidence, terminology, red-team, retrieval, and editorial review.
-  - icon: 🧩
-    title: Reusable workflow
-    details: Intake, foundation, chapter briefs, evidence reviews, decisions, release records, and Git-based maintenance.
+  - icon: 🧭
+    title: Epistemic Bridge
+    details: Connects AI-IDSS technical architecture to regional executive decision reasoning without overclaiming.
+  - icon: 🧱
+    title: Evidence Discipline
+    details: Explicitly separates Fact, Assumption, Evidence, Inference, Interpretation, Judgment, Recommendation, and Unknown.
+  - icon: 🌏
+    title: Asia & Global Governance
+    details: Grounded in NIST AI RMF, ISO/IEC 42001, EU AI Act, ASEAN, Indonesia OJK/UU PDP, MAS FEAT, HKMA ART, Japan FSA/METI, Korea, and China.
+  - icon: 📈
+    title: Macro-Micro & Core Investment
+    details: Translates country macro signals, CRP/λ, industry pricing power, underwriting, and portfolio covenants directly into AI-IDSS layers.
+  - icon: 🏗️
+    title: Layered Architecture
+    details: Maps the Data/Evidence Layer, Analytic/Reasoning Layer, and Advisory/HITL Gate for auditability.
+  - icon: 🛡️
+    title: HITL, Red-Team & 90-Day Execution
+    details: Executive Decision Memos, Early Warning Systems, RACI Accountability, Red-Team Premortems, and Outcome-Based 90-Day Rollout.
 
 ---
 
-## The central idea
+## Release v1.0 — Complete Handbook (All 11 Chapters / 5 Parts)
 
-> **Inherit the system of thinking and quality standards. Build new content and structure from the new domain.**
+This repository is locked to **English only** with **Asia Regional + International** governance scope, spanning **11 Chapters / 5 Parts** per [Decision Record 0002](/decisions/0002-core-business-and-macro-micro-expansion). See [Release Record v1.0](/releases/release-v1.0) and [Review 011](/reviews/review-011-chapter-11-and-release) for full verification details.
 
-Book OS is not a book template. It is the operating layer behind a family of books.
-
-### Two reading paths
-
-**Learning Mode**  
-A coherent progression from foundations to deeper reasoning.
-
-**Retrieval Mode**  
-Question-first, case-first, concept-first, and claim/red-flag navigation for readers who need an answer now.
-
-### One knowledge standard, many voices
-
-A serious professional reader and a younger reader do not necessarily need the same doorway into knowledge.
-
-Book OS therefore separates **substance** from **expression**:
-
-- evidence and uncertainty remain stable;
-- terminology remains canonical;
-- mechanisms remain intact;
-- examples, rhythm, vocabulary, visual breaks, and narrative can adapt.
-
-**Make the doorway easier, not the knowledge weaker.**
+| Stage | Status | Primary Document |
+|---|---|---|
+| Book Intake & Foundation | Confirmed (11 Ch / 5 Parts) | [Book Foundation](/foundation/book-foundation) |
+| Knowledge Architecture | Updated (ADR 0002) | [Canonical Ownership](/foundation/architecture) |
+| Regulatory & Standards Research | Verified (Dec 2026) | [Asia & International Governance Landscape](/research/regulatory-and-standards-landscape) |
+| **Part I — Chapter 1** | **v2.0 (QA Pass)** | [Chapter 1: The Advisor Mandate & Investment Decision Architecture](/chapters/chapter-01/) |
+| **Part I — Chapter 2** | **v2.0 (QA Pass)** | [Chapter 2: Epistemic Discipline & Evidence Boundaries](/chapters/chapter-02/) |
+| **Part II — Chapter 3** | **v2.0 (QA Pass)** | [Chapter 3: Anatomy of an AI-IDSS](/chapters/chapter-03/) |
+| **Part II — Chapter 4** | **v2.0 (QA Pass)** | [Chapter 4: Data Governance, Signal Quality & Security](/chapters/chapter-04/) |
+| **Part III — Chapter 5** | **v2.1 (QA Pass)** | [Chapter 5: Country Macroeconomics, Sector Microeconomics & AI-IDSS Signal Transmission](/chapters/chapter-05/) |
+| **Part III — Chapter 6** | **v2.0 (QA Pass)** | [Chapter 6: Investment Economics, Deal Sourcing & Underwriting (Pre-Investment)](/chapters/chapter-06/) |
+| **Part III — Chapter 7** | **v2.0 (QA Pass)** | [Chapter 7: Portfolio Management, Value Creation, Restructuring & Exit (Post-Investment)](/chapters/chapter-07/) |
+| **Part IV — Chapter 8** | **v2.0 (QA Pass)** | [Chapter 8: Decision Memos & Early Warning Systems](/chapters/chapter-08/) |
+| **Part IV — Chapter 9** | **v2.0 (QA Pass)** | [Chapter 9: Human-in-the-Loop & Decision Accountability](/chapters/chapter-09/) |
+| **Part V — Chapter 10** | **v2.0 (QA Pass)** | [Chapter 10: Red-Teaming, Failure Modes & Cognitive Bias](/chapters/chapter-10/) |
+| **Part V — Chapter 11** | **v2.0 (QA Pass — Complete)** | [Chapter 11: The 90-Day Roadmap, Evaluation & Maintenance](/chapters/chapter-11/) |

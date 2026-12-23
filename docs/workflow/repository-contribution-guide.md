@@ -51,16 +51,16 @@ For small, isolated fixes, direct work on the working branch may be acceptable w
 
 For material changes, prefer:
 
-\`\`\`
+```
 main
   └── feature/<focused-change>
-\`\`\`
+```
 
 Examples:
 
-- \`feature/canonical-ownership\`
-- \`feature/ai-operating-commands\`
-- \`fix/navigation-link\`
+- `feature/canonical-ownership`
+- `feature/ai-operating-commands`
+- `fix/navigation-link`
 
 Keep branches focused. Avoid a branch that combines several unrelated ideas.
 
@@ -70,18 +70,18 @@ Commit messages should explain the logical change.
 
 Preferred forms:
 
-- \`core: clarify epistemic model\`
-- \`workflow: add research gate\`
-- \`templates: add evidence review record\`
-- \`docs: update workflow navigation\`
-- \`fix: correct broken cross-reference\`
+- `core: clarify epistemic model`
+- `workflow: add research gate`
+- `templates: add evidence review record`
+- `docs: update workflow navigation`
+- `fix: correct broken cross-reference`
 
 Avoid messages such as:
 
-- \`update\`
-- \`changes\`
-- \`misc\`
-- \`final\`
+- `update`
+- `changes`
+- `misc`
+- `final`
 
 A commit should be understandable without opening every file.
 
@@ -139,16 +139,16 @@ Where relevant:
 
 For VitePress changes, run:
 
-\`\`\`bash
+```bash
 npm install
 npm run docs:build
-\`\`\`
+```
 
 Use:
 
-\`\`\`bash
+```bash
 npm run docs:dev
-\`\`\`
+```
 
 for interactive inspection.
 
