@@ -1,70 +1,82 @@
 # Knowledge Architecture & Canonical Ownership
 
-This document maps canonical ownership across the **AI-IDSS Handbook** (11 Chapters / 5 Parts, updated per [Decision Record 0002](/decisions/0002-core-business-and-macro-micro-expansion) and deepened in place per [Decision Record 0003](/decisions/0003-v2-academic-and-decision-science-deepening)) to prevent duplicate definitions and cross-chapter contradictions.
+> **Governance Status:** Updated per **[ADR 0004](/decisions/0004-executive-first-12-chapter-architecture)** (*Executive-First 12-Chapter Architecture — Approved 2026-12-23*).  
+> **Migration Notice:** Physical chapter files on disk remain in the **Release v2.0 11-chapter layout** until Task 16 executes the structural migration. Every row below shows both the **Approved Target Chapter (ADR 0004)** and the **Current On-Disk Chapter (Release v2.0)** so canonical ownership stays unambiguous during transition.
+
+---
 
 ## 1. Architecture Principles
 
 1. **One concept, one canonical home.** Downstream chapters reuse and apply the concept without creating competing definitions.
-2. **Dual reading paths:**
-   - **Learning Path:** Ch. 1 → Ch. 2 → Ch. 3 → Ch. 4 → Ch. 5 → Ch. 6 → Ch. 7 → Ch. 8 → Ch. 9 → Ch. 10 → Ch. 11.
+2. **CORE / ENABLER / HANDOVER discipline:** Per [`foundation/ai-idss-strategic-north-star.md`](/foundation/ai-idss-strategic-north-star), primary chapters own **CORE** advisory intelligence and conceptual **ENABLER** evaluation literacy; detailed IT/vendor implementation specs live strictly in **HANDOVER** ([`references/technical-reference-index.md`](/references/technical-reference-index)).
+3. **Legacy evidence preservation (ADR 0004):** Existing `research/evidence/chapter-01..11-evidence.md` filenames and `E-CHxx-yy` IDs are preserved without mass renaming and mapped explicitly in `reviews/task-15-chapter-migration-map.md`.
+4. **Dual reading paths:**
+   - **Approved Executive Learning Path (ADR 0004):** Part I (Ch. 1–2) → Part II Core Intelligence (Ch. 3–5) → Part III Intelligent Advisory & Resilience (Ch. 6–7) → Part IV W5H1 & Technical Enablers (Ch. 8–10) → Part V Governance & Rollout (Ch. 11–12).
    - **Retrieval Path:** Readers enter directly from an urgent question, red flag, or artifact need.
 
-## 2. Canonical Ownership Map
+---
 
-| Canonical Concept | Owner Chapter | Allowed Reuse | Prohibited Drift |
-|---|---|---|---|
-| Advisor Mandate & AI-IDSS Taxonomy | Ch. 1 | Ch. 3, Ch. 5, Ch. 8, Ch. 11 | Equating AI-IDSS with a generic LLM chatbot |
-| Decision Lifecycle (6-Stage, incl. Stage 0 Framing) & Decision Framing Charter | Ch. 1 | Ch. 6, Ch. 7, Ch. 8, Ch. 9 | Dropping Stage 0 framing or the post-decision feedback loop |
-| Claim Typing, Analytical Sub-Layer & Evidence Boundary | Ch. 2 | All chapters | Presenting recommendations with the tone of facts or conflating estimates with verified facts |
-| Value of Information (VoI), Bayesian Updating, Calibration (Brier) & Knightian Boundary | Ch. 2 | Ch. 5, Ch. 6, Ch. 8, Ch. 9, Ch. 11 | Assigning decimal probabilities to deep uncertainty or investigating low-VoI unknowns |
-| Analysis of Competing Hypotheses (ACH), Source Reliability × Credibility Grading & Causal Check | Ch. 2 | Ch. 5, Ch. 6, Ch. 10 | Confirming a single favored thesis without testing disconfirming evidence |
-| Mechanism Before Judgment | Ch. 2 | All chapters | Assigning scores or labels without explaining mechanics |
-| AI-IDSS Layered Stack × 6 Advisory Functions & Orchestrator Contract | Ch. 3 | Ch. 4, Ch. 5, Ch. 10, Ch. 11 | Mixing retrieval layers with presentation layers or allowing unvalidated LLM-to-math handoffs |
-| Deterministic Decision-Science Engine (Tornado/Global Sensitivity, VoI, Bayesian Updater) | Ch. 3 | Ch. 5, Ch. 6, Ch. 7, Ch. 8 | Computing sensitivity or Bayesian updates via LLM prose instead of deterministic code |
-| RAG vs Reasoning vs Action & Hybrid Entity Knowledge Graph (GraphRAG) | Ch. 3 | Ch. 4, Ch. 6, Ch. 7, Ch. 9, Ch. 10 | Claiming flat vector retrieval catches multi-hop SPV/guarantor links |
-| Data Lineage (W3C PROV-DM), Entity Ontology, Reference-Class Store & Freshness | Ch. 4 | Ch. 5, Ch. 6, Ch. 7, Ch. 8, Ch. 10 | Ignoring data staleness or unreconciled SPV/related-party identities |
-| Confidentiality & Access Gate | Ch. 4 | Ch. 6, Ch. 7, Ch. 9 | Routing sensitive deal data to ungoverned services |
-| Country Macro Risk, CRP & Company Exposure ($\lambda$) | Ch. 5 | Ch. 6, Ch. 7, Ch. 8, Ch. 10 | Applying flat sovereign spreads regardless of revenue/asset geography |
-| Macro-Micro Signal Transmission Matrix, PIRs, Scenario Planning & Causal Feedback Loops | Ch. 5 | Ch. 6, Ch. 7, Ch. 8 | Treating lagging GDP releases as leading risk triggers or ignoring FX–rate–credit feedback delays |
-| Sector Microeconomics, Pricing Power (Five Forces) & Strategic Rival/Sovereign Bargaining | Ch. 5 | Ch. 6, Ch. 7 | Assuming revenue growth preserves unit margins or rivals/regulators stay passive |
-| Investment Value Chain & Deal Funnel (Pre-Investment) | Ch. 6 | Ch. 7, Ch. 8, Ch. 9 | Treating screening scores as underwriting sign-off |
-| Underwriting Mechanics, Merton Credit Asymmetry, Reference Class Forecasting & Non-Financial Scorecard | Ch. 6 | Ch. 7, Ch. 8, Ch. 10 | Confusing management projections with base-rate reality or ignoring credit downside asymmetry |
-| Real Options / Staged Commitment, Winner's Curse & Adverse Selection Screening | Ch. 6 | Ch. 7, Ch. 8 | Fabricating unpriced "strategic option value" or bidding unshaded in competitive auctions |
-| Portfolio Monitoring, Value Creation, Prospect Theory Loss-Aversion & Portfolio CVaR/Risk Budget | Ch. 7 | Ch. 8, Ch. 9, Ch. 10 | Waiting for quarterly audited statements or pouring rescue capital into broken business models |
-| Restructuring Bargaining (Holdout Games) & Exit Readiness Architecture | Ch. 7 | Ch. 8, Ch. 9 | Treating exit multiples as guaranteed or ignoring creditor/sponsor game dynamics |
-| Decision Memo Structure, Strategy Generation Table & Non-False-Precision MCDA Trade-Offs | Ch. 8 | Ch. 9, Ch. 11 | Presenting single-option pitches or arbitrary weighted-sum scoring theater |
-| Early Warning Indicator (EWI) & Bayesian PPV Calibration | Ch. 8 | Ch. 5, Ch. 7, Ch. 10, Ch. 11 | Treating EWIs as guaranteed forecasts or ignoring base-rate false-alarm inflation |
-| HITL Gate & Decision Rights (RACI) | Ch. 9 | Ch. 6, Ch. 7, Ch. 10, Ch. 11 | Naming AI as the final decision owner |
-| Calibrated Decision Record (Forecast Bands, Brier Score, Override Value-Add) | Ch. 9 | Ch. 6, Ch. 7, Ch. 11 | Logging decisions without counterevidence, probability bands, or override rationale |
-| Automation Bias, Decision Noise Hygiene & Explanation-Induced Over-Reliance | Ch. 10 | Ch. 5, Ch. 9, Ch. 11 | Assuming AI explanations improve human error detection or ignoring inter-reviewer noise |
-| Red-Team Protocol | Ch. 10 | Ch. 6, Ch. 8, Ch. 11 | Reducing reviews to copy-editing |
-| 90-Day Roadmap & Outcome Metrics | Ch. 11 | — | Measuring success purely by dashboard counts or ML metrics |
+## 2. Canonical Ownership Map *(ADR 0004 Target + Current On-Disk Mapping)*
 
-## 3. Retrieval Entry Points
+| Canonical Concept | Class | Approved Owner (ADR 0004) | Current File (v2.0) | Allowed Reuse | Prohibited Drift |
+|---|---|---|---|---|---|
+| AI-IDSS Strategic Identity, Intelligent Advisory & Human-Only Authority | CORE | **Ch. 1** *(+ North Star)* | Ch. 1 | All chapters | Equating AI-IDSS with a generic chatbot or software stack |
+| Decision Lifecycle (6-Stage, incl. Stage 0 Framing) & Decision Framing Charter | CORE | **Ch. 1** | Ch. 1 | Ch. 4, 5, 6, 8, 11 | Dropping Stage 0 framing or the post-decision feedback loop |
+| Claim Typing, Analytical Sub-Layer & Evidence Boundary | CORE | **Ch. 2** | Ch. 2 | All chapters | Presenting recommendations with the tone of facts |
+| Value of Information (VoI), Practical Uncertainty Calibration & Knightian Boundary | CORE | **Ch. 2** | Ch. 2 | Ch. 3, 4, 6, 11, 12 | Assigning decimal probabilities to deep uncertainty or investigating low-VoI unknowns |
+| Analysis of Competing Hypotheses (ACH), Admiralty Source Grading & Causal Check | CORE | **Ch. 2** | Ch. 2 | Ch. 3, 4, 7 | Confirming a single favored thesis without testing disconfirming evidence |
+| Mechanism Before Judgment | CORE | **Ch. 2** | Ch. 2 | All chapters | Assigning scores or labels without explaining mechanics |
+| Country Macro Risk, CRP & Company Exposure ($\lambda$) | CORE | **Ch. 3** | Ch. 5 | Ch. 4, 5, 6, 7 | Applying flat sovereign spreads regardless of revenue/asset geography |
+| Strategic Intelligence, PIRs, Horizon Scanning, Scenario Planning & Causal Loops | CORE | **Ch. 3** | Ch. 5 | Ch. 4, 5, 6, 7 | Treating lagging GDP releases as leading risk triggers or ignoring feedback delays |
+| Sector Microeconomics, Pricing Power (Five Forces) & Rival/Sovereign Bargaining | CORE | **Ch. 3** | Ch. 5 | Ch. 4, 5 | Assuming revenue growth preserves unit margins or rivals/regulators stay passive |
+| Investment Value Chain & Pre-Investment Deal Funnel | CORE | **Ch. 4** | Ch. 6 | Ch. 5, 6, 11 | Treating screening scores as underwriting sign-off |
+| Underwriting Mechanics, Merton Credit Asymmetry, Reference Class & Non-Financial Scorecard | CORE | **Ch. 4** | Ch. 6 | Ch. 5, 6, 7 | Confusing management projections with base-rate reality or ignoring credit downside asymmetry |
+| Real Options / Staged Commitment, Winner's Curse & Adverse Selection Screening | CORE | **Ch. 4** | Ch. 6 | Ch. 5, 6 | Fabricating unpriced "strategic option value" or bidding unshaded in competitive auctions |
+| Portfolio Telemetry, Value Creation, Prospect Theory & Portfolio Risk Budget | CORE | **Ch. 5** | Ch. 7 | Ch. 6, 7, 11 | Waiting for quarterly audited statements or pouring rescue capital into broken business models |
+| Restructuring Bargaining (Holdout Games) & Exit Readiness Architecture | CORE | **Ch. 5** | Ch. 7 | Ch. 6, 11 | Treating exit multiples as guaranteed or ignoring creditor/sponsor game dynamics |
+| Decision Memo Structure, Strategy Generation Table & Non-False-Precision Trade-Offs | CORE | **Ch. 6** | Ch. 8 | Ch. 8, 11, 12 | Presenting single-option pitches or arbitrary weighted-sum scoring theater |
+| Early Warning Indicator (EWI) & Composite PPV Calibration | CORE | **Ch. 6** | Ch. 8 | Ch. 3, 5, 7, 8, 12 | Treating EWIs as guaranteed forecasts or ignoring false-alarm fatigue |
+| Automation Bias, Decision Noise Hygiene & Explanation-Induced Over-Reliance | CORE | **Ch. 7** | Ch. 10 | Ch. 3, 11, 12 | Assuming fluent AI explanations improve error detection or ignoring inter-reviewer noise |
+| Red-Team & Premortem Protocol | CORE | **Ch. 7** | Ch. 10 | Ch. 4, 6, 12 | Reducing red-team reviews to copy-editing |
+| **W5H1 Solution Translation Framework & 3-Tier Requirements (Business / Functional / Technical)** | **CORE** | **Ch. 8 *(NEW)*** | *North Star §4* | Ch. 9, 10, 12 + Handover Index | Letting executives specify code/databases or letting vendors rewrite business decisions |
+| Conceptual 3-Layer Stack, 4-Function Split & Zero-LLM-Arithmetic Boundary | ENABLER | **Ch. 9** | Ch. 3 | Ch. 8, 10, 11, 12 | Allowing probabilistic LLMs to compute financial ratios or conflating retrieval with execution |
+| Security Boundaries (Prompt Injection, Excessive Agency) & 10-Q Vendor Audit | ENABLER | **Ch. 9** | Ch. 3 | Ch. 8, 10, 11 | Relying on prompt-only defenses or turning Ch. 9 into a software-engineering manual |
+| Knowledge & Institutional Memory, BCBS 239 Hygiene & 4 Signal Traps | ENABLER | **Ch. 10** | Ch. 4 | Ch. 3, 4, 5, 6, 7 | Ignoring data staleness, survivorship bias, or institutional amnesia across deal cycles |
+| 4-Tier Confidentiality, Pre-Retrieval Access Control & Asia Cross-Border Privacy | ENABLER | **Ch. 10** | Ch. 4 | Ch. 4, 5, 8, 11 | Routing sensitive deal data to ungoverned services or relying on post-filtering |
+| HITL/HOTL Gates, Decision Rights (RACI) & Effective Challenge | CORE | **Ch. 11** | Ch. 9 | Ch. 4, 5, 7, 12 | Naming AI or a vendor as the final Accountable (`A`) decision owner |
+| Calibrated Decision Record & Override Protocol | CORE | **Ch. 11** | Ch. 9 | Ch. 4, 5, 12 | Logging decisions without counterevidence, kill triggers, or override rationale |
+| 90-Day Capability Rollout, Outcome Metrics & Living Playbook | CORE | **Ch. 12** | Ch. 11 | — | Measuring success purely by prompt counts or dashboard logins |
+| Detailed Domain Contracts, Ports, State Machines & Pilot Acceptance Specs | HANDOVER | **Technical Ref Index** | `references/` + `reviews/v2.1-*` | IT / Vendors *(post-W5H1)* | Pulling software-contract specs into the primary executive narrative |
 
-| If the reader is facing... | Go to... |
-|---|---|
-| "How is this AI-IDSS project different from the BI tools we already have?" | Ch. 1 |
-| "The team delivered an AI recommendation that sounds overconfident." | Ch. 2 & Ch. 10 |
-| "I need to review a technical AI-IDSS architecture proposal from engineering or a vendor." | Ch. 3 & Ch. 4 |
-| "How do country macro shifts, sovereign risk, or industry margins change our AI-IDSS signals?" | Ch. 5 |
-| "How does the investment team source, underwrite, and price deals—and where does AI-IDSS fit?" | Ch. 6 |
-| "How do we monitor portfolio companies, manage covenant stress, and plan exits with AI-IDSS?" | Ch. 7 |
-| "Leadership wants a 1–2 page decision memo distilled from complex analysis." | Ch. 8 |
-| "Who is accountable if an AI-assisted recommendation turns out wrong?" | Ch. 9 |
-| "How do we launch an AI-IDSS capability in the first 90 days?" | Ch. 11 |
-| "How do I frame a strategic investment question and constraints before intelligence gathering begins?" | Ch. 1 |
-| "Which `Unknown`s are worth delaying a deal or spending diligence budget to resolve (VoI)?" | Ch. 2 & Playbook Card 4 |
-| "How do we avoid overpaying in a competitive Asian M&A auction or structuring weak credit terms?" | Ch. 6 |
-| "How do we generate genuinely distinct options and compare trade-offs without fake scoring?" | Ch. 8 |
+---
+
+## 3. Retrieval Entry Points *(Current On-Disk Links Active Until Task 16 Migration)*
+
+| If the reader is facing... | Current Chapter (v2.0) | Approved Target (ADR 0004) |
+|---|---|---|
+| "How is AI-IDSS different from BI tools or chatbots, and what stays human-owned?" | Ch. 1 | Ch. 1 |
+| "How do I frame a strategic investment question and constraints before intelligence gathering begins?" | Ch. 1 | Ch. 1 |
+| "The team delivered an AI recommendation that sounds overconfident—or which `Unknown`s matter (VoI)?" | Ch. 2 & Playbook Card 4 | Ch. 2 & Card 4 |
+| "How do country macro shifts, sovereign risk, or industry margins change our AI-IDSS signals?" | Ch. 5 | Ch. 3 |
+| "How does the investment team source, underwrite, and avoid overpaying in Asian M&A auctions?" | Ch. 6 | Ch. 4 |
+| "How do we monitor portfolio companies, manage covenant stress, and plan exits with AI-IDSS?" | Ch. 7 | Ch. 5 |
+| "Leadership wants a 1–2 page decision memo with distinct options and calibrated early warnings." | Ch. 8 | Ch. 6 |
+| "How do we stress-test a thesis for regime shifts, cognitive bias, and decision noise?" | Ch. 10 | Ch. 7 |
+| **"How do I specify an intelligence tool for IT or a vendor without writing code (W5H1)?"** | **North Star §4** | **Ch. 8 *(NEW)* & Card 5** |
+| "I need to evaluate a technical AI-IDSS proposal or data-confidentiality readiness from IT/vendors." | Ch. 3 & Ch. 4 | Ch. 9 & Ch. 10 |
+| "Who is accountable if an AI-assisted recommendation turns out wrong?" | Ch. 9 | Ch. 11 |
+| "How do we launch and measure an AI-IDSS capability in the first 90 days?" | Ch. 11 | Ch. 12 |
+| "Our IT team or vendor needs detailed Phase 1 domain contracts and acceptance specs." | `references/technical-reference-index.md` | `references/technical-reference-index.md` |
+
+---
 
 ## 4. Language & Presentation Layer
 
 - **Canonical language:** English only.
-- **Visual profile:** Technical / Editorial hybrid—high scannability, concise tables, clean architecture diagrams, and distinct callouts for *Evidence*, *Red Flag*, and *Executive Takeaway*.
-- **Chapter internal rhythm (for drafting):**
-  1. *Executive Snapshot* (30-second synthesis for leadership / busy readers)
-  2. *Core Mechanism & Architecture* (deeper explanation)
+- **Visual profile:** Executive / Editorial hybrid—high scannability, concise tables, clean diagrams, and distinct callouts for *Evidence*, *Red Flag*, and *Executive Takeaway*.
+- **Chapter internal rhythm:**
+  1. *Executive Snapshot* (30–60 second synthesis for Investment Directors)
+  2. *Core Mechanism & Practical Framework*
   3. *Trade-offs, Boundaries & Failure Modes*
   4. *Advisor Action Protocol* (practical steps / checklist)
-  5. *Cross-References & Open Unknowns*
+  5. *Evidence Boundaries, Open Unknowns & Cross-References*

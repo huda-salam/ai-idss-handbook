@@ -2,7 +2,7 @@
 
 > **Book Identity:** *AI-IDSS Strategy & Intelligence Advisor for the Investment Director*  
 > **Document Role:** Durable Strategic Identity, Capability Framework, Audience Boundaries, W5H1 Solution Translation Framework, and Editorial Classification Standard  
-> **Status:** Task 12 Strategic Alignment Deliverable (2026-12-23) — *Establishes the governing strategic north star for the handbook without modifying canonical chapters or prescribing software implementation.*
+> **Status:** **Adopted Governing Strategic North Star** *(Task 12 Deliverable, formally operationalized via [ADR 0004](/decisions/0004-executive-first-12-chapter-architecture) on 2026-12-23).*
 
 ---
 

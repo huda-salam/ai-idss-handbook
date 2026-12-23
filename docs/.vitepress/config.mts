@@ -173,7 +173,8 @@ export default defineConfig({
           items: [
             { text: '0001 — Bootstrap Architecture', link: '/decisions/0001-bootstrap-decisions' },
             { text: '0002 — Core Business & Macro-Micro Expansion', link: '/decisions/0002-core-business-and-macro-micro-expansion' },
-            { text: '0003 — v2.0 Academic & Decision-Science Deepening', link: '/decisions/0003-v2-academic-and-decision-science-deepening' }
+            { text: '0003 — v2.0 Academic & Decision-Science Deepening', link: '/decisions/0003-v2-academic-and-decision-science-deepening' },
+            { text: '0004 — Executive-First 12-Chapter Architecture', link: '/decisions/0004-executive-first-12-chapter-architecture' }
           ]
         }
       ],

@@ -1,8 +1,7 @@
 # Book Foundation — AI-IDSS Handbook
 
 > **Book Identity:** *AI-IDSS Strategy & Intelligence Advisor for the Investment Director*  
-> **Status:** **Confirmed — Current Recorded Release: [Release v2.0](/releases/release-v2.0)** (11 Chapters / 5 Parts per [Decision Record 0002](/decisions/0002-core-business-and-macro-micro-expansion); academically deepened in place per [Decision Record 0003](/decisions/0003-v2-academic-and-decision-science-deepening); strategically aligned with [AI-IDSS Strategic North Star](/foundation/ai-idss-strategic-north-star)) — English-only canonical edition with Asia Regional + International governance scope.  
-> *Note: Task 12 ([Editorial Alignment Audit](/reviews/task-12-editorial-alignment-audit)) proposes a future 12-chapter executive-first architecture; that proposal remains a **recommendation pending explicit author approval** and has not altered the canonical 11-chapter Release v2.0 structure.*
+> **Status:** **Confirmed — Current Active Release on Disk: [Release v2.0](/releases/release-v2.0)** (11 Chapters / 5 Parts per [ADR 0002](/decisions/0002-core-business-and-macro-micro-expansion) & [ADR 0003](/decisions/0003-v2-academic-and-decision-science-deepening)) | **Approved Target Architecture: [ADR 0004](/decisions/0004-executive-first-12-chapter-architecture)** (*Executive-First 12-Chapter / 5-Part Architecture — Approved 2026-12-23, pending Task 16 physical migration*) — English-only canonical edition with Asia Regional + International governance scope.
 
 ## 1. Book Thesis
 
@@ -105,9 +104,9 @@ Strategic, Macro/Micro & Deal Intelligence (Internal + External)
 ### Boundaries
 This model separates **intelligence, computation, and synthesis** (AI-IDSS capabilities) from **decision accountability** (human leadership), and separates **executive capability definition** (CORE/ENABLER) from **software implementation** (HANDOVER to IT, vendors, and AI providers). AI is never the final owner of a strategic capital decision.
 
-## 6. Book Architecture (Current Recorded Release v2.0 — 11 Chapters / 5 Parts)
+## 6. Book Architecture (Active Release v2.0 on Disk & Approved ADR 0004 Target)
 
-*Editorial Classification (`CORE / ENABLER / HANDOVER`): Chapters 1–2 and 5–11 are primarily **CORE**; Chapters 3–4 are **ENABLER** (with detailed software/interface specifications repositioned to [`references/technical-reference-index.md`](/references/technical-reference-index)). A proposed 12-chapter executive-first architecture from Task 12 remains pending explicit author approval.*
+*Editorial Classification (`CORE / ENABLER / HANDOVER`): Per **[ADR 0004](/decisions/0004-executive-first-12-chapter-architecture)**, the author has formally approved migrating to the **Executive-First 12-Chapter / 5-Part Architecture** (placing Strategic, Investment & Advisory Intelligence ahead of Technical Enablers, adding **New Ch. 8: W5H1 Solution Translation**, preserving legacy `research/evidence/chapter-01..11-evidence.md` filenames via mapping, and keeping Task 10/11 in [`references/technical-reference-index.md`](/references/technical-reference-index)). Physical chapter files remain in Release v2.0 order below until Task 16 executes the migration; see `reviews/task-15-chapter-migration-map.md` for the full 11→12 crosswalk.*
 
 | Part / Chapter | Class | Purpose | Core question | Canonical concepts | Dependencies |
 |---|---|---|---|---|---|
@@ -196,8 +195,8 @@ Readers enter via five paths:
 
 | Decision | Options | Chosen approach | Reason | Trade-offs | What would change it |
 |---|---|---|---|---|---|
-| Chapter structure | 8 chapters / 4 Parts vs. 11 chapters / 5 Parts (with Core Business Part III) | **11 chapters / 5 Parts** (per ADR 0002; *12-chapter executive-first proposal from Task 12 pending author approval*) | Bridges technical AI-IDSS architecture to real macro-micro economics and the investment value chain | Adds 3 substantive chapters before executive operations | Explicit author approval of Task 12's proposed 12-chapter architecture via future ADR 0004 |
-| Sequence | Technical-first vs. Mandate & Epistemic-first | **Mandate & Epistemic-first (Part I)** | Prevents building tech architecture without a clear decision problem | Part II (Ch. 3–4) currently still precedes Part III (Ch. 5–7) | Approval of Task 12 executive-first re-sequencing |
+| Chapter structure | 11 chapters / 5 Parts (ADR 0002) vs. Executive-First 12 chapters / 5 Parts (Option A) | **Approved: Executive-First 12 chapters / 5 Parts ([ADR 0004](/decisions/0004-executive-first-12-chapter-architecture))** *(pending Task 16 migration)* | Places Core Business & Intelligent Advisory before Technical Enablers and gives W5H1 a dedicated CORE chapter | Requires one-time migration of ~555 cross-references; legacy evidence filenames preserved via mapping | Only if a future ADR supersedes ADR 0004 |
+| Sequence | Technical-before-Business (Part II before Part III) vs. Executive-First | **Approved: Executive-First (ADR 0004)** | Matches how an Investment Director thinks: North Star → Intelligence → Advisory → W5H1 & Enablers → Governance | Shifts URLs for moved chapters in Task 16 | Recorded via ADR 0004 crosswalk |
 | Language | Bilingual (ID+EN) vs. English only | **English only** | Explicit author decision (`2026-12-22`); single canonical layer without translation drift | Non-English readers require external translation if needed | Author later requests a translated edition |
 | v2.0 academic deepening | 11 chapters deepened in place vs. new 12th chapter | **11 chapters deepened in place** (ADR 0003) | Concepts sit where the Investment Director applies them; zero URL churn | Some chapters grow longer | Only if a future ADR authorizes restructuring |
 | Technical artifact boundary | Mix specs in book vs. separate Technical Reference / Handover index | **Separate Handover Index** (`references/technical-reference-index.md`) | Preserves Task 10/11 & v2.1 rigor without letting software engineering hijack the executive handbook | Requires maintaining two clear navigation tracks | Only if technical specs are later moved to a separate engineering repo |
@@ -211,7 +210,7 @@ Readers enter via five paths:
 - [x] Core questions are stable enough
 - [x] Seven North Star capability domains mapped cleanly to D1–D8
 - [x] Conceptual model is coherent
-- [x] Current 11-chapter Release v2.0 architecture preserved pending author decision on Task 12 proposal
+- [x] Executive-First 12-Chapter Architecture formally approved via ADR 0004 (physical migration queued for Task 16)
 - [x] Canonical terminology is identified
 - [x] Evidence, Quality, and Retrieval strategies exist
 - [x] Technical Handover artifacts clearly separated from primary executive narrative
