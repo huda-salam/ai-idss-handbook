@@ -1,0 +1,18 @@
+﻿# Dependencies
+node_modules/
+
+# VitePress & build outputs
+docs/.vitepress/cache/
+docs/.vitepress/dist/
+.vitepress/cache/
+.vitepress/dist/
+dist/
+build/
+out/
+
+# Logs & OS / editor junk
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
