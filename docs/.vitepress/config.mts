@@ -13,12 +13,12 @@ export default defineConfig({
       { text: 'Pocket Playbook', link: '/playbook/' },
       { text: 'Research', link: '/research/regulatory-and-standards-landscape' },
       { text: 'Foundation', link: '/foundation/book-foundation' },
-      { text: 'Reviews', link: '/reviews/review-011-chapter-11-and-release' },
-      { text: 'Release v1.1', link: '/releases/release-v1.1' },
+      { text: 'Reviews', link: '/reviews/review-012-v2-academic-deepening' },
+      { text: 'Release v2.0', link: '/releases/release-v2.0' },
       {
         text: 'Book OS',
         items: [
-          { text: 'Decision Records', link: '/decisions/0002-core-business-and-macro-micro-expansion' },
+          { text: 'Decision Records', link: '/decisions/0003-v2-academic-and-decision-science-deepening' },
           { text: 'Core Principles', link: '/core/principles' },
           { text: 'Workflow', link: '/workflow/ai-repository-operating-model' },
           { text: 'Templates', link: '/templates/' },
@@ -29,22 +29,23 @@ export default defineConfig({
     sidebar: {
       '/playbook/': [
         {
-          text: 'Executive Pocket Playbook (v1.1)',
+          text: 'Executive Pocket Playbook (v2.0)',
           items: [
             { text: 'Overview', link: '/playbook/' },
             { text: 'Question Bank', link: '/playbook/ic-question-bank' },
             { text: '1-Page Executive Brief', link: '/playbook/one-page-executive-brief' },
-            { text: 'Anti-Hallucination Prompts', link: '/playbook/anti-hallucination-prompt-cheatsheet' }
+            { text: 'Anti-Hallucination Prompts', link: '/playbook/anti-hallucination-prompt-cheatsheet' },
+            { text: 'Framing, VoI & Bayesian Card', link: '/playbook/framing-voi-bayesian-card' }
           ]
         }
       ],
       '/chapters/': [
         {
-          text: 'Part I — Mandate & Reasoning Discipline',
+          text: 'Part I — Mandate, Framing & Reasoning Discipline',
           items: [
             { text: 'Ch. 1: The Advisor Mandate', link: '/chapters/chapter-01/' },
             { text: 'Ch. 1 Brief', link: '/chapters/chapter-01/brief' },
-            { text: 'Ch. 2: Epistemic Discipline', link: '/chapters/chapter-02/' },
+            { text: 'Ch. 2: Epistemic & Probabilistic Discipline', link: '/chapters/chapter-02/' },
             { text: 'Ch. 2 Brief', link: '/chapters/chapter-02/brief' }
           ]
         },
@@ -108,6 +109,17 @@ export default defineConfig({
       ],
       '/reviews/': [
         {
+          text: 'Academic & Intellectual Audit (v2.0 Proposals)',
+          items: [
+            { text: 'Intellectual Foundation Audit', link: '/reviews/intellectual-foundation-audit' },
+            { text: 'Academic Discipline Integration', link: '/reviews/academic-discipline-integration' },
+            { text: 'Advisory Workflow Gap Analysis', link: '/reviews/advisory-workflow-gap-analysis' },
+            { text: 'Architecture Strengthening Proposal', link: '/reviews/architecture-strengthening-proposal' },
+            { text: 'Evidence & Reference Integrity Audit', link: '/reviews/evidence-and-reference-audit' },
+            { text: 'Recommended v2.0 Structure', link: '/reviews/recommended-handbook-structure' }
+          ]
+        },
+        {
           text: 'Quality Assurance Reviews',
           items: [
             { text: 'Review 001 — Foundation & Ch. 1', link: '/reviews/review-001-foundation-and-ch01' },
@@ -120,7 +132,8 @@ export default defineConfig({
             { text: 'Review 008 — Chapter 8', link: '/reviews/review-008-chapter-08' },
             { text: 'Review 009 — Chapter 9', link: '/reviews/review-009-chapter-09' },
             { text: 'Review 010 — Chapter 10', link: '/reviews/review-010-chapter-10' },
-            { text: 'Review 011 — Chapter 11 & Release v1.0', link: '/reviews/review-011-chapter-11-and-release' }
+            { text: 'Review 011 — Chapter 11 & Release v1.0', link: '/reviews/review-011-chapter-11-and-release' },
+            { text: 'Review 012 — v2.0 Academic Deepening QA', link: '/reviews/review-012-v2-academic-deepening' }
           ]
         }
       ],
@@ -128,6 +141,7 @@ export default defineConfig({
         {
           text: 'Releases',
           items: [
+            { text: 'Release v2.0 — Academic & Decision-Science Deepening', link: '/releases/release-v2.0' },
             { text: 'Release v1.1 — Executive Pocket Playbook', link: '/releases/release-v1.1' },
             { text: 'Release v1.0 — Complete Handbook', link: '/releases/release-v1.0' }
           ]
@@ -148,7 +162,8 @@ export default defineConfig({
           text: 'Decision Records',
           items: [
             { text: '0001 — Bootstrap Architecture', link: '/decisions/0001-bootstrap-decisions' },
-            { text: '0002 — Core Business & Macro-Micro Expansion', link: '/decisions/0002-core-business-and-macro-micro-expansion' }
+            { text: '0002 — Core Business & Macro-Micro Expansion', link: '/decisions/0002-core-business-and-macro-micro-expansion' },
+            { text: '0003 — v2.0 Academic & Decision-Science Deepening', link: '/decisions/0003-v2-academic-and-decision-science-deepening' }
           ]
         }
       ],

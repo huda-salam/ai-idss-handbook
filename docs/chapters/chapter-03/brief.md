@@ -18,9 +18,9 @@
 ### Claims
 | Claim | Type | Evidence required | Canonical source |
 |---|---|---|---|
-| RAG systems fail at distinct engineering points (chunking, retrieval misses, incomplete extraction FP7) and require continuous evaluation | Empirical Engineering | Multi-case RAG engineering study | `research/evidence/chapter-03-evidence.md` (E-CH3-01) |
-| Hybrid designs offloading numerical calculation to deterministic code outperform pure-LLM arithmetic on complex/large numbers | Empirical / Architectural | Program-aided LLM benchmark (PAL) | `research/evidence/chapter-03-evidence.md` (E-CH3-02) |
-| Prompt-only defenses cannot reliably stop indirect prompt injection or excessive agency; controls must live in architecture (least privilege, HITL, untrusted-input isolation) | Security Standard | OWASP Top 10 for LLM Apps v2025 & HKMA ART (2026) | `research/evidence/chapter-03-evidence.md` (E-CH3-03, E-CH3-04); `research/evidence/regulatory-and-standards-landscape.md` (E-REG-07) |
+| RAG systems fail at distinct engineering points (chunking, retrieval misses, incomplete extraction FP7) and require continuous evaluation | Empirical Engineering | Multi-case RAG engineering study | `research/evidence/chapter-03-evidence.md` (E-CH03-01) |
+| Hybrid designs offloading numerical calculation to deterministic code outperform pure-LLM arithmetic on complex/large numbers | Empirical / Architectural | Program-aided LLM benchmark (PAL) | `research/evidence/chapter-03-evidence.md` (E-CH03-02) |
+| Prompt-only defenses cannot reliably stop indirect prompt injection or excessive agency; controls must live in architecture (least privilege, HITL, untrusted-input isolation) | Security Standard | OWASP Top 10 for LLM Apps v2025 & HKMA ART (2026) | `research/evidence/chapter-03-evidence.md` (E-CH03-03, E-CH03-04); `research/evidence/regulatory-and-standards-landscape.md` (E-REG-07) |
 
 ### Mechanism
 Processing flows through verifiable stages: (1) governed ingestion & metadata tagging, (2) hybrid structured + semantic retrieval, (3) deterministic quantitative computation & scenario modeling, (4) evidence-grounded narrative synthesis, and (5) guardrail-checked presentation with human-in-the-loop gates for any consequential action.
@@ -60,6 +60,12 @@ Processing flows through verifiable stages: (1) governed ingestion & metadata ta
 - **Concepts:** Layered Stack, RAG vs Reasoning vs Action, Scenario Engine, Excessive Agency, Indirect Prompt Injection
 - **Cases:** Technical audit of a vendor AI-IDSS proposal
 - **Red flags:** Black-box demos lacking source traceability, LLMs doing financial math, agents with broad write permissions
+
+## v2.0 Additions (ADR 0003)
+
+- **3-Layer Stack × 6 Advisory Functions Matrix:** Preserves the canonical 3-layer execution stack while explicitly mapping *(A) Strategic Intelligence, (B) Investment Intelligence, (C) Decision Science, (D) Knowledge & Evidence, (E) AI Reasoning & Orchestration,* and *(F) Governance & Human Oversight*.
+- **Deterministic Decision-Science Engine (Layer 2):** Adds Tornado/global sensitivity analysis (Borgonovo & Plischke, 2016), VoI Decision-Flip calculation, and banded Bayesian updating inside deterministic Layer 2 code.
+- **Hybrid Entity Knowledge Graph (GraphRAG) & Orchestrator Contract:** Introduces scoped entity graphs (Gruber, 1993; Edge et al., 2024) for multi-hop corporate/SPV/guarantor queries alongside a typed JSON state-machine orchestrator and automated citation-verification gate.
 
 ## Chapter gate
 - [x] Purpose is clear

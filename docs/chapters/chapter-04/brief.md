@@ -19,9 +19,9 @@
 ### Claims
 | Claim | Type | Evidence required | Canonical source |
 |---|---|---|---|
-| Effective risk/capital reporting requires governed definitions, queryable lineage, accuracy, completeness, and stress-grade timeliness—including for third-party outsourced processes | International Standard | BCBS 239 (Basel Committee, 2013) | `research/evidence/chapter-04-evidence.md` (E-CH4-01) |
-| Prompt-level confidentiality rules and self-hosting alone do not prevent internal horizontal privilege escalation or sensitive data disclosure in RAG pipelines | Security Standard / Architecture | OWASP LLM02:2025 & LLM08:2025 | `research/evidence/chapter-04-evidence.md` (E-CH4-02, E-CH4-03) |
-| Sending personal data to offshore LLM APIs triggers cross-border statutory safeguards in Asian jurisdictions (e.g., Indonesia UU PDP) | Statutory Summary | Indonesia UU PDP (No. 27/2022) & Asia governance log | `research/evidence/chapter-04-evidence.md` (E-CH4-04); `research/evidence/regulatory-and-standards-landscape.md` (E-REG-05) |
+| Effective risk/capital reporting requires governed definitions, queryable lineage, accuracy, completeness, and stress-grade timeliness—including for third-party outsourced processes | International Standard | BCBS 239 (Basel Committee, 2013) | `research/evidence/chapter-04-evidence.md` (E-CH04-01) |
+| Prompt-level confidentiality rules and self-hosting alone do not prevent internal horizontal privilege escalation or sensitive data disclosure in RAG pipelines | Security Standard / Architecture | OWASP LLM02:2025 & LLM08:2025 | `research/evidence/chapter-04-evidence.md` (E-CH04-02, E-CH04-03) |
+| Sending personal data to offshore LLM APIs triggers cross-border statutory safeguards in Asian jurisdictions (e.g., Indonesia UU PDP) | Statutory Summary | Indonesia UU PDP (No. 27/2022) & Asia governance log | `research/evidence/chapter-04-evidence.md` (E-CH04-04); `research/evidence/regulatory-and-standards-landscape.md` (E-REG-05) |
 
 ### Mechanism
 Every dataset clears three Layer 1 gates before entering Layer 2: *Provenance & Lineage* (origin, owner, governed definition, version), *Signal Quality & Freshness* (valid for today's normal or stress cadence?), and *Confidentiality & Access Control* (4-tier classification, pre-retrieval ACLs, and cross-border API routing rules).
@@ -60,6 +60,12 @@ Every dataset clears three Layer 1 gates before entering Layer 2: *Provenance & 
 - **Concepts:** Data Lineage, Signal Freshness, Confidentiality Gate, Pre-Retrieval ACL, Survivorship Bias, BCBS 239
 - **Cases:** Classifying due-diligence files and checking cross-border API rules prior to AI ingestion
 - **Red flags:** Flat vector indexes without pre-retrieval ACLs, unredacted PII sent to external APIs, missing data-freshness timestamps
+
+## v2.0 Additions (ADR 0003)
+
+- **W3C PROV-DM Provenance Graph:** Anchors Layer 1 lineage in the W3C PROV-DM (2013) *Entity–Activity–Agent* model.
+- **Scoped Asian Corporate/SPV/Guarantor Entity Ontology:** Resolves Signal Trap #4 (*Unreconciled Entity Drift*) across holding companies, offshore SPVs, related parties, and shared guarantors under identical pre-retrieval ACL predicates.
+- **Reference-Class Historical Store:** Governs anonymized internal/sector base-rate records (capex overruns, exit-multiple dispersion, recovery rates) feeding Ch. 6 Reference Class Forecasting.
 
 ## Chapter gate
 - [x] Purpose is clear

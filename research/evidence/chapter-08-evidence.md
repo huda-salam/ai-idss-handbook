@@ -38,8 +38,17 @@
 - **Evidence Boundary:** Laboratory experiments stem from aviation, nuclear, and clinical human-factors domains; exact response-rate percentages in investment committees are not empirically fixed, though the underlying attentional and cry-wolf mechanisms generalize directly to executive dashboards.
 - **Used in Chapter 8 for:** Grounding EWS tiering, false-alarm budgets, and mandatory *Trigger → Owner → Action* contracts.
 
-### `E-CH08-03` — Cross-Chapter Anchors (Reused)
-- **Citations:** ODNI ICD 203 Analytic Standards (`E-CH02-02` — BLUF, clear sourcing, explicit uncertainty), Kaminsky–Lizondo–Reinhart (1998) noise-to-signal ratio (`E-CH05-01`), BCBS 239 timeliness & accuracy (`E-CH04-01`).
+### `E-CH08-03` — Strategy-Generation Tables & Multi-Criteria Trade-Offs (Howard, 1988; Keeney & Raiffa, 1976)
+- **Citations:**
+  - Howard, R. A. (1988). *Decision Analysis: Practice and Promise*. *Management Science*, 34(6):679–695 (`doi:10.1287/mnsc.34.6.679`).
+  - Keeney, R. L., & Raiffa, H. (1976). *Decisions with Multiple Objectives: Preferences and Value Tradeoffs*. Cambridge University Press (ISBN `978-0521438835`).
+- **Key Verified Findings:**
+  - **Strategy-Generation Tables:** Decomposing a complex strategic choice into discrete decision areas (columns) and options (rows) enables teams to synthesize genuinely distinct composite strategies rather than anchoring on binary Approve/Pass choices.
+  - **Multi-Attribute Trade-Offs & Dominance:** Comparing alternatives across conflicting objectives (return, downside floor, liquidity, reversibility, strategic fit) starts by eliminating strictly dominated options and surfacing explicit trade-offs—avoiding arbitrary weighted-sum scores that hide value judgments behind fake decimals.
+- **Used in Chapter 8 for:** Closing Workflow Steps 6 and 11 inside the Executive Decision Memo.
+
+### `E-CH08-04` — Cross-Chapter Anchors (Reused)
+- **Citations:** ODNI ICD 203 Analytic Standards (`E-CH02-02`), VoI (`E-CH02-06`), Bayesian updating (`E-CH02-07`), Kaminsky–Lizondo–Reinhart (1998) noise-to-signal ratio (`E-CH05-01`), BCBS 239 timeliness & accuracy (`E-CH04-01`).
 
 ---
 

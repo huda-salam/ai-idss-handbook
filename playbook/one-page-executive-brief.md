@@ -33,7 +33,7 @@ If a brief exceeds **450 words**, move detailed valuation grids, data-room excer
 ## 3. Core Tension & Biggest Open Unknown (`Assumption` vs. `Unknown`)
 - **Core Tension:** [Key trade-off, e.g., growth speed vs. FX/covenant downside protection.]
 - **Critical Assumption:** [Single assumption whose failure breaks the thesis.]
-- **Biggest Open Unknown:** [Unverified item + how it is priced, gated, or resolved before funds flow.]
+- **Biggest Open Unknown & VoI Verdict:** [Unverified item + VoI Decision-Flip verdict: Delay to resolve / Gate via CP / Zero VoI.]
 
 ## 4. Options & Trade-Offs
 | Option | Structure / Action | Deterministic Return / Coverage (Layer 2) | Primary Downside & Reversibility |
@@ -77,7 +77,7 @@ Approve **Option A (Modified 60% IDR-Hedged Tranche 1)** rather than the sponsor
 #### 3. Core Tension & Biggest Open Unknown (`Assumption` vs. `Unknown`)
 - **Core Tension:** Headline USD coupon savings versus severe IDR-revenue / USD-debt currency mismatch under emerging-market FX stress (Ch. 5).
 - **Critical Assumption:** Top-3 anchor food-logistics tenants maintain >= 92% utilization through 2027 (`[ILLUSTRATIVE ONLY]`).
-- **Biggest Open Unknowns:** (1) The **Surabaya facility lease addendum remains unsigned** (`Unknown`), and (2) the **collateral land parcel appraisal involves a sponsor-related party** without an independent valuer sign-off (`Unknown`).
+- **Biggest Open Unknowns & VoI Verdict:** (1) The **Surabaya facility lease addendum remains unsigned** (`Unknown` — *High VoI: gate via CP before close*), and (2) the **collateral land parcel appraisal involves a sponsor-related party** without an independent valuer sign-off (`Unknown` — *High VoI: gate via independent MAPPI/RICS appraisal*).
 
 #### 4. Options & Trade-Offs `[ILLUSTRATIVE ONLY]`
 | Option | Structure / Action | Layer 2 Stressed DSCR (+15% FX / +200 bps) | Primary Downside & Reversibility |
@@ -101,3 +101,4 @@ Approve **Option A (Modified 60% IDR-Hedged Tranche 1)** rather than the sponsor
 - [Executive Pocket Playbook Overview](/playbook/)
 - [Pocket Card 1: IC & Due Diligence Question Bank](/playbook/ic-question-bank)
 - [Pocket Card 3: Anti-Hallucination Prompting Cheatsheet](/playbook/anti-hallucination-prompt-cheatsheet)
+- [Pocket Card 4: Strategic Framing, VoI & Bayesian Calibration](/playbook/framing-voi-bayesian-card)

@@ -31,7 +31,7 @@
 
 ### `E-CH09-03` — Effective Challenge, Non-Transferable Accountability & Override Logging (Federal Reserve SR 11-7 / OCC 2011-12)
 - **Citations:**
-  - Board of Governors of the Federal Reserve System (April 2011). *SR 11-7: Supervisory Guidance on Model Risk Management* (jointly issued as OCC Bulletin 2011-12). (`https://contextqa.com/wp-assets/0424851bdbc69546-sr1107a1.pdf`)
+  - Board of Governors of the Federal Reserve System (April 2011). *SR 11-7: Supervisory Guidance on Model Risk Management* (jointly issued as OCC Bulletin 2011-12). (`https://www.federalreserve.gov/supervisionreg/srletters/sr1107a1.pdf`)
   - Cross-referenced with Asia & International regulatory accountability mandates in `research/evidence/regulatory-and-standards-landscape.md` (Singapore MAS FEAT Accountability, Indonesia OJK *Tata Kelola AI Perbankan* 2025, Hong Kong HKMA GenAI Circular & ART, Japan METI/MIC & FSA, EU AI Act Art. 14).
 - **Key Verified Findings:**
   - **Effective Challenge:** The guiding principle of model risk governance—critical evaluation by objective, informed parties possessing competence, authority, and organizational independence from model developers and deal sponsors.
@@ -39,6 +39,10 @@
   - **Override Governance:** Exceptions and overrides of model outputs must follow a documented process—recording **override rationale**, **supporting evidence**, and tracking **override frequency as a Key Risk Indicator (KRI)** to flag either degraded model fit or undisciplined ad-hoc overrides.
 - **Evidence Boundary:** SR 11-7 is US banking supervisory guidance widely adopted as an international benchmark; binding legal obligations in Asian offices depend on local sectoral regulators and corporate governance charters.
 - **Used in Chapter 9 for:** Designing the AI-IDSS RACI Decision Rights Matrix, Override Protocol, and auditable Decision Record.
+
+### `E-CH09-04` — Calibration Scoring & Provenance Linkage (Reused)
+- **Citations:** Brier (1950) & Mellers et al. (2015) (`E-CH02-07` — probabilistic forecast verification via proper scoring rules); W3C PROV-DM (2013) (`E-CH04-05` — structured provenance IDs linking decisions to evidence and model versions).
+- **Used in Chapter 9 for:** Upgrading the Canonical Decision Record with forecast probability bands, Brier-score resolution fields, and override value-add tracking.
 
 ---
 

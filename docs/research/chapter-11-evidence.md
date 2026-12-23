@@ -20,13 +20,12 @@
 ### `E-CH11-02` — Balanced Scorecard: Pairing Leading Drivers with Lagging Outcomes
 - **Primary Authorities:**
   - Robert S. Kaplan & David P. Norton (January–February 1992), *The Balanced Scorecard — Measures That Drive Performance*, *Harvard Business Review*, pp. 71–79; expanded in Kaplan & Norton (1996), *The Balanced Scorecard: Translating Strategy into Action*, Harvard Business School Press.
-  - Cross-referenced operational syntheses: Stratrix KPI Craft (`https://www.stratrix.com/learn/craft/kpi-examples`) and HEFLO Solution Evaluation Guide (`https://www.heflo.com/guides/business-analysis/solution-evaluation/metrics-and-kpis`).
 - **Core Verified Finding:** Effective executive performance systems pair **lagging outcome measures** (results already realized, e.g., underwriting error reduction, realized risk-loss avoidance) with **leading driver measures** (operational drivers of future performance, e.g., Decision Record completeness, evidence-provenance coverage, red-team premortem adherence), while strictly separating both from raw **activity metrics** that merely count effort. Kaplan & Norton emphasize establishing a pre-deployment **baseline before setting targets** and maintaining metric restraint (*"Companies rarely suffer from having too few measures"*).
 - **Handbook Application:** Structures the Chapter 11 *Outcome KPI Template* and the mandatory Days 1–30 pre-pilot baseline measurement rule.
 
 ### `E-CH11-03` — Phased 90-Day Executive Transition & Early-Win Sequencing
 - **Primary Authority:**
-  - Michael Watkins (2003; updated 2013), *The First 90 Days: Proven Strategies for Getting Up to Speed Faster and Smarter*, Harvard Business School Press (verified via executive syntheses: `https://dcsleadership.co.uk/wp-content/uploads/The-First-90-Days-Michael-Watkins-3.pdf` and `https://www.bookey.app/deepreadpdf/first-90-days-summary-by-watkins-michael-watkins.pdf`).
+  - Michael Watkins (2003; updated 2013), *The First 90 Days: Proven Strategies for Getting Up to Speed Faster and Smarter*, Harvard Business School Press.
 - **Core Verified Finding:** Executive transitions succeed when leaders:
   1. Diagnose institutional maturity first using the **STARS model** (*Start-up, Turnaround, Accelerated Growth, Realignment, Sustaining Success*) rather than applying a one-size-fits-all rollout;
   2. **Accelerate Learning & Negotiate Expectations** with the principal sponsor before launching major initiatives;

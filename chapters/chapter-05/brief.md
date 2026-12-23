@@ -67,6 +67,12 @@ Macroeconomic regimes set the external cost of capital, FX translation, and dema
 - **Cases:** Auditing an AI-IDSS macro early-warning feed across ASEAN and North Asia portfolios
 - **Red flags:** Flat country discount rates, lagging GDP triggers, currency-mismatched DCF models
 
+## v2.0 Additions (ADR 0003)
+
+- **Priority Intelligence Requirements (PIRs) & Scenario Planning:** Links Stage 0 decision points to targeted macro/regulatory collection (JP 2-0) and Schoemaker's (1995) predetermined-trends vs. critical-uncertainties scenario axes.
+- **Systems Dynamics Feedback Loops & Delays:** Maps reinforcing FX → rate → credit → demand spirals and reporting delays (Sterman, 2000; Meadows, 2008) so Layer 2 stress tests capture second-order contagion.
+- **Strategic Rival & Sovereign Bargaining Lens:** Applies Schelling's (1960) credible-commitment lens to rival pricing responses and regulatory/concession bargaining, and links KLR noise-to-signal directly to Bayesian PPV.
+
 ## Chapter gate
 - [x] Purpose is clear
 - [x] Primary question is answerable

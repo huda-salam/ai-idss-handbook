@@ -1,8 +1,8 @@
 # Chapter 1: The Advisor Mandate & Investment Decision Architecture
 
-> **Part I — Mandate & Reasoning Discipline**  
+> **Part I — Mandate, Framing & Reasoning Discipline**  
 > **Primary Question:** *What structurally separates an AI-IDSS from business intelligence (BI) dashboards and generative AI chatbots, and how does the executive advisor turn technology into stronger regional investment decisions?*  
-> **Status:** Draft v2.0 (Revised after QA & Red-Team Loop 1 — grounded in DSS/human-factors primary literature and Asia/international governance standards)
+> **Status:** v3.0 (v2.0 Academic Deepening — [ADR 0003](/decisions/0003-v2-academic-and-decision-science-deepening): adds Stage 0 Strategic Framing, Decision Framing Charter & Dietvorst et al. 2015 citation)
 
 ---
 
@@ -23,7 +23,7 @@ If you have 60 seconds before a Regional Investment Committee meeting, keep thre
 When that gap goes unmanaged, two symmetric failure patterns emerge:
 
 - **Over-trust (*automation bias* and *complacency*):** Peer-reviewed human-factors synthesis demonstrates that humans using automated decision aids frequently commit both *omission errors* (missing unflagged risks) and *commission errors* (following faulty recommendations)—and that **this affects both novices and experts** under high workload or multitasking (Parasuraman & Manzey, 2010; *see Evidence Boundary below*). NIST AI RMF 1.0 (2023) similarly warns that users often perceive AI systems as more objective than human judgment, while NIST AI 600-1 (2024) highlights *confabulation*—confidently stated erroneous content—as a core generative AI risk.
-- **Under-trust (*algorithmic aversion* / executive dismissal):** Technical teams deliver dense notebooks or opaque risk scores without framing the capital choice, opportunity cost, or downside boundary. Time-constrained Regional Directors rationally ignore the output and revert purely to intuition.
+- **Under-trust (*algorithmic aversion* / executive dismissal):** Empirical experiments show decision-makers disproportionately abandon algorithmic tools after observing a single error, even when the tool still outperforms unaided human judgment (Dietvorst, Simmons & Massey, 2015, `E-CH01-06`). When technical teams deliver dense notebooks or opaque risk scores without framing the capital choice, opportunity cost, or downside boundary, time-constrained Regional Directors rationally ignore the output and revert purely to intuition.
 
 > **Central Thesis (Book Anchor):** The strategic advantage of AI-IDSS in regional investment and capital industries is not automating capital decisions—it is **raising the quality of reasoning and evidence discipline** between technical teams and executive decision-makers.
 
@@ -52,22 +52,32 @@ Treating four distinct system classes as interchangeable "AI projects" blurs tha
 
 ---
 
-## 3. Mechanism: The Five-Stage Investment Decision Lifecycle
+## 3. Mechanism: The Six-Stage Investment Decision Lifecycle
 
-Extending Simon's (1960) classic *Intelligence → Design → Choice* model to institutional capital governance yields a five-stage **Decision Lifecycle** showing where AI accelerates work and where human control must hold:
+Extending Simon's (1960) classic *Intelligence → Design → Choice* model to institutional capital governance yields a six-stage **Decision Lifecycle**—beginning with **Stage 0 (Strategic Framing)** so teams never ingest data or run models before clarifying the decision problem:
 
 ```text
-[1. Signal Ingestion] ──► [2. Analysis & Scenario Modeling] ──► [3. Option Framing]
-         ▲                                                               │
-         │                                                               ▼
-[5. Decision Record & Feedback] ◄─────────────────────── [4. Executive Decision & HITL Gate]
+[0. Strategic Framing & Constraints] ──► [1. Signal Ingestion] ──► [2. Analysis & Scenario Modeling]
+                  ▲                                                               │
+                  │                                                               ▼
+[5. Decision Record & Feedback] ◄──── [4. Executive Decision & HITL Gate] ◄── [3. Option Framing]
 ```
 
-1. **Signal Ingestion (AI-assisted, governance-gated):** Collects structured portfolio/macro feeds and unstructured filings, news, or due-diligence notes. *Advisor check:* Are freshness thresholds and confidentiality/ACL gates enforced? *(Canonical home: Chapter 4.)*
-2. **Analysis & Scenario Modeling (Hybrid: deterministic math + AI):** Runs deterministic financial models and sensitivity tables alongside AI pattern detection and document synthesis. *Advisor check:* Are financial ratios calculated by deterministic code rather than guessed by an LLM? *(Canonical home: Chapter 3.)*
-3. **Option Framing (Advisor-led, AI-supported):** Converts technical outputs into 2–4 distinct capital options, explicitly separating *Fact*, *Assumption*, *Evidence*, *Inference*, *Interpretation*, *Judgment*, *Recommendation*, and *Unknown*. *(Canonical homes: Chapters 2 & 5.)*
+0. **Strategic Framing, Objectives & Constraints (Advisor + Investment Director, Pre-Collection):** Decomposes the strategic question before intelligence gathering begins—specifying the decision trigger, objective hierarchy, hard vs. soft constraints (IPS limits, risk budget, regulatory red lines), reversibility tier, and Priority Intelligence Requirements (PIRs). *(Captured in the 1-page Decision Framing Charter below.)*
+1. **Signal Ingestion (AI-assisted, governance-gated):** Collects structured portfolio/macro feeds and unstructured filings, news, or due-diligence notes tied to Stage 0 PIRs. *Advisor check:* Are freshness thresholds and confidentiality/ACL gates enforced? *(Canonical home: Chapter 4.)*
+2. **Analysis & Scenario Modeling (Hybrid: deterministic math + AI):** Runs deterministic financial, sensitivity, and VoI models alongside AI pattern detection and document synthesis. *Advisor check:* Are financial ratios calculated by deterministic code rather than guessed by an LLM? *(Canonical home: Chapter 3.)*
+3. **Option Framing (Advisor-led, AI-supported):** Converts technical outputs into 2–4 genuinely distinct capital options using structured option generation and trade-off comparison, explicitly separating *Fact*, *Assumption*, *Evidence*, *Inference*, *Interpretation*, *Judgment*, *Recommendation*, and *Unknown*. *(Canonical homes: Chapters 2 & 8.)*
 4. **Executive Decision & HITL Gate (Human-owned):** The Regional Director or Investment Committee approves, modifies, defers, or rejects the option. *Advisor check:* Does the workflow enforce dedicated review time rather than rubber-stamping? *(Canonical home: Chapter 9.)*
-5. **Decision Record & Feedback Loop (Institutional memory):** Logs the decision, assumptions, counterevidence, and any override rationale so future outcomes calibrate both the system and leadership judgment. *(Canonical homes: Chapters 6 & 8.)*
+5. **Decision Record & Feedback Loop (Institutional memory):** Logs the decision, assumptions, probability bands, counterevidence, and any override rationale so future outcomes calibrate both the system and leadership judgment. *(Canonical homes: Chapters 9 & 11.)*
+
+### Stage 0 Artifact: The 1-Page Decision Framing Charter
+Before launching a Tier 2 or Tier 3 diligence or strategic review, lock six fields with the Investment Director in under 15 minutes:
+1. **Exact Strategic Question & Trigger:** What choice must be made, why now, and what is explicitly *out of scope*?
+2. **Objective Hierarchy:** Primary objective (e.g., risk-adjusted Net IRR / principal preservation / strategic market entry) and secondary objectives (liquidity, DPI, portfolio diversification).
+3. **Hard Constraints vs. Soft Preferences:** Non-negotiable floors/caps (ticket ceiling, FX/country cap, DSCR floor, regulatory/ESG red lines) vs. tradable preferences.
+4. **Reversibility & Materiality Tier:** Is this commitment reversible (Tier 1/2) or hard-to-reverse (Tier 3)?
+5. **Priority Intelligence Requirements (PIRs):** The top 3–5 questions whose answers could actually change the decision (feeding Chapter 2 VoI triage and Chapter 5 collection).
+6. **Named Accountable (`A`) Owner & Decision Deadline:** Single human owner and target committee date.
 
 ### Illustrative Scenario *(Labeled Example — Multi-Asset Asia Allocation)*
 > *Note: The scenario below is a composite illustration to demonstrate mechanism, not an empirical case study.*

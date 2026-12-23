@@ -99,7 +99,7 @@ After reading this handbook, the reader will be able to:
 
 ## 11. Initial Unknowns
 
-- Cross-firm empirical ROI of AI-IDSS deployments in Asian investment offices (to be measured per organization via Chapter 8 baseline metrics).
+- Cross-firm empirical ROI of AI-IDSS deployments in Asian investment offices (to be measured per organization via Chapter 11 baseline metrics).
 - Evolving country-level rules on autonomous *agentic AI* execution in banking/capital markets (active quarterly monitoring item).
 
 ## 12. Intake Decision

@@ -18,8 +18,8 @@
 ### Claims
 | Claim | Type | Evidence required | Canonical source |
 |---|---|---|---|
-| BI dashboards focus on *what happened*, whereas AI-IDSS connects signals, scenario modeling, and option framing for prospective decisions | Definition / Conceptual | DSS & decision-intelligence literature | `research/evidence/chapter-01-evidence.md` (E-CH1-01, E-CH1-02) |
-| Automation bias & confabulation affect both novices and experts unless workflows enforce verification gates | Empirical / Standard | Human-factors & NIST GenAI profile | `research/evidence/chapter-01-evidence.md` (E-CH1-03, E-CH1-04, E-CH1-05) |
+| BI dashboards focus on *what happened*, whereas AI-IDSS connects signals, scenario modeling, and option framing for prospective decisions | Definition / Conceptual | DSS & decision-intelligence literature | `research/evidence/chapter-01-evidence.md` (E-CH01-01, E-CH01-02) |
+| Automation bias & confabulation affect both novices and experts unless workflows enforce verification gates | Empirical / Standard | Human-factors & NIST GenAI profile | `research/evidence/chapter-01-evidence.md` (E-CH01-03, E-CH01-04, E-CH01-05) |
 
 ### Mechanism
 Regional investment decisions share three traits: high capital stakes, incomplete information, and medium-to-long time horizons. AI-IDSS does not replace executive judgment; it accelerates evidence gathering, tests scenarios, and forces hidden assumptions into the open.
@@ -60,6 +60,12 @@ Regional investment decisions share three traits: high capital stakes, incomplet
 - **Concepts:** Advisor Mandate, AI-IDSS Taxonomy, Decision Lifecycle
 - **Cases:** Evaluating a vendor pitch for an AI decision tool
 - **Red flags:** AI projects without a clearly named target decision
+
+## v2.0 Additions (ADR 0003)
+
+- **6-Stage Decision Lifecycle:** Inserts **Stage 0 — Strategic Framing, Objective Hierarchy & Hard/Soft Constraints** ahead of Signal Ingestion (closing Advisory Workflow Steps 1–2).
+- **Decision Framing Charter:** 1-page Stage 0 protocol capturing the strategic question, target objectives, hard constraints, risk budget, reversibility tier, and Priority Intelligence Requirements (PIRs).
+- **Evidence & Cross-Reference Hygiene:** Adds Dietvorst, Simmons & Massey (2015) (`E-CH01-06`) for *Algorithm Aversion* and corrects pre-ADR-0002 downstream chapter numbers (`Ch. 2 & 8`, `Ch. 9 & 11`).
 
 ## Chapter gate
 - [x] Purpose is clear

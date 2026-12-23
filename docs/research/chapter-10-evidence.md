@@ -31,16 +31,25 @@
 
 ### `E-CH10-03` — Concept Drift vs. Structural Economic Regime Shifts (Gama et al., 2014; Hamilton, 1989)
 - **Citations:**
-  - Gama, J., Žliobaitė, I., Bifet, A., Pechenizkiy, M., & Bouchachia, A. (March 2014). *A Survey on Concept Drift Adaptation*. ACM Computing Surveys (CSUR), Vol. 46, No. 4, pp. 1–37. DOI: `10.1145/2523813`. (`https://arxiv.org/html/2412.14297v1`)
-  - Hamilton, J. D. (1989). *A New Approach to the Economic Analysis of Nonstationary Time Series and the Business Cycle*. Econometrica, Vol. 57, No. 2, pp. 357–384. (`https://revistas.unir.net/index.php/ijimai/article/view/281`)
+  - Gama, J., Žliobaitė, I., Bifet, A., Pechenizkiy, M., & Bouchachia, A. (March 2014). *A Survey on Concept Drift Adaptation*. *ACM Computing Surveys (CSUR)*, Vol. 46, No. 4, pp. 1–37. DOI: `10.1145/2523813` (`https://doi.org/10.1145/2523813`).
+  - Hamilton, J. D. (1989). *A New Approach to the Economic Analysis of Nonstationary Time Series and the Business Cycle*. *Econometrica*, Vol. 57, No. 2, pp. 357–384. DOI: `10.2307/1912559` (`https://doi.org/10.2307/1912559`).
 - **Key Verified Findings:**
   - **Concept Drift (`Gama et al., 2014`):** Statistical relationships between input features and target outcomes change over time (suddenly, gradually, incrementally, or recurrently), silently degrading machine-learning models left without continuous monitoring.
   - **Macro Regime Switching (`Hamilton, 1989`):** Economic and financial time series are nonstationary and shift across discrete structural regimes (e.g., low-rate expansion vs. high-rate contraction); models calibrated exclusively on one historical regime fail abruptly when the underlying regime switches.
 - **Evidence Boundary:** Statistical drift detectors catch distribution shifts *after* observations arrive; they cannot predict unprecedented political or regulatory shocks in advance—reinforcing the need for human scenario stress testing.
 - **Used in Chapter 10 for:** Distinguishing routine model/data drift from structural macro regime shifts in the AI-IDSS Failure Mode Catalog.
 
-### `E-CH10-04` — Cross-Chapter Anchors (Reused)
-- **Citations:** Parasuraman & Manzey (2010, `E-CH01-03` — Automation Bias omission & commission errors); Alter & Oppenheimer (2009, `E-CH02-03` — processing fluency illusion); NIST AI RMF 1.0 & NIST AI 600-1 (`regulatory-and-standards-landscape.md` — structured AI red-teaming & TEVV).
+### `E-CH10-04` — Decision Noise & Human-AI Complementarity Limits (Kahneman et al., 2021; Bansal et al., 2021)
+- **Citations:**
+  - Kahneman, D., Sibony, O., & Sunstein, C. R. (2021). *Noise: A Flaw in Human Judgment*. Little, Brown / William Collins.
+  - Bansal, G., Wu, T., Zhou, J., Fok, R., Nushi, B., Kamar, E., Ribeiro, M. T., & Weld, D. S. (2021). *Does the Whole Exceed its Parts? The Effect of AI Explanations on Complementary Team Performance*. *ACM CHI 2021* (`doi:10.1145/3411764.3445717`).
+- **Key Verified Findings:**
+  - **Decision Noise:** Unwanted variability in judgments of the same case across reviewers or occasions erodes decision quality independently of directional bias; *decision hygiene* (independent pre-discussion scoring, structured criteria, delaying holistic intuition) reduces noise.
+  - **Explanation-Induced Over-Reliance:** Empirical CHI experiments show that presenting AI explanations increases human reliance on AI recommendations *both when the AI is right and when the AI is wrong*, preventing true complementary team performance unless independent judgment is enforced first.
+- **Used in Chapter 10 for:** Adding Decision Noise Hygiene and warning against treating fluent LLM explanations as a safeguard against automation bias.
+
+### `E-CH10-05` — Cross-Chapter Anchors (Reused)
+- **Citations:** Parasuraman & Manzey (2010, `E-CH01-03` — Automation Bias omission & commission errors); Dietvorst, Simmons & Massey (2015, `E-CH01-06` — Algorithm Aversion); Alter & Oppenheimer (2009, `E-CH02-03` — processing fluency illusion); NIST AI RMF 1.0 & NIST AI 600-1 (`regulatory-and-standards-landscape.md` — structured AI red-teaming & TEVV).
 
 ---
 

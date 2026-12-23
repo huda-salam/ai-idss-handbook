@@ -1,6 +1,6 @@
 # Chapter 5: Country Macroeconomics, Sector Microeconomics & AI-IDSS Signal Transmission
 
-> **Status:** v2.1 (QA Pass + Evergreen Radar — [Review 005](/reviews/review-005-chapter-05)) | **Part III:** Core Business: Macro-Micro Economics & Investment Mechanics in Asia | **Evidence Basis:** [Chapter 5 Evidence Review](/research/chapter-05-evidence)
+> **Status:** v3.0 (v2.0 Academic Deepening — [ADR 0003](/decisions/0003-v2-academic-and-decision-science-deepening): adds PIRs, Scenario Planning Axes, Systems Dynamics Feedback Loops & Strategic Rival/Sovereign Bargaining) | **Part III:** Core Business: Macro-Micro Economics & Investment Mechanics in Asia | **Evidence Basis:** [Chapter 5 Evidence Review](/research/chapter-05-evidence)
 
 ---
 
@@ -82,6 +82,13 @@ Every EWS threshold in an AI-IDSS faces a mathematical trade-off formalized by K
 - **Loose (sensitive) thresholds** catch a high proportion of crises early, but generate frequent **false alarms** (high noise), causing executive alert fatigue (Ch. 8).
 - **Tight (conservative) thresholds** minimize false alarms, but risk **missing genuine crises** until liquidity has already dried up.
 
+**Bayesian Bridge to Alert Reliability:** Under Bayes' rule (Ch. 2, Ch. 8), an EWS alert's **Positive Predictive Value (PPV)** depends jointly on its noise-to-signal ratio *and* the base-rate frequency of crises. Because sovereign or currency crises are rare, even a sensitive single indicator produces mostly false alarms—which is why composite confirmation is mathematically mandatory.
+
+### 3.5 Priority Intelligence Requirements (PIRs) & Scenario Planning Axes
+Macro feeds overwhelm executive offices unless anchored in **Priority Intelligence Requirements (PIRs)** (`E-CH05-05`, Joint Publication 2-0)—explicit collection priorities tied directly to Stage 0 investment decision points (Ch. 1). Once PIRs focus Layer 1 feeds, apply **Paul Schoemaker's (1995) Scenario Planning discipline** (`E-CH05-05`) before running Layer 2 valuation sheets:
+1. Separate **predetermined elements** (e.g., sovereign debt maturity walls, contracted concession expiry dates, demographic shifts) from **critical uncertainties** (e.g., central-bank FX defense posture, bilateral tariff escalation, domestic subsidy reform).
+2. Cross the top two independent critical uncertainties to build **3–4 internally consistent regional scenarios**—ensuring Layer 2 models test coherent economic regimes rather than impossible combinations (e.g., assuming a severe FX crash while keeping domestic borrowing rates flat).
+
 ::: warning Red Flag — Single-Indicator Triggers
 If a vendor or internal team pitches an AI-IDSS alert triggered by a single macro threshold (for example, *"alert when inflation > 5%"*), reject the design. Single-metric alerts either flood leadership with noise or miss multi-factor stress. Require **composite triggers** (e.g., simultaneous deterioration in RER deviation, M2/reserves, and sovereign spreads) paired with explicit historical false-alarm rates.
 :::
@@ -139,6 +146,11 @@ Country macroeconomics tell you *what shock hit the economy*; sector microeconom
 | **5. Rivalry Among Existing Competitors** | High fixed costs, slow growth, undifferentiated products, high exit barriers | **Price rivalry** is zero-sum (destroying industry margins), whereas non-price differentiation can remain positive-sum (`E-CH05-03`) | Gross margin dispersion across peers; SG&A / discounting intensity |
 
 **Dynamic Structure & Asian Regulatory Nuance (`E-CH05-03` + `Operational Inference`):** Industry structure is not static—regulatory shifts, technology, and new entrants alter force intensity over time (`E-CH05-03`). Across many Asian sectors (utilities, banking, healthcare, digital platforms, natural resources), **government pricing caps, local-content rules, or tariff policy** can instantaneously override commercial pricing power. An AI-IDSS must therefore track regulatory and policy-draft feeds alongside commercial unit economics.
+
+### 5.1 Systems Dynamics Feedback Loops & Strategic Counterparty Interaction
+Macro shocks do not propagate in a straight line, and competitors or regulators do not sit passively while your portfolio company adjusts prices (`E-CH05-06`):
+- **Reinforcing Feedback Loops & Delays (Sterman, 2000; Meadows, 2008):** In emerging Asian markets, an FX depreciation raises imported inflation, forcing central-bank rate hikes, which tighten domestic bank credit, slow customer receivables (DSO), and trigger corporate defaults that further weaken bank lending—a reinforcing spiral masked by 1–2 quarter reporting delays. Map causal loops explicitly so Layer 2 stress tests capture *second-order* contagion rather than isolated single-variable shocks.
+- **Strategic Rival & Sovereign Bargaining (Schelling, 1960):** Before assuming a portfolio company can pass through a 15% cost hike or expand capacity profitably, map **counterparty incentives**: *Will a well-funded rival match or undercut prices to gain share? Does a sudden margin windfall invite a sovereign export levy or tariff cap?* Treat strategic actors as responsive players with payoffs, never passive background constants.
 
 ---
 

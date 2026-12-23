@@ -58,6 +58,12 @@ Executive communication runs in two modes: *pull* (decision memos ahead of commi
 - **Cases:** Preparing a regional Investment Committee brief
 - **Red flags:** Memos missing *what would change our mind* triggers
 
+## v2.0 Additions (ADR 0003)
+
+- **Strategy Generation Table:** Adds Howard's (1988) structured method to generate genuinely distinct multi-lever alternatives (closing Advisory Workflow Step 6).
+- **Non-False-Precision MCDA Trade-Off & Dominance Protocol:** Operationalizes Keeney & Raiffa (1976) to eliminate dominated options and compare financial vs. non-financial trade-offs without arbitrary weighted-sum theater (closing Step 11).
+- **Bayesian Base-Rate Fallacy & VoI Memo Gate:** Connects KLR noise-to-signal directly to Bayesian Positive Predictive Value (PPV) in §4.1 and surfaces VoI decision-flip status inside the Decision Memo template.
+
 ## Chapter gate
 - [x] Purpose is clear
 - [x] Primary question is answerable

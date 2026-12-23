@@ -1,6 +1,6 @@
-# Executive Pocket Playbook (v1.1)
+# Executive Pocket Playbook (v2.0)
 
-> **Release:** v1.1 Companion | **Audience:** Special Assistant to the Regional Director / AI-IDSS Strategy & Intelligence Advisor | **Prep Window:** 2–4 Minutes per Card
+> **Release:** v2.0 Companion ([ADR 0003](/decisions/0003-v2-academic-and-decision-science-deepening)) | **Audience:** Special Assistant to the Regional Director / AI-IDSS Strategy & Intelligence Advisor | **Prep Window:** 2–4 Minutes per Card
 
 ---
 
@@ -8,7 +8,7 @@
 
 The [AI-IDSS Handbook](/chapters/chapter-01/) spans 11 chapters across 5 parts—built for deep institutional architecture, macro-micro rigor, and regulatory alignment. Before a live Investment Committee (IC) vote, portfolio covenant review, or rapid regional briefing, however, an advisor rarely has an hour to re-read technical chapters.
 
-This **Executive Pocket Playbook** distills the handbook's highest-leverage controls into **three plug-and-play field cards** designed for **2–4 minute pre-meeting execution**. Every card enforces the full Book OS epistemic taxonomy (`Fact`, `Assumption`, `Evidence`, `Inference`, `Interpretation`, `Judgment`, `Recommendation`, `Unknown`), the 3-tier governance model (`Tier 1` / `Tier 2` / `Tier 3`), and single-owner human accountability (`A`).
+This **Executive Pocket Playbook** distills the handbook's highest-leverage controls into **four plug-and-play field cards** designed for **2–4 minute pre-meeting execution**. Every card enforces the full Book OS epistemic taxonomy (`Fact`, `Assumption`, `Evidence`, `Inference`, `Interpretation`, `Judgment`, `Recommendation`, `Unknown`), the 3-tier governance model (`Tier 1` / `Tier 2` / `Tier 3`), and single-owner human accountability (`A`).
 
 ---
 
@@ -19,6 +19,7 @@ This **Executive Pocket Playbook** distills the handbook's highest-leverage cont
 | **Challenge a deal deck, IC memo, or portfolio update live** | [Pocket Card 1: IC & Due Diligence Question Bank](/playbook/ic-question-bank) | 2–3 min | Ch. 5 (Macro/Micro), Ch. 6 (Underwriting), Ch. 7 (Portfolio & Exit), Ch. 9 (HITL), Ch. 10 (Red-Teaming) |
 | **Compress complex analysis into an executive-ready decision note** | [Pocket Card 2: 1-Page Executive Brief Template](/playbook/one-page-executive-brief) | 3–4 min | Ch. 2 (Epistemic Discipline), Ch. 5–7 (Core Investment), Ch. 8 (Decision Memos), Ch. 9 (Decision Records) |
 | **Run fast, safe LLM triage, citation checks, or premortems** | [Pocket Card 3: Anti-Hallucination Prompting Cheatsheet](/playbook/anti-hallucination-prompt-cheatsheet) | 2–3 min | Ch. 2 (Evidence Boundaries), Ch. 3 (RAG & Layer 2), Ch. 4 (Data Governance), Ch. 10 (Premortem) |
+| **Frame a decision, triage `Unknown`s via VoI, or run a Bayesian update** | [Pocket Card 4: Strategic Framing, VoI & Bayesian Calibration](/playbook/framing-voi-bayesian-card) | 2–3 min | Ch. 1 (Stage 0), Ch. 2 (VoI, Bayes, ACH), Ch. 6 (Reference Class), Ch. 8 (Strategy Table), Ch. 9 (Brier Calibration) |
 
 ---
 

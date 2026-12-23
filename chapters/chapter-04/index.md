@@ -2,7 +2,7 @@
 
 > **Part II — Technical Architecture & Data**  
 > **Primary Question:** *What data governance, signal quality, and security controls must be active in Layer 1 before an AI-IDSS touches live regional portfolio or deal data?*  
-> **Status:** Draft v2.0 (Revised after QA & Red-Team Loop 1 — adds Shadow AI & DLP boundary control alongside RAG pre-retrieval ACLs)
+> **Status:** v3.0 (v2.0 Academic Deepening — [ADR 0003](/decisions/0003-v2-academic-and-decision-science-deepening): adds W3C PROV-DM Provenance, Scoped Asian Entity Ontology & Reference-Class Store)
 
 ---
 
@@ -47,6 +47,13 @@ The global gold standard for financial risk data is the Basel Committee on Banki
 - **Completeness (Principle 4):** All material risk exposures across legal entities and geographies must be captured—no silent blind spots in joint ventures or offshore SPVs.
 - **Timeliness Under Normal & Stress Conditions (Principle 5):** Freshness thresholds are not static. Monthly lag may be acceptable for steady-state private equity monitoring, whereas liquidity, FX, and counterparty exposures require **intraday or rapid-stress refresh** during market dislocations.
 - **Third-Party Parity (§19):** BCBS 239 explicitly applies to **processes outsourced to third parties**—matching Asian supervisory expectations (OJK 2025, MAS FEAT, HKMA ART 2026) that vendor data or cloud AI never dilutes institutional accountability.
+
+### 2.1 W3C PROV-DM Provenance, Scoped Entity Ontology & Reference-Class Store
+To operationalize BCBS 239 lineage across unstructured deal rooms and Layer 2 engines (`E-CH04-05`), Layer 1 implements three lightweight knowledge-engineering structures:
+
+1. **W3C PROV-DM Provenance Graph (2013):** Every derived metric or memo claim records three linked primitives—**Entity** (source filing, contract version, or computed table), **Activity** (extraction, FX conversion, Layer 2 stress run), and **Agent** (specific pipeline version, analyst, or named reviewer). Supervisors and auditors can trace any boardroom figure back to its exact origin in one query.
+2. **Scoped Asian Corporate/SPV/Guarantor Ontology (Gruber, 1993):** Directly remedies Signal Trap #4 (*Unreconciled Entity Drift*) across regional conglomerates by maintaining canonical entity IDs and directed relationships (`Parent → Operating Sub → Offshore SPV → Guarantor → Related Party → Facility Covenant`). Both the relational store and Layer 1–2 GraphRAG (Ch. 3) inherit identical pre-retrieval ACLs.
+3. **Governed Reference-Class Store:** Maintains anonymized historical base-rate tables (e.g., actual vs. underwriting capex overruns, exit-multiple dispersion, and default recovery rates by sector/country) so Layer 2 can automatically supply an objective **Outside View** during underwriting (Ch. 6) without leaking deal-level MNPI.
 
 ---
 

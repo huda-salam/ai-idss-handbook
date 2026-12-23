@@ -2,7 +2,7 @@
 
 > **Part II — Technical Architecture & Data**  
 > **Primary Question:** *How should data, deterministic scenario engines, retrieval (RAG), and decision interfaces be layered so an AI-IDSS remains auditable, accurate, and secure?*  
-> **Status:** Draft v2.0 (Revised after QA & Red-Team Loop 1 — adds Unit/Definition Extraction Drift guardrail and Asia multilingual/scanned deal-room reality)
+> **Status:** v3.0 (v2.0 Academic Deepening — [ADR 0003](/decisions/0003-v2-academic-and-decision-science-deepening): adds 3-Layer × 6-Function Matrix, Deterministic Decision-Science Engine, Hybrid Entity GraphRAG & Orchestrator Contract)
 
 ---
 
@@ -50,6 +50,18 @@ A resilient AI-IDSS enforces **separation of concerns** so that when an output l
 - **Auditability:** Supervisors (OJK, MAS, HKMA, Japan FSA) increasingly ask institutions to trace how an AI-assisted recommendation was produced. Layered logs show exact source versions (Layer 1), exact mathematical formulas run (Layer 2), and who approved the output (Layer 3).
 - **Model Portability:** Foundation models change every 6–12 months. When business logic, deterministic models, and data permissions live outside the LLM prompt, you can swap models without rebuilding your governance.
 
+### 1.1 Validating Six Advisory Functions Across the 3-Layer Stack
+A common design temptation is expanding the software stack into six separate sequential layers—one per advisory function. **Do not build a 6-layer software stack:** it multiplies latency and splits governance ownership. Instead, map all **six advisory capabilities** cleanly onto the canonical **3-Layer Execution Stack**:
+
+| Advisory Capability | Primary Layer Home | Concrete AI-IDSS Subsystem |
+|---|---|---|
+| **(A) Strategic Intelligence** | Layer 1 + Layer 2 | PIR collection feeds, Admiralty source-reliability metadata, ACH hypothesis workspace, regulatory gazette trackers (Ch. 2, Ch. 5). |
+| **(B) Investment Intelligence** | Layer 2 | Deterministic CRP/$\lambda$, DCF/$\text{RR}$, ILPA returns, DSCR stress, Altman EMS, real-option & portfolio CVaR engines (Ch. 5–7). |
+| **(C) Decision Science** | Layer 2 + Layer 3 | **Deterministic Decision-Science Engine** (Tornado/global sensitivity, VoI Decision-Flip, banded Bayesian updater) + Strategy Table & MCDA trade-off UI (Ch. 2, Ch. 8). |
+| **(D) Knowledge & Evidence** | Layer 1 | BCBS 239 lineage, **W3C PROV-DM provenance graph**, and **Scoped Entity Knowledge Graph** under pre-retrieval ACLs (Ch. 4). |
+| **(E) AI Reasoning & Orchestration** | Layer 2 | Hybrid Vector + GraphRAG retrieval, **State-Machine Orchestrator** with typed JSON handoffs, and automated **Citation Verifier**. |
+| **(F) Governance & Human Oversight** | Layer 3 | Blind-first-pass pre-AI input capture, 3-tier HITL/HOTL gates, immutable Decision Records, and Brier/override calibration telemetry (Ch. 9–11). |
+
 ---
 
 ## 2. Separating Four Distinct Functions: Retrieval, Math, Reasoning & Action
@@ -71,15 +83,20 @@ In *Seven Failure Points When Engineering a Retrieval Augmented Generation Syste
 
 > **Asia Deal-Room Reality:** Regional investment data rooms routinely mix English term sheets with local-language statutory filings (Indonesian, Vietnamese, Japanese, Thai, or Chinese), scanned permits, and complex multi-currency financial tables. Naive fixed-size text chunking breaks table headers and local-language definitions; production Layer 1–2 ingestion requires table-aware parsing, OCR verification flags, and explicit language/currency metadata.
 
+### 2.1 Hybrid Retrieval: Why Flat Vector RAG Needs a Scoped Entity Knowledge Graph
+Flat vector search excels at localized lookup (*"What is the DSCR covenant in Facility Agreement §7.2?"*), but empirical research shows it struggles with global, multi-hop corpus questions (Edge et al., 2024, `E-CH03-06`)—such as *"Which of our portfolio companies across Indonesia and Vietnam share a common promoter, offshore guarantor, or regulated utility supplier?"*
+
+Pairing vector/BM25 retrieval with a **Scoped Entity Knowledge Graph (Hybrid GraphRAG)** anchored in an explicit domain ontology (Gruber, 1993, `E-CH03-06`; governed in Ch. 4) solves multi-hop corporate-structure queries. Keep the graph strictly scoped to **five high-value entity classes**—*Legal Entities/SPVs, Sponsors/Related Parties, Facilities/Covenants, Countries/Regulators, and Decision Records*—enforcing identical pre-retrieval ACLs across both vector and graph queries.
+
 ---
 
-## 3. The Scenario & Sensitivity Engine
+## 3. The Deterministic Decision-Science & Scenario Engine
 
-For regional investment decisions, static point forecasts are dangerous. A mature AI-IDSS pairs its retrieval layer with a **Scenario & Sensitivity Engine** inside Layer 2:
+For regional investment decisions, static point forecasts and ad-hoc 2-factor shocks are insufficient. A mature Layer 2 pairs its retrieval pipeline with a **Deterministic Decision-Science & Scenario Engine** governed by a strict **State-Machine Orchestrator Contract**:
 
 1. **Structured Parameter Extraction & Unit Gate:** The LLM extracts candidate contractual terms (e.g., interest-rate floor, FX denomination, capex schedule) from deal-room PDFs **with exact page/clause citations**, mandatory currency/unit schema validation (e.g., IDR billions vs. USD millions; GAAP EBITDA vs. Adjusted EBITDA), and human verification before entering the model—preventing *precisely wrong* deterministic outputs caused by mis-extracted inputs.
-2. **Deterministic Stress Execution:** Verified parameters feed into a deterministic financial model that computes *Base Case*, *Downside Case*, and *Macro Shock* matrices (e.g., +150 bps regional rate hike, 12% local-currency depreciation, 10% occupancy drop).
-3. **Traceable Narrative Synthesis:** The LLM receives the locked output table from the deterministic engine and drafts the executive summary—prohibited from inventing or modifying numbers outside the computed table.
+2. **Tornado Ranking & Global Interaction Sensitivity (`E-CH03-05`):** Per Borgonovo & Plischke (2016), one-at-a-time shocks miss non-linear interaction effects. Layer 2 first runs a **Tornado Sensitivity Chart** identifying the top 3–5 assumptions driving NPV/DSCR variance, then executes joint multi-factor stress grids (e.g., simultaneous +150 bps rate hike + 12% FX depreciation + 2-quarter pass-through lag) plus deterministic VoI Decision-Flip and banded Bayesian updates (Ch. 2).
+3. **Typed State-Machine Orchestration & Citation Verifier:** Rather than letting an unconstrained agent loop freely, enforce typed JSON handoffs (`RAG Extraction → Unit/Schema Validator → Deterministic Math Engine → Grounded Narrative Synthesizer → Automated Citation Verifier`). The Citation Verifier checks that every number and legal clause in the Layer 3 draft matches a locked Layer 2 output or verbatim Layer 1 quote before rendering—blocking arithmetic drift and citation laundering automatically.
 
 ---
 

@@ -58,6 +58,11 @@ Human oversight scales with materiality and irreversibility: the higher the capi
 - **Cases:** Documenting a Regional Director's override of an AI risk flag
 - **Red flags:** Missing named human decision owner
 
+## v2.0 Additions (ADR 0003)
+
+- **Official Federal Reserve SR 11-7 Reference:** Replaces third-party mirror (`REF-04`) with the official `federalreserve.gov` URL.
+- **Calibrated Decision Record & Override Value-Add:** Adds structured *Probabilistic Forecast Band*, *Reference Class Benchmark*, *W3C PROV-DM Lineage ID*, and *Outcome Resolution / Brier Score* fields (Brier, 1950; Mellers et al., 2015) plus quarterly tracking of whether human overrides added or destroyed value relative to Layer 2 baselines.
+
 ## Chapter gate
 - [x] Purpose is clear
 - [x] Primary question is answerable

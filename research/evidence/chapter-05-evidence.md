@@ -53,8 +53,25 @@
 ### `E-CH05-04` — Cross-Chapter Architecture & Data Foundations (Reused)
 - **Citations:**
   - BCBS 239 (Jan 2013) — Timeliness, accuracy, and lineage for risk-data aggregation (`research/evidence/chapter-04-evidence.md`, `E-CH04-01`).
-  - Gao et al. (2023) PAL (`arXiv:2211.10435`) — Offloading arithmetic and quantitative valuation shocks to deterministic code rather than LLM token prediction (`research/evidence/chapter-03-evidence.md`, `E-CH03-03`).
+  - Gao et al. (2023) PAL (`arXiv:2211.10435`) — Offloading arithmetic and quantitative valuation shocks to deterministic code rather than LLM token prediction (`research/evidence/chapter-03-evidence.md`, `E-CH03-02`).
 - **Used in Chapter 5 for:** Grounding the **Macro-Micro Signal Transmission Matrix** across Layer 1 (freshness SLAs), Layer 2 (deterministic CRP/WACC/margin shock engine), and Layer 3 (calibrated EWS alerts).
+
+### `E-CH05-05` — Priority Intelligence Requirements (PIRs) & Scenario Planning
+- **Citations:**
+  - Joint Chiefs of Staff, *Joint Publication (JP) 2-0: Joint Intelligence* (2013 / 2022) — defines Priority Intelligence Requirements (PIRs) tied directly to executive decision points so scarce collection focuses on decision-changing indicators.
+  - Schoemaker, P. J. H. (1995). *Scenario Planning: A Tool for Strategic Thinking*. *Sloan Management Review*, 36(2):25–40 (Semantic Scholar Corpus ID `53976967`).
+- **Key Verified Findings:** Effective scenario planning separates *predetermined elements* (e.g., debt maturity walls, demographics) from *critical uncertainties* (e.g., FX regime stability, tariff policy) to construct 3–4 internally consistent, bounded futures rather than naive single-variable variations.
+- **Evidence Boundary:** Scenarios map structural coherence, not exact forecast probabilities; pair with Layer 2 break-point stress testing.
+- **Used in Chapter 5 for:** Structuring macro-micro intelligence collection (PIRs) and regional scenario axes before underwriting.
+
+### `E-CH05-06` — System Dynamics Feedback Loops & Strategic Interaction
+- **Citations:**
+  - Sterman, J. D. (2000). *Business Dynamics: Systems Thinking and Modeling for a Complex World*. McGraw-Hill.
+  - Meadows, D. H. (2008). *Thinking in Systems: A Primer*. Chelsea Green Publishing.
+  - Schelling, T. C. (1960). *The Strategy of Conflict*. Harvard University Press (ISBN `978-0674840317`).
+- **Key Verified Findings:** Complex economic systems exhibit **reinforcing and balancing feedback loops**, **stock-and-flow accumulations**, **information/perception delays**, and **policy resistance**; strategic actors (rivals, regulators, sovereigns) adjust behavior in response to credible commitments and incentives rather than remaining passive.
+- **Evidence Boundary:** Used strictly as a qualitative causal-loop and incentive-mapping lens to parameterize Layer 2 joint stress cases—not as uncalibrated differential-equation simulations.
+- **Used in Chapter 5 for:** Mapping reinforcing FX–rate–credit–demand spirals and rival/regulatory strategic responses.
 
 ---
 

@@ -1,6 +1,6 @@
 # Chapter 6: Investment Economics, Deal Sourcing & Underwriting (Pre-Investment)
 
-> **Status:** v2.0 (QA Pass — [Review 006](/reviews/review-006-chapter-06)) | **Part III:** Core Business: Macro-Micro Economics & Investment Mechanics in Asia | **Evidence Basis:** [Chapter 6 Evidence Review](/research/chapter-06-evidence)
+> **Status:** v3.0 (v2.0 Academic Deepening — [ADR 0003](/decisions/0003-v2-academic-and-decision-science-deepening): adds Merton Structural Credit Asymmetry, Real Options, Winner's Curse & Adverse Selection, Reference Class Forecasting, Tornado Drivers & Non-Financial Scorecard) | **Part III:** Core Business: Macro-Micro Economics & Investment Mechanics in Asia | **Evidence Basis:** [Chapter 6 Evidence Review](/research/chapter-06-evidence)
 
 ---
 
@@ -11,7 +11,7 @@
 - **Executive Takeaway:** Never let an AI-IDSS blur *screening scores* with *underwriting approval*. Advisors must audit four evergreen pillars before any IC vote: (1) **cash conversion & working-capital integrity** (adjusted EBITDA vs. real free cash flow), (2) **terminal-value reinvestment discipline** ($\text{RR} = g / \text{ROIC}$), (3) **return triangulation** (Gross vs. Net IRR, MOIC/TVPI, and DPI, adjusted for subscription lines), and (4) **downside coverage floor** (DSCR under rate and FX stress).
 
 ::: tip Evidence Boundary
-DCF terminal-value reinvestment mechanics are grounded in Damodaran (NYU Stern, `E-CH06-01`); private-market return triangulation (IRR, TVPI/MOIC, DPI, RVPI) and subscription-line distortion rules are grounded in ILPA Reporting Standards and Principles 3.0 (`E-CH06-02`); credit cash-conversion and DSCR coverage mechanics are grounded in institutional private-lending diligence practice (`E-CH06-03`). Firm-specific hurdle rates, undisclosed off-book liabilities, and local-court collateral enforceability are flagged as `Unknown` and require mandate-specific and legal verification.
+DCF terminal-value reinvestment mechanics are grounded in Damodaran (NYU Stern, `E-CH06-01`); private-market return triangulation (IRR, TVPI/MOIC, DPI, RVPI) and subscription-line distortion rules are grounded in ILPA Reporting Standards and Principles 3.0 (`E-CH06-02`); structural credit payoff asymmetry and coverage-before-leverage mechanics are grounded in Merton (1974, *Journal of Finance*, `E-CH06-03`); real options, competitive auctions/winner's curse, adverse selection, and reference class forecasting are grounded in Dixit & Pindyck (1994), Milgrom & Weber (1982), Thaler (1988), Akerlof (1970), Jensen & Meckling (1976), Kahneman & Lovallo (1993), and Flyvbjerg (2006) (`E-CH06-04`). Firm-specific hurdle rates, undisclosed off-book liabilities, and local-court collateral enforceability are flagged as `Unknown` and require mandate-specific and legal verification.
 :::
 
 ---
@@ -67,7 +67,7 @@ If a team feeds a teaser deck into an LLM and asks for an *"Investment Score (1�
 
 ## 4. Core Valuation & Return Mechanics (What AI Must Calculate Deterministically)
 
-Per Chapter 3 (`E-CH03-03`), LLMs must never compute financial valuation or return metrics via token prediction. All four engines below belong strictly in **Layer 2 deterministic code or audited spreadsheet templates**, while LLMs/RAG assist only with extracting inputs and surfacing assumptions.
+Per Chapter 3 (`E-CH03-02`), LLMs must never compute financial valuation or return metrics via token prediction. All four engines below belong strictly in **Layer 2 deterministic code or audited spreadsheet templates**, while LLMs/RAG assist only with extracting inputs and surfacing assumptions.
 
 ### 4.1 Intrinsic Valuation (DCF) & Terminal Value Discipline
 Discounted Cash Flow (DCF) values an operating asset as the present value of its expected future cash flows discounted at its risk-adjusted cost of capital (inheriting the currency-consistent WACC, CRP, and company-specific $\lambda$ from Ch. 5).
@@ -97,12 +97,28 @@ In private equity, growth equity, and infrastructure, **ILPA Reporting Standards
 1. **Gross vs. Net Separation:** Deal-level *Gross* IRR/MOIC excludes management fees, fund expenses, and carried interest; always demand *Net* investor-level metrics alongside Gross figures when evaluating track records or fund commitments.
 2. **Subscription-Line Distortion:** Delaying LP capital calls with fund-level credit lines mechanically boosts early reported IRR (ILPA cites an empirical analysis of 498 funds showing a median **+206 bps** IRR boost by year 3 for funds with $\text{TVPI} > 1.0\times$) without creating a single dollar of extra operational value. Always require **Net IRR and Net TVPI both with and without subscription-line impact**.
 
-### 4.4 Credit & Downside Underwriting: Cash Conversion, NWC & Coverage Before Leverage
-Even in equity deals, thinking like a senior lender protects against permanent capital loss (`E-CH06-03`):
+### 4.4 Structural Credit Asymmetry & Downside Underwriting: Cash Conversion, NWC & Coverage Before Leverage
+Even in equity deals, thinking like a senior lender protects against permanent capital loss. **Robert Merton's (1974) structural credit model** (`E-CH06-03`) establishes why credit underwriting is fundamentally asymmetric: corporate debt is economically equivalent to risk-free debt minus a **put option on the firm's assets** written to equity holders. Lenders earn capped contractual coupon upside while absorbing full downside loss if enterprise value falls below the debt threshold. Consequently:
 - **Cash Conversion & Working-Capital Integrity:** Adjusted EBITDA is not cash. Lenders strip out unfinanced maintenance capex, cash taxes, and working-capital swings to measure real cash available for debt service (CFADS). In M&A, always verify **Normalized Net Working Capital (NWC Peg)**—sellers sometimes stretch supplier payables or accelerate receivables just before closing to artificially inflate closing cash.
 - **DSCR vs. ICR:** The **Debt Service Coverage Ratio (DSCR)** includes **scheduled principal amortization** in the denominator—not just interest (`E-CH06-03`):
   $$\text{DSCR} = \frac{\text{EBITDA} - \text{Unfinanced Maintenance CapEx} - \text{Cash Taxes} }{\text{Cash Interest} + \text{Scheduled Principal Amortization} }$$
-- **Coverage Fails Before Leverage Under Rate Shocks (`Evidence`, `E-CH06-03`):** When floating interest rates rise (Ch. 5), a borrower's balance-sheet leverage ($\text{Net Debt} / \text{EBITDA}$) looks unchanged while **DSCR and ICR compress immediately**. Every Layer 2 underwriting engine must therefore run a joint **revenue + rate + FX shock grid** to find the exact break-point where $\text{DSCR} < 1.0\times$.
+- **Coverage Fails Before Leverage Under Rate Shocks (`E-CH06-03`):** When floating interest rates rise (Ch. 5), a borrower's balance-sheet leverage ($\text{Net Debt} / \text{EBITDA}$) looks unchanged while **DSCR and ICR compress immediately**. Every Layer 2 underwriting engine must therefore run a **Tornado sensitivity ranking** (Borgonovo & Plischke, 2016, `E-CH03-05`) followed by a joint **revenue + rate + FX shock grid** to find the exact break-point where $\text{DSCR} < 1.0\times$.
+
+### 4.5 Four Underwriting Discipline Shields (Real Options, Auctions, Adverse Selection & Base Rates)
+Standard DCF spreadsheets miss four structural realities of Asian capital markets (`E-CH06-04`):
+
+1. **Reference Class Forecasting (*Outside View* — Kahneman & Lovallo, 1993; Flyvbjerg, 2006):** Deal teams naturally adopt an *inside view* anchored in management's bottom-up hockey stick. Before accepting projected capex timelines, ramp-up margins, or exit multiples, pull the **Layer 1 Reference-Class Store (Ch. 4)** distribution of comparable regional projects and require explicit evidence for any assumption exceeding the historical median.
+2. **Real Options & Contractual Staged Commitment (Dixit & Pindyck, 1994):** When capital outlays are irreversible and uncertainty is high, structuring **contractual staged tranches, conditions precedent (CPs), or abandonment/put rights** creates tangible economic value by preserving the right to wait for VoI resolution (Ch. 2). *Strict guardrail:* never let a deal team attach an unpriced "strategic option value" plug to justify overpaying in an illiquid deal—real options count only when written into enforceable deal terms.
+3. **Competitive Auctions & The Winner's Curse (Milgrom & Weber, 1982; Thaler, 1988):** In competitive Asian M&A and infrastructure auctions, winning selects the bidder with the most upward-biased valuation error. Underwriting models must explicitly **shade bids downward** as bidder count and valuation uncertainty rise, and lock a pre-auction walk-away price before competitive momentum takes over.
+4. **Adverse Selection & Agency Screening (Akerlof, 1970; Jensen & Meckling, 1976):** Sellers and local promoters systematically hold private information about customer churn, deferred capex, or related-party leakage. Rather than relying solely on narrative assurances in a VDR, convert suspected information asymmetries into **contractual screening devices**—earn-outs, escrow holdbacks, NWC pegs, arm's-length related-party covenants, and independent audit conditions.
+
+### 4.6 Structured Non-Financial & Strategic Impact Scorecard
+To ensure non-financial implications are evaluated systematically alongside Layer 2 DCF/DSCR outputs (rather than buried as ad-hoc caveats), score every Tier 2/3 deal qualitatively (*Strong / Adequate / Fragile / Unknown*) across five dimensions:
+1. **Strategic Optionality & Real-Option Value:** Does the deal unlock staged expansion or asymmetric downside protection?
+2. **Regulatory & Political Durability:** Exposure to licensing renewals, price caps, or cross-border policy shifts (Ch. 5).
+3. **Governance & Promoter Integrity:** Related-party transparency, minority veto rights, and alignment of incentives.
+4. **Portfolio Synergy & Concentration Impact:** Does it diversify or compound existing regional FX/sector/guarantor concentrations (Ch. 7)?
+5. **Execution & Organizational Bandwidth:** Management and advisor capacity required post-close to deliver the value-creation plan.
 
 ---
 

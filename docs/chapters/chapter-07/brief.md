@@ -62,6 +62,13 @@ Post-investment management closes the loop opened in underwriting (Ch. 6): the A
 - **Cases:** Detecting a regional portfolio company's FX refinancing squeeze two quarters before covenant breach
 - **Red flags:** Relying solely on lagged quarterly financial statements, ignoring cross-portfolio correlation
 
+## v2.0 Additions (ADR 0003)
+
+- **Verified Altman Emerging Market Score (EMS / Z''-Score):** Anchors `E-CH07-02` in Altman (2005, *Emerging Markets Review*) with the explicit equation ($Z'' = 3.25 + 6.56X_1 + 3.26X_2 + 6.72X_3 + 1.05X_4$) and reconciled standard vs. +3.25 EMS zone boundaries.
+- **Prospect Theory & Zombie-Asset Drift:** Uses Kahneman & Tversky (1979) loss-domain risk-seeking to diagnose why committees inject rescue capital into broken business models.
+- **Portfolio Risk Budgeting, CVaR & Stock-and-Flow Contagion:** Contrasts naive Markowitz (1952) optimization against Black-Litterman (1992) view-anchoring, Rockafellar & Uryasev (2000) CVaR tail-risk limits, fractional Kelly (1956) sizing caution, and stock-and-flow liquidity dynamics.
+- **Creditor/Sponsor Restructuring Bargaining:** Adds Schelling (1960) holdout and credible-commitment dynamics for out-of-court workouts.
+
 ## Chapter gate
 - [x] Purpose is clear
 - [x] Primary question is answerable

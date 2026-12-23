@@ -58,6 +58,12 @@ Red-teaming inverts the normal advisory impulse: instead of collecting confirmin
 - **Cases:** Stress-testing a regional expansion memo under macro shifts
 - **Red flags:** Only a base case presented with no counterevidence
 
+## v2.0 Additions (ADR 0003)
+
+- **Canonical Drift & Regime Citations:** Repairs wrong-paper URLs for Gama et al. (2014) and Hamilton (1989) (`REF-01`).
+- **Decision Noise & Decision Hygiene:** Adds Kahneman, Sibony & Sunstein (2021) alongside Tversky & Kahneman (1974) so red-team protocols reduce both directional bias and inter-reviewer variability.
+- **Human-AI Complementarity & Algorithm Aversion:** Integrates Bansal et al. (2021, CHI) showing fluent AI explanations can *increase* blind reliance on wrong AI outputs, cites Dietvorst et al. (2015), and adds second-order feedback and counterparty-reaction checks to the Red-Team Checklist.
+
 ## Chapter gate
 - [x] Purpose is clear
 - [x] Primary question is answerable

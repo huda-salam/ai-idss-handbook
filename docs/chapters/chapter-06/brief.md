@@ -62,6 +62,13 @@ Pre-investment is a progressive uncertainty-reduction funnel: wide sourcing feed
 - **Cases:** Auditing an AI-assisted Investment Committee underwriting pack for a regional acquisition or credit facility
 - **Red flags:** Unchecked management projections, missing downside case, VDR data leakage
 
+## v2.0 Additions (ADR 0003)
+
+- **Structural Credit Rigor:** Replaces commercial blog reliance (`REF-02`) with Merton's (1974) structural credit asymmetry (capped upside, short-put downside) alongside CFADS/DSCR mechanics.
+- **Real Options & Staged Commitment:** Incorporates Dixit & Pindyck (1994) on capital irreversibility and contractual staged tranches—explicitly banning unpriced "strategic option value" plugs.
+- **Competitive Auctions, Winner's Curse & Adverse Selection:** Adds Milgrom & Weber (1982) / Thaler (1988) bid-shading discipline and Akerlof (1970) / Jensen & Meckling (1976) screening mechanisms (earn-outs, escrows, NWC pegs).
+- **Reference Class Forecasting, Tornado Drivers & Non-Financial Scorecard:** Adds outside-view anchoring (Kahneman & Lovallo, 1993; Flyvbjerg, 2006), deterministic Tornado sensitivity ranking (Borgonovo & Plischke, 2016), and a 5-dimension Non-Financial Impact Scorecard.
+
 ## Chapter gate
 - [x] Purpose is clear
 - [x] Primary question is answerable

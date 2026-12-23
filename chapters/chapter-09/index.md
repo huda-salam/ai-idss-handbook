@@ -1,6 +1,6 @@
 # Chapter 9: Human-in-the-Loop & Decision Accountability
 
-> **Status:** v2.0 (QA Pass — [Review 009](/reviews/review-009-chapter-09)) | **Part IV:** Executive Operations & Governance | **Evidence Basis:** [Chapter 9 Evidence Review](/research/chapter-09-evidence)
+> **Status:** v3.0 (v2.0 Academic Deepening — [ADR 0003](/decisions/0003-v2-academic-and-decision-science-deepening): adds Calibrated Decision Record with Brier-Score & PROV-DM Fields, Override Value-Add Tracking & Official SR 11-7 Source) | **Part IV:** Executive Operations & Governance | **Evidence Basis:** [Chapter 9 Evidence Review](/research/chapter-09-evidence)
 
 ---
 
@@ -85,21 +85,23 @@ Human leaders *should* override AI-IDSS recommendations whenever off-model conte
 1. **Explicit Declaration:** The Decision Owner formally declares an override of an AI-IDSS Tier 2/3 flag or deterministic model boundary.
 2. **Written Rationale & Counter-Evidence:** Record the exact off-model facts, assumptions, or strategic trade-offs justifying the override *at the time of decision* (preventing hindsight rationalization).
 3. **Compensating Control & Kill Trigger:** Attach a binding safeguard (e.g., smaller ticket size, tighter covenant, 90-day review gate, or explicit kill trigger per Ch. 8).
-4. **Override Frequency as a KRI (`E-CH09-03`):** Track override rates quarterly. A **0% override rate** warns of dangerous automation bias / rubber-stamping (Ch. 10); a **chronically high override rate** warns that the AI-IDSS model is miscalibrated or out of regime and requires re-validation.
+4. **Override Frequency & Value-Add as KRIs (`E-CH09-03`, `E-CH09-04`):** Track both override *frequency* and *realized override value-add* quarterly. A **0% override rate** warns of dangerous automation bias / rubber-stamping (Ch. 10); a **chronically high override rate** warns that the AI-IDSS model is miscalibrated or out of regime and requires re-validation. Comparing 12–24 month outcomes of overridden vs. aligned decisions tells leadership empirically *where* human off-model judgment beats vs. lags Layer 2 models.
 
-### 5.2 Canonical Decision Record Template (Aligned with Book OS)
+### 5.2 Canonical Decision Record Template (Calibrated & PROV-DM Linked)
 
 ```markdown
 # Decision Record — [ID: DR-YYYY-NNN]
-- **Date & Data Cut-off:** [Timestamp]
+- **Date & Data Cut-off:** [Timestamp] | **W3C PROV-DM Lineage ID:** [PROV-YYYY-NNN]
 - **Gate Tier:** Tier 2 / Tier 3
 - **Named Accountable Owner (A):** [Full Name & Title]
 - **Decision Chosen:** [Exact Option Selected from Ch. 8 Memo]
 - **AI-IDSS Signal / Model Output:** [Summary + Layer 2 Version + Epistemic Tags]
+- **Reference Class Benchmark & Probabilistic Forecast:** [Outside-view base rate + ICD-203 Likelihood band & midpoint for Brier scoring]
 - **Override Status:** [Aligned / Modified / Overridden]
 - **Rationale & Counterevidence Considered:** [Why chosen over alternatives; off-model facts if overridden]
-- **Open Unknowns Accepted:** [What remains Unknown and how it is priced/mitigated]
+- **Open Unknowns Accepted (with VoI Status):** [What remains Unknown, VoI triage verdict, and how it is priced/mitigated]
 - **Pre-Committed Kill / Review Triggers:** [Measurable thresholds & review date]
+- **Outcome Resolution & Calibration Check (Logged at +12–24M):** [Realized outcome (0/1), Brier Score, Override Value-Add]
 - **Independent Challenger Sign-off:** [Advisor / Risk Reviewer Name]
 ```
 

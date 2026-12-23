@@ -1,8 +1,8 @@
-# Chapter 2: Epistemic Discipline & Evidence Boundaries
+# Chapter 2: Epistemic Discipline, Probabilistic Reasoning & Evidence Boundaries
 
-> **Part I — Mandate & Reasoning Discipline**  
-> **Primary Question:** *How do we prevent probabilistic signals, unverified assumptions, or AI confabulations from being treated as settled facts in the boardroom?*  
-> **Status:** Draft v2.0 (Revised after QA & Red-Team Loop 1 — aligned with Book OS 8-type model, ICD 203 pairing convention, and RAG carve-out/version checks)
+> **Part I — Mandate, Framing & Reasoning Discipline**  
+> **Primary Question:** *How do we prevent probabilistic signals, unverified assumptions, or AI confabulations from being treated as settled facts—and how do we update beliefs and prioritize unknowns rigorously?*  
+> **Status:** v3.0 (v2.0 Academic Deepening — [ADR 0003](/decisions/0003-v2-academic-and-decision-science-deepening): adds Analytical Sub-Layer, VoI Triage, Bayesian Updating & Knightian Boundary, ACH, Source Grading & Causal Check)
 
 ---
 
@@ -51,8 +51,27 @@ To keep executive memos scannable without losing epistemic rigor, map the 8 cano
 - **What We Infer:** *Assumption* + *Inference* + *Interpretation* + *Judgment*
 - **What Remains Unknown:** *Unknown* (+ *how it could be known*) — which directly bounds the **Recommendation**.
 
-### Why `Unknown` Is a High-Value Output
-In traditional corporate culture, writing `Unknown` feels like admitting failure. In an AI-IDSS advisory workflow, **`Unknown` is a valid, decision-protecting knowledge state**. An explicit `Unknown` paired with a concrete verification plan (*"how it could be known"*) prevents committees from pricing hidden risks at zero.
+### Analytical Sub-Layer Cross-Walk (Deepening Quantitative Reasoning Without Bloating Memos)
+While the 8 Book OS types govern executive prose, technical and advisory work inside Layer 2–3 requires separating five operational reasoning objects cleanly underneath them:
+
+| Analytical Object | Parent Book OS Type | What It Represents | Guardrail Against False Precision |
+|---|---|---|---|
+| **Estimate** | *Inference / Assumption* | A quantitative approximation (e.g., EBITDA margin, capex overrun) | Express as a range anchored in an external reference class (Ch. 6), never a single unverified point. |
+| **Hypothesis** | *Interpretation / Assumption* | A falsifiable competing explanation of evidence | Must be tested against *disconfirming* evidence via ACH (§4.1), not cherry-picked confirmation. |
+| **Probability** | *Judgment / Inference* | Banded prior or updated posterior odds of a bounded event | Use ICD 203 bands + Bayesian updating (§3.1); never apply decimals to Knightian deep uncertainty. |
+| **Scenario** | *Assumption + Inference* | An internally consistent future state combining macro/micro drivers | Pair deterministic Layer 2 outcomes with structural coherence (Ch. 5), never treat as a guaranteed forecast. |
+| **Decision** | *Human Commitment (Ch. 9)* | An irreversible or staged capital/governance action owned by `A` | Explicitly distinct from *Recommendation*—only a named human executes a Decision. |
+
+### Why `Unknown` Is a High-Value Output — And Value of Information (VoI) Triage
+In traditional corporate culture, writing `Unknown` feels like admitting failure. In an AI-IDSS advisory workflow, **`Unknown` is a valid, decision-protecting knowledge state**. However, diligence time and auction speed in Asian markets are scarce—so not every `Unknown` deserves a three-week investigation.
+
+Anchored in **Ronald Howard's *Information Value Theory* (1966)** and **Raiffa & Schlaifer (1961)** (`E-CH02-06`), information has positive economic **Value of Information (VoI)** *only if resolving it could change the optimal decision*. Before spending diligence budget or delaying a committee vote on an `Unknown`, run the **3-Question Decision-Flip VoI Triage**:
+
+1. **Decision-Flip Test:** *If this `Unknown` resolves at its plausible worst case vs. best case, does our recommended option actually change (e.g., from Approve to Re-Price, Stage, or Pass)?* If **no**, its VoI is **zero**—log it and stop investigating.
+2. **Cost & Delay Test:** *Does the expected downside avoided (bounded by Expected Value of Perfect Information, EVPI) exceed the direct diligence cost plus auction-delay risk?*
+3. **Partial-Signal / Staging Alternative:** *Instead of paying for full certainty, can we buy a fast partial signal (EVSI) or structure a contractual real option (staged tranche / condition precedent, Ch. 6)?*
+
+> **Practical Rule:** Use qualitative *Decision-Flip VoI* on every Tier 2/3 `Unknown`; reserve quantitative EVPI/EVSI calculation in deterministic Layer 2 code strictly for Tier 3 decisions with quantified payoff branches.
 
 ---
 
@@ -87,6 +106,16 @@ Adopt **one** standardized ladder across all regional briefs, never mix competin
 ### Eliminating *Premature Precision*
 Never report subjective or noisy AI estimates with false decimal precision (e.g., *"73.4% probability of covenant breach"*). Unless derived from a verified, audited statistical distribution with documented inputs, report **banded ranges** and name the sensitivity drivers.
 
+### 3.1 Disciplined Bayesian Updating, Calibration & The Knightian Boundary
+Verbal likelihood bands prevent miscommunication, but investment committees also need a disciplined way to **update beliefs as new evidence arrives** (`E-CH02-07`, Savage 1954; Mellers, Tetlock et al. 2015):
+
+1. **Start with a Base-Rate Prior (*Outside View*):** Before evaluating management's narrative, anchor the initial probability band in historical reference-class rates (e.g., base rate of 2-year capex overruns or covenant breaches in comparable Asian infrastructure assets, Ch. 6).
+2. **Weight Evidence by Diagnosticity (Likelihood Ratio):** Ask: *"How much more likely is this new signal if Hypothesis A is true versus if Hypothesis B is true?"* Evidence consistent with *both* hypotheses has a likelihood ratio near `1.0`—it carries **zero updating power** even if it sounds dramatic.
+3. **Update Incrementally in Bands:** Shift the ICD 203 probability band proportionally to diagnostic evidence (executed in deterministic Layer 2 code when numeric priors/likelihoods are tracked; never invented via LLM mental arithmetic).
+4. **Audit Calibration Over Time (Brier Score):** Log probabilistic forecasts inside Tier 2/3 Decision Records (Ch. 9) and score resolved binary outcomes over 4–8 quarters using the **Brier Score** (Brier, 1950): $\text{BS} = \frac{1}{N}\sum_{t=1}^{N}(p_t - o_t)^2$, where lower scores (closer to `0`) indicate better calibration (`E-CH02-07`).
+
+> **The Knightian Boundary (Risk vs. Deep Uncertainty — Knight, 1921):** Bayesian updating applies to **measurable risk**—recurring events with definable state spaces (delinquencies, FX-indicator false alarms, operational KPI misses). When facing **Knightian deep uncertainty** (unprecedented geopolitical ruptures, abrupt capital controls, or novel regulatory regimes where the outcome space itself is unknown), do **not** fabricate precise subjective probabilities. Shift instead to **survivability stress-testing, break-point margins, and real-option flexibility** (Ch. 5–6).
+
 ---
 
 ## 4. Enforcing Evidence Boundaries
@@ -98,6 +127,13 @@ A citation is not proof. Under Book OS evidence discipline, every material claim
 3. **Temporal Validity:** When were the underlying data collected? *(A 2023 industry benchmark may predate major rate or regulatory shifts.)*
 4. **Causality vs. Correlation:** Does the source establish a causal mechanism, or merely a historical correlation?
 5. **Transferability to Decision:** Even if the fact is true, does it justify the proposed *Recommendation* once capital constraints and downside trade-offs are factored in?
+
+### 4.1 Strategic Intelligence Tradecraft: Source Grading, ACH & Causal Checks
+When regional investment briefs rely on non-audited market intelligence—channel checks, local regulatory chatter, competitor briefings, or vendor reports—pair the 5-Point Audit with three structured tradecraft tools (`E-CH02-08`):
+
+1. **Two-Axis Source Grading (NATO Admiralty / AJP-2.1 Adaptation):** Grade **Source Reliability (`A` Completely Reliable → `F` Cannot Be Judged)** independently from **Information Credibility (`1` Confirmed by Independent Sources → `6` Cannot Be Judged)**. A usually reliable broker (`B`) repeating an uncorroborated rumor (`4`) is graded `B4`—preventing source prestige from laundering weak rumors into `Fact`.
+2. **Analysis of Competing Hypotheses (ACH — Heuer, 1999):** Rather than collecting evidence to *prove* a favored deal thesis, list 2–4 mutually exclusive hypotheses across columns and key evidence down rows, scoring **inconsistency**. The most defensible hypothesis is the one with the **least disconfirming evidence**, not the longest list of confirming anecdotes.
+3. **Causal vs. Correlational Check (Pearl, 2009):** Before accepting a historical correlation (e.g., *"GDP growth correlates with logistics occupancy"*), map the explicit causal link and ask: *Is there a hidden confounder (e.g., cheap credit cycle) driving both variables, or reverse causality?* Correlations without causal mechanisms break first during regime shifts (Ch. 10).
 
 ---
 
@@ -146,7 +182,7 @@ Before forwarding any AI-assisted brief to the Regional Director, run this check
 1. **Strip LLM Confidence Scores:** Delete any uncalibrated percentage generated by an LLM (*"85% confident"*) and replace it with the standardized Likelihood + Confidence pair.
 2. **Spot-Check 3 Material Citations:** Open the actual primary source behind the top three numbers or legal clauses; verify exact text, date, and jurisdiction.
 3. **Expose the Linchpin Assumption:** Identify the single assumption that—if wrong—flips the recommendation, and state what observable indicator would signal it is failing (ICD 203 Tradecraft Standard 3).
-4. **Force One Competing Hypothesis:** State at least one plausible alternative explanation for the same evidence (ICD 203 Tradecraft Standard 4).
+4. **Force Competing Hypotheses & VoI Triage:** Run a quick ACH disconfirmation check against at least one competing hypothesis (Heuer, 1999; ICD 203 Tradecraft Standard 4) and apply the **3-Question VoI Test** to every `Unknown` so diligence focuses strictly on decision-flipping gaps.
 5. **Insert the 3-Line Epistemic Block:** Require every decision brief to include:
    - *What We Know (Verified Facts)*
    - *What We Infer (Model / Judgment + Confidence)*

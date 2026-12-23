@@ -1,6 +1,6 @@
 # Chapter 10: Red-Teaming, Failure Modes & Cognitive Bias
 
-> **Status:** v2.0 (QA Pass — [Review 010](/reviews/review-010-chapter-10)) | **Part V:** Risk Resilience & Execution | **Evidence Basis:** [Chapter 10 Evidence Review](/research/chapter-10-evidence)
+> **Status:** v3.0 (v2.0 Academic Deepening — [ADR 0003](/decisions/0003-v2-academic-and-decision-science-deepening): adds Decision Noise Hygiene, Bansal et al. 2021 Explanation-Induced Over-Reliance, Dietvorst et al. 2015 Citation & Repaired Drift/Regime DOIs) | **Part V:** Risk Resilience & Execution | **Evidence Basis:** [Chapter 10 Evidence Review](/research/chapter-10-evidence)
 
 ---
 
@@ -11,7 +11,7 @@
 - **Executive Takeaway:** Never treat a clean historical backtest as proof of future resilience. Before any Tier 3 capital commitment (Ch. 9), run a structured **Red-Team & Premortem Protocol**—starting from the assumption that the investment has *already failed*—to surface the exact macro, micro, data, or governance crack that breaks the thesis.
 
 ::: tip Evidence Boundary
-Cognitive bias mechanisms (anchoring, representativeness, availability, and redundant-input overconfidence) are grounded in Tversky & Kahneman (1974, *Science*, `E-CH10-01`); automation bias (*omission* vs. *commission* errors) is grounded in Parasuraman & Manzey (2010, `E-CH01-03`); premortem prospective hindsight is grounded in Klein (2007, *Harvard Business Review*, `E-CH10-02`); concept drift and structural regime switching are grounded in Gama et al. (2014, *ACM Computing Surveys*) and Hamilton (1989, *Econometrica*, `E-CH10-03`). Firm-specific loss-reduction rates and novel geopolitical shock timing remain `Unknown`.
+Cognitive bias mechanisms (anchoring, representativeness, availability, and redundant-input overconfidence) are grounded in Tversky & Kahneman (1974, *Science*, `E-CH10-01`); decision noise hygiene is grounded in Kahneman, Sibony & Sunstein (2021, `E-CH10-04`); automation bias (*omission* vs. *commission* errors), algorithm aversion, and explanation-induced over-reliance are grounded in Parasuraman & Manzey (2010, `E-CH01-03`), Dietvorst, Simmons & Massey (2015, `E-CH01-06`), and Bansal et al. (2021, *ACM CHI*, `E-CH10-04`); premortem prospective hindsight is grounded in Klein (2007, *Harvard Business Review*, `E-CH10-02`); concept drift and structural regime switching are grounded in Gama et al. (2014, *ACM Computing Surveys*) and Hamilton (1989, *Econometrica*, `E-CH10-03`). Firm-specific loss-reduction rates and novel geopolitical shock timing remain `Unknown`.
 :::
 
 ---
@@ -50,7 +50,9 @@ AI does not eliminate human bias—poorly designed AI interfaces **turbocharge**
 1. **Anchoring Amplification (`E-CH10-01`):** Tversky & Kahneman proved that initial reference numbers pull final judgments even when arbitrary—and financial incentives do not erase the effect. When an AI-IDSS displays a single headline valuation or "8.5/10 Deal Score" at the top of a memo, the entire Investment Committee anchors around that number. *Countermeasure:* present **ranges and downside break-points**, never single-point scores, and collect independent human views *before* displaying the AI output.
 2. **Illusion of Validity from Redundant Signals (`E-CH10-01`):** Showing six highly correlated bullish indicators (e.g., GDP growth, retail sales, PMI, equity index, ad spend, consumer confidence—all driven by the same credit cycle) **increases human overconfidence while reducing predictive accuracy** (`E-CH10-01`). *Countermeasure:* require genuinely independent orthogonal checks (macro + micro + cash flow + governance).
 3. **Automation Bias — Omission & Commission (`E-CH01-03`):** Executives commit *omission errors* when they ignore deteriorating off-model governance because the AI dashboard stayed green, and *commission errors* when they approve a flawed AI recommendation despite contradictory footnotes.
-4. **Algorithm Aversion (The Mirror Trap):** The opposite extreme of blind reliance is *executive dismissal*—permanently abandoning a valid deterministic early-warning engine after a single understandable false alarm. Calibrating expectations transparently (noise-to-signal ratio, Ch. 5 & Ch. 8) prevents both blind trust and premature rejection.
+4. **Algorithm Aversion (The Mirror Trap — Dietvorst, Simmons & Massey, 2015, `E-CH01-06`):** The opposite extreme of blind reliance is *executive dismissal*—permanently abandoning a valid deterministic early-warning engine after a single understandable false alarm. Calibrating expectations transparently (noise-to-signal ratio and Bayesian PPV, Ch. 5 & Ch. 8) prevents both blind trust and premature rejection.
+5. **Explanation-Induced Over-Reliance (Bansal et al., 2021, `E-CH10-04`):** A seductive misconception in enterprise AI is that *"asking the LLM to explain its reasoning"* lets executives catch errors. Controlled ACM CHI experiments prove the opposite: **fluent AI explanations systematically increase human acceptance of AI recommendations even when the AI is wrong**, preventing true human–AI complementarity. *Countermeasure:* never rely on narrative explainability as a safety net—enforce **blind first-pass human judgment** before revealing AI prose, and verify deterministic Layer 2 math and primary-source citations independently.
+6. **Decision Noise vs. Cognitive Bias (Kahneman, Sibony & Sunstein, 2021, `E-CH10-04`):** Even an unbiased committee suffers from *decision noise*—unwanted variability where two identical deals receive different verdicts depending on meeting order, reviewer mood, or vocal first-speakers. Apply three lightweight **Decision Hygiene** rules on every Tier 2/3 review: (a) evaluate deals against the same structured multi-attribute criteria (Ch. 6 & Ch. 8), (b) collect independent written risk assessments *before* group debate or AI display, and (c) delay holistic final judgment until verified facts and Layer 2 outputs are on the table.
 
 ---
 
@@ -87,8 +89,8 @@ flowchart LR
 **D. Governance, Bias & Reversibility (Ch. 8–9)**
 12. What is the single strongest argument for **passing** on this deal (or **exiting** this holding) today?
 13. Did we form independent human risk judgments *before* anchoring on the AI recommendation?
-14. What undisclosed off-model risk (related-party governance, regulatory cap, promoter integrity) could invalidate the thesis?
-15. Are our *"What Would Change Our Mind"* kill triggers and named Accountable (`A`) owner logged in the Decision Record?
+14. What undisclosed off-model risk (related-party governance, regulatory cap, promoter integrity), **second-order feedback loop** (Ch. 5/7), or **strategic counterparty/rival reaction** (Ch. 5–7) could invalidate the thesis?
+15. Are our *"What Would Change Our Mind"* kill triggers, **VoI triage verdict**, probabilistic forecast band, and named Accountable (`A`) owner logged in the Decision Record?
 
 ---
 

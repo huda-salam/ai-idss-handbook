@@ -19,9 +19,9 @@
 ### Claims
 | Claim | Type | Evidence required | Canonical source |
 |---|---|---|---|
-| Polished prose can mask weak underlying evidence (*processing fluency* + *confabulation*) | Evidence / Inference | Cognitive psychology & NIST GenAI profile | `research/evidence/chapter-02-evidence.md` (E-CH2-03, E-CH2-04) |
-| Separating likelihood from analytic confidence prevents misreading vague estimative language | Institutional Standard | Intelligence tradecraft standards (Kent 1964; ODNI ICD 203) | `research/evidence/chapter-02-evidence.md` (E-CH2-01, E-CH2-02) |
-| Uncalibrated LLM self-reported confidence scores should not be trusted as calibrated probabilities | Empirical / Inference | Empirical LLM calibration studies | `research/evidence/chapter-02-evidence.md` (E-CH2-05) |
+| Polished prose can mask weak underlying evidence (*processing fluency* + *confabulation*) | Evidence / Inference | Cognitive psychology & NIST GenAI profile | `research/evidence/chapter-02-evidence.md` (E-CH02-03, E-CH02-04) |
+| Separating likelihood from analytic confidence prevents misreading vague estimative language | Institutional Standard | Intelligence tradecraft standards (Kent 1964; ODNI ICD 203) | `research/evidence/chapter-02-evidence.md` (E-CH02-01, E-CH02-02) |
+| Uncalibrated LLM self-reported confidence scores should not be trusted as calibrated probabilities | Empirical / Inference | Empirical LLM calibration studies | `research/evidence/chapter-02-evidence.md` (E-CH02-05) |
 | A citation identifies provenance; it does not automatically establish causality or transferability | Epistemic Principle | Book OS Epistemic Model | `core/epistemic-model.md` |
 
 ### Mechanism
@@ -61,6 +61,13 @@ Language models and analytical pipelines output fluent, confident text. Because 
 - **Concepts:** Claim Typing, Evidence Boundary, Likelihood vs. Confidence, Mechanism Before Judgment, Unknown State
 - **Cases:** Auditing an AI-summarized investment memo before committee review
 - **Red flags:** False precision, raw LLM confidence percentages, conclusions stronger than evidence, uncited causal jumps
+
+## v2.0 Additions (ADR 0003)
+
+- **Analytical Sub-Layer Cross-Walk:** Distinguishes *Estimate*, *Hypothesis*, *Probability*, *Scenario*, and *Decision* beneath the 8 canonical Book OS claim types without expanding boardroom memo length.
+- **Value of Information (VoI) Triage:** Adds the 3-Question *Decision-Flip Test* (Howard, 1966; Raiffa & Schlaifer, 1961) so advisors separate decision-relevant `Unknown`s from low-value diligence sinks.
+- **Disciplined Bayesian Updating, Calibration & Knightian Boundary:** Introduces base-rate priors, likelihood-ratio updating, banded posteriors, Brier-score calibration (Brier, 1950; Mellers et al., 2015), and the Knight (1921) boundary separating quantifiable risk from deep uncertainty.
+- **Strategic Intelligence Tradecraft & Causality:** Adds Heuer's (1999) *Analysis of Competing Hypotheses (ACH)* disconfirmation matrix, NATO AJP-2.1 *Source Reliability × Information Credibility* grading, and Pearl's (2009) causal vs. correlational mechanism check.
 
 ## Chapter gate
 - [x] Purpose is clear

@@ -36,7 +36,7 @@ Across Indonesia, Singapore, Hong Kong, Japan, South Korea, China, ASEAN, and in
 
 ### Key Divergence (What Must Stay Modular by Country)
 - **Hard-law vs. Supervisory soft-law:** EU, China (public GenAI), and South Korea rely on statutory obligations, whereas Singapore, Hong Kong, Japan, and Indonesia (for AI-specific banking guidance) emphasize supervisory expectations backed by binding banking/IT/privacy statutes.
-- **Implication for AI-IDSS Handbook:** Build a single **interoperable governance core** (anchored in ISO/IEC 42001 + NIST AI RMF + MAS FEAT / OJK / HKMA convergence) and attach country-specific compliance checks at the deployment gate in Chapters 4 and 6.
+- **Implication for AI-IDSS Handbook:** Build a single **interoperable governance core** (anchored in ISO/IEC 42001 + NIST AI RMF + MAS FEAT / OJK / HKMA convergence) and attach country-specific compliance checks at the deployment gate in Chapters 4 and 9.
 
 ## 4. Open Unknowns & How to Monitor Them
 - Implementing timelines for Indonesia's UU PDP derivative rules (e.g., PP 33/2026 operational milestones in 2027) and evolving country-level rules on autonomous *agentic AI* execution in banking/capital markets remain active monitoring items. Track via quarterly reviews of OJK, MAS, HKMA, and Japan FSA circulars.

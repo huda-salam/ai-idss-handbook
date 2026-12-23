@@ -1,6 +1,6 @@
 # Chapter 7: Portfolio Management, Value Creation, Restructuring & Exit (Post-Investment)
 
-> **Status:** v2.0 (QA Pass — [Review 007](/reviews/review-007-chapter-07)) | **Part III:** Core Business: Macro-Micro Economics & Investment Mechanics in Asia | **Evidence Basis:** [Chapter 7 Evidence Review](/research/chapter-07-evidence)
+> **Status:** v3.0 (v2.0 Academic Deepening — [ADR 0003](/decisions/0003-v2-academic-and-decision-science-deepening): adds Explicit Altman EMS Formula & Scale Reconciliation, Prospect Theory Zombie-Asset Diagnosis, Portfolio Risk Budget/CVaR & Restructuring Bargaining) | **Part III:** Core Business: Macro-Micro Economics & Investment Mechanics in Asia | **Evidence Basis:** [Chapter 7 Evidence Review](/research/chapter-07-evidence)
 
 ---
 
@@ -11,7 +11,7 @@
 - **Executive Takeaway:** Relying on lagged quarterly PDF board packs and monitoring each company in isolation guarantees late intervention. Advisors must enforce three evergreen post-investment rules: (1) track **operational cash & working-capital telemetry** monthly/weekly rather than waiting for quarterly accounting closes, (2) measure **portfolio-wide downside correlation** across shared FX, rate, and sector shocks, and (3) require **explicit thesis-invalidation and turnaround gates** to prevent zombie assets from draining capital.
 
 ::: tip Evidence Boundary
-Post-investment value-creation pillars (financial, governance, and operational engineering) and exit-cycle dynamics are grounded in Kaplan & Strömberg (2009, *Journal of Economic Perspectives*, `E-CH07-01`); composite financial-distress scoring (Z-Score / Emerging Market Z''-Score) is grounded in Altman (`E-CH07-02`); asymmetric downside correlation in bear markets is grounded in Longin & Solnik (2001, *Journal of Finance*, `E-CH07-03`). Country-specific insolvency procedures and exact market exit timing are flagged as `Unknown` and require local restructuring counsel and continuous exit readiness.
+Post-investment value-creation pillars (financial, governance, and operational engineering) and exit-cycle dynamics are grounded in Kaplan & Strömberg (2009, *Journal of Economic Perspectives*, `E-CH07-01`); composite financial-distress scoring (Emerging Market Score / Z''-Score) is grounded in Altman (1968; 2005, *Emerging Markets Review*, `E-CH07-02`); asymmetric downside correlation in bear markets is grounded in Longin & Solnik (2001, *Journal of Finance*, `E-CH07-03`); prospect-theory loss-domain risk-seeking, portfolio risk budgeting (Markowitz vs. Black-Litterman & CVaR), and restructuring bargaining are grounded in Kahneman & Tversky (1979), Markowitz (1952), Black & Litterman (1992), Rockafellar & Uryasev (2000), Kelly (1956), and Schelling (1960) (`E-CH07-04`). Country-specific insolvency procedures and exact market exit timing are flagged as `Unknown` and require local restructuring counsel and continuous exit readiness.
 :::
 
 ---
@@ -54,10 +54,9 @@ By the time an audited quarterly or annual income statement reports a net loss o
 
 ### 4.1 Operational Telemetry vs. Accounting Lag
 - **Leading Operational Signals (Weeks to 1–2 Quarters Early):** Expanding receivables aging (DSO), slow-moving inventory build-up (DIO), stretched supplier payables (DPO), rising customer churn, or sudden CFO/auditor turnover.
-- **Composite Solvency Scoring (Altman, `E-CH07-02`):** **Edward I. Altman's (NYU Stern)** discriminant solvency framework—and specifically the **Emerging Markets Z''-Score** variant adapted for non-manufacturing and emerging-market companies—combines **liquidity (working capital / total assets)**, **cumulative profitability**, **operating ROA**, and **solvency/leverage** into three actionable zones (`Evidence`, `E-CH07-02`):
-  - **Safe Zone ($Z'' > 2.60$):** Normal monitoring cadence.
-  - **Gray Zone ($1.10 \le Z'' \le 2.60$):** Mandatory Advisor review, 13-week cash-flow tracking, and proactive lender/board engagement.
-  - **Distress Zone ($Z'' < 1.10$):** Immediate restructuring triage and liquidity preservation.
+- **Composite Solvency Scoring (Altman, 1968; 2005, `E-CH07-02`):** **Edward I. Altman's (NYU Stern)** four-variable Emerging Market Score (**EMS / $Z''$-Score**) aggregates **working capital / total assets ($X_1$)**, **retained earnings / total assets ($X_2$)**, **EBIT / total assets ($X_3$)**, and **book value of equity / total liabilities ($X_4$)** into a deterministic Layer 2 equation:
+  $$\text{EMS} = 3.25 + 6.56X_1 + 3.26X_2 + 6.72X_3 + 1.05X_4$$
+  - **Scale Discipline (Critical Layer 2 Guardrail):** With the $+3.25$ Emerging Market bond-equivalent constant included (`Altman, 2005`), **Safe Zone** is $\text{EMS} > 5.85$ (investment-grade BBB and above), **Gray Zone** is $4.35 \le \text{EMS} \le 5.85$, and **Distress Zone** is $\text{EMS} < 4.35$ (with `0` approximating Default). Without the $+3.25$ constant (unshifted $Z''$), the exact equivalent thresholds are $> 2.60$, $1.10$–$2.60$, and $< 1.10$. Layer 2 code must enforce one consistent scale—never mix the shifted equation with unshifted cutoffs.
   - *Sector Scope Boundary:* Altman Z-Score models apply strictly to **non-financial corporate entities**—never apply them to banks, insurers, or financial institutions, where regulatory capital adequacy (CAR), non-performing loans (NPL), and liquidity coverage ratios govern solvency.
 
 ::: warning Red Flag — Accounting Distortion Under Acute Distress
@@ -67,7 +66,13 @@ Empirical distress literature warns that weak management teams under acute finan
 ### 4.2 Portfolio-Wide Correlation Blindness (Longin & Solnik, 2001)
 Monitoring ten portfolio companies in ten separate spreadsheets creates a dangerous illusion of diversification. **François Longin and Bruno Solnik (2001)** (`E-CH07-03`, *Journal of Finance*) proved using extreme value theory that **cross-market correlations spike asymmetrically during bear markets, but not during bull markets** (`Evidence`).
 
-In an Asian regional portfolio, an FX shock or monetary tightening cycle (Ch. 5) simultaneously hits floating-rate borrowers, USD-input importers, and cyclical consumer businesses across countries—even if their quarterly private-market NAVs appear smoothly uncorrelated in calm periods. **AI-IDSS Layer 2 must therefore aggregate risk exposures horizontally across the entire portfolio** (total unhedged USD debt, total refinancing maturing within 18 months, and shared supplier/regulatory dependencies).
+In an Asian regional portfolio, an FX shock or monetary tightening cycle (Ch. 5) simultaneously hits floating-rate borrowers, USD-input importers, and cyclical consumer businesses across countries—even if their quarterly private-market NAVs appear smoothly uncorrelated in calm periods. **AI-IDSS Layer 2 must therefore aggregate risk exposures horizontally across the entire portfolio** (total unhedged USD debt, total refinancing maturing within 18 months, and shared supplier/regulatory dependencies via the Ch. 4 Entity Knowledge Graph).
+
+### 4.3 Portfolio Risk Budgeting, Tail Risk (CVaR) & Stock-and-Flow Liquidity
+Moving from single-deal tracking to portfolio-level capital allocation requires three disciplined quantitative lenses (`E-CH07-04`):
+1. **Limits of Naive Mean-Variance Optimization:** Classical **Markowitz (1952)** optimization is notoriously sensitive to noisy return forecasts and fails when bear-market correlations spike (`E-CH07-03`). Where quantitative portfolio weights are modeled, anchor investor views to market/mandate equilibrium (**Black & Litterman, 1992**) rather than feeding raw optimistic IRR projections into an unconstrained optimizer.
+2. **Conditional Value-at-Risk (CVaR) & Fractional Sizing:** Standard VaR ignores the severity of losses beyond the cutoff; **Conditional Value-at-Risk / Expected Shortfall** (Rockafellar & Uryasev, 2000) measures expected loss *in the tail* coherently. Similarly, while **Kelly (1956)** sizing maximizes long-run compounding under known odds, parameter uncertainty in illiquid Asian assets makes full-Kelly sizing dangerously volatile—enforce **fractional position caps** and hard IPS concentration ceilings.
+3. **Stock-and-Flow Liquidity Contagion (Sterman, 2000):** Treat liquidity as a **stock** (cash + committed undrawn lines) depleted by **flows** (debt service, working-capital outflow, capital calls). During regional stress, multiple portfolio companies draw liquidity simultaneously while exit inflows freeze—requiring horizontal 13-week portfolio cash-runway aggregation.
 
 ---
 
@@ -81,6 +86,10 @@ When a portfolio asset enters the *Gray* or *Distress* zone, human leadership (C
 | **Good Business, Bad Balance Sheet** | Core unit economics & Five Forces moat (Ch. 5) remain sound, but leverage or FX debt structure is broken | **Restructure capital structure** (maturity extension, debt-for-equity swap, FX refinancing, covenant reset) via out-of-court workout or local insolvency process |
 | **Good Business, Bad Execution** | Market demand is intact, but management execution, pricing discipline, or working-capital control failed | **Governance & operational intervention** (board-led turnaround plan, CFO/CEO upgrade, strict 13-week cash controls) |
 | **Broken Business Model** | Structural substitution, regulatory shift, or permanent margin collapse invalidated the underwriting thesis | **Do not throw good money after bad**—halt follow-on capital, protect senior recovery, and execute controlled wind-down or divestiture |
+
+**Behavioral & Strategic Traps in Restructuring (`E-CH07-04`):**
+- **Prospect Theory & Zombie-Asset Drift (Kahneman & Tversky, 1979):** Human decision-makers are risk-averse in the gain domain but **risk-seeking in the loss domain**—preferring a risky bridge loan with a small chance of recovery over realizing a certain markdown. Require an independent Red-Team challenger (Ch. 10) to sign off on *every* rescue-capital injection, testing whether fresh capital would be approved if the firm were a brand-new deal today.
+- **Creditor/Sponsor Bargaining & Holdout Games (Schelling, 1960):** Out-of-court workouts are strategic games among senior lenders, junior creditors, and controlling founders. Map each party's **credible liquidation outside option**, voting-block holdout leverage, and timing incentives before making concessions—never negotiate piecemeal without a binding standstill.
 
 ### 5.2 Exit Readiness & Cyclicality (Turning RVPI into Realized DPI)
 As **Kaplan & Strömberg (2009)** demonstrate, private-market activity and valuations move in recurring cycles tied to interest rates and credit availability (`E-CH07-01`). Waiting until the final year of a fund's life to prepare an exit forces the investor to become a **price-taker** in whatever market regime prevails.

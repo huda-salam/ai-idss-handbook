@@ -1,6 +1,6 @@
 # Chapter 8: Decision Memos & Early Warning Systems
 
-> **Status:** v2.0 (QA Pass — [Review 008](/reviews/review-008-chapter-08)) | **Part IV:** Executive Operations & Governance | **Evidence Basis:** [Chapter 8 Evidence Review](/research/chapter-08-evidence)
+> **Status:** v3.0 (v2.0 Academic Deepening — [ADR 0003](/decisions/0003-v2-academic-and-decision-science-deepening): adds Strategy Generation Table, Non-False-Precision MCDA Trade-Off Protocol, Bayesian EWS Base-Rate PPV & VoI Memo Gate) | **Part IV:** Executive Operations & Governance | **Evidence Basis:** [Chapter 8 Evidence Review](/research/chapter-08-evidence)
 
 ---
 
@@ -11,7 +11,7 @@
 - **Executive Takeaway:** Never send a 40-slide dashboard dump before an Investment Committee meeting, and never deploy an EWS alert that lacks a **named owner and pre-agreed action**. A 1–2 page Decision Memo with explicit alternatives, epistemic tags (Ch. 2), and *"What Would Change Our Mind"* triggers beats an exhaustive report every time.
 
 ::: tip Evidence Boundary
-Decision-framing architecture is grounded in the Decision Quality framework (Howard; Spetzler, Winter & Meyer, `E-CH08-01`) and ODNI ICD 203 analytic standards (`E-CH02-02`). Early warning alert-fatigue and probability-matching dynamics are grounded in peer-reviewed human-factors research (Breznitz 1984; Bliss, Gilson & Deaton 1995, `E-CH08-02`) paired with Kaminsky–Lizondo–Reinhart noise-to-signal calibration (`E-CH05-01`). Firm-specific alert budgets and notification tooling are flagged as `Unknown` and require local 90-day calibration (Ch. 11).
+Decision-framing architecture is grounded in the Decision Quality framework (Howard; Spetzler, Winter & Meyer, `E-CH08-01`), Strategy-Generation Tables (Howard, 1988) and Multi-Criteria Trade-Offs (Keeney & Raiffa, 1976, `E-CH08-03`), and ODNI ICD 203 analytic standards (`E-CH02-02`). Early warning alert-fatigue and probability-matching dynamics are grounded in peer-reviewed human-factors research (Breznitz 1984; Bliss, Gilson & Deaton 1995, `E-CH08-02`) paired with Kaminsky–Lizondo–Reinhart noise-to-signal calibration (`E-CH05-01`) and Bayesian PPV (`E-CH02-07`). Firm-specific alert budgets and notification tooling are flagged as `Unknown` and require local 90-day calibration (Ch. 11).
 :::
 
 ---
@@ -47,9 +47,14 @@ Drawing on **Ronald Howard** and **Carl Spetzler, Hannah Winter & Jennifer Meyer
 1. **Decision Needed & Bottom Line Up Front (BLUF — 3 lines max):** State the exact vote or sign-off required, the recommended option, and the single sharpest risk.
 2. **Decision Options & Trade-Off Matrix (Compact Table):** Compare 2–3 mutually exclusive options (e.g., *Option A: Approve as Structured*, *Option B: Re-Price with FX Hedge & Covenant Floor*, *Option C: Pass / Exit*) across Capital at Risk, Expected Return (IRR/MOIC or DSCR), Key Downside, and Reversibility.
 3. **Verified Evidence & Deterministic Math (`Fact` / `Evidence`):** Core Layer 2 outputs (Ch. 5 CRP/$\lambda$, Ch. 6 DCF/TV/DSCR, or Ch. 7 Z''-Score/cash runway) with source lineage and data freshness timestamps (Ch. 4).
-4. **Critical Assumptions, Counterevidence & Open Unknowns (`Assumption` / `Unknown`):** The 3 assumptions that, if wrong, break the thesis; the strongest counterargument; and what remains `Unknown` (*plus how we will verify or price it into deal terms*).
+4. **Critical Assumptions, Counterevidence, Open Unknowns & VoI Gate (`Assumption` / `Unknown`):** The 3 assumptions that, if wrong, break the thesis; the strongest counterargument; and what remains `Unknown`—explicitly tagged with **VoI Decision-Flip status** (Ch. 2: *Worth delaying to resolve vs. price into terms vs. zero VoI*).
 5. **What Would Change Our Mind (Pre-Committed Kill / Reversal Triggers):** Exact measurable thresholds that automatically force an IC review or thesis exit (e.g., *"If DSO exceeds 70 days for two consecutive months or projected DSCR drops below 1.15x"*).
-6. **Linked Technical Appendix (On Demand):** Full Layer 2 valuation sheets, VDR citation logs, and RAG source excerpts—kept *out* of the 2-page executive core so depth remains auditable without burying the decision.
+6. **Linked Technical Appendix (On Demand):** Full Layer 2 valuation sheets, Tornado sensitivity ranking, VDR citation logs, and RAG source excerpts—kept *out* of the 2-page executive core so depth remains auditable without burying the decision.
+
+### 3.2 Generating Options & Comparing Trade-Offs (Without False Scoring Theater)
+Demanding "$\ge 2$ alternatives" fails if teams merely pair one real pitch with a straw-man option. Operationalize **Howard's (1988) Strategy-Generation Table** and **Keeney & Raiffa's (1976) Multi-Criteria Trade-Off discipline** (`E-CH08-03`):
+- **Strategy Generation Table (Closing Workflow Step 6):** Break a deal or portfolio escalation into five structuring columns—*Capital Instrument* (Senior Debt / Mezzanine / Equity), *Commitment Staging* (Full Upfront / Staged Tranches with CPs), *FX & Rate Risk* (Unhedged / Partial Hedge / Local Currency), *Governance & Covenants* (Standard / Tight DSCR + Escrow / Board Veto), and *Exit / Liquidity Path*. Trace 3 distinct, coherent paths across the columns to engineer asymmetric options rather than binary Approve/Pass votes.
+- **Dominance & Trade-Off Frontier (Closing Workflow Step 11):** Compare the 3 surviving options across five dimensions (*Layer 2 Return, Downside/DSCR Floor, Liquidity/DPI, Reversibility, and Ch. 6 Non-Financial Score*). First **eliminate strictly dominated options** (worse on every dimension). For remaining options on the frontier, state the **explicit trade-off** in plain language (e.g., *"Option A sacrifices 110 bps of base IRR to lift stressed DSCR from 0.94x to 1.28x"* `[ILLUSTRATIVE ONLY]`). **Do not invent arbitrary weighted-sum scores** (e.g., *"Option A = 7.84/10 vs. Option B = 7.41/10"*) that disguise subjective executive value judgments as objective math.
 
 ---
 
@@ -62,6 +67,7 @@ Peer-reviewed human-factors research explains why naive AI-IDSS alert dashboards
 - **Probability Matching (Bliss, Gilson & Deaton, 1995):** Across varying alarm reliabilities, approximately **90% of operators match their response rate to the alarm's historical true-positive rate** (`E-CH08-02`). If an EWS fires 70% false alarms, executives subconsciously stop opening roughly 70% of alerts—including the real crisis warning.
 - **The Cry-Wolf Effect Under High Workload (Breznitz, 1984; Bliss & Dunn, 2000):** Senior regional directors operate under chronic high cognitive workload. Under high workload, unreliable secondary alarms are systematically ignored in favor of urgent primary tasks (`E-CH08-02`).
 - **Why "Making Everything Red" Fails:** Escalating visual urgency without raising underlying **Positive Predictive Value (PPV)** increases stress without restoring trust (`E-CH08-02`).
+- **The Bayesian Base-Rate Fallacy in EWS (`E-CH02-07`, `E-CH05-01`):** Even an indicator with 80% true-positive sensitivity and only a 10% false-alarm rate yields a **PPV below 30%** if the underlying crisis base rate is 5% per year (`[ILLUSTRATIVE ONLY]` via Bayes' rule: $\text{PPV} = \frac{0.80 \times 0.05}{0.80 \times 0.05 + 0.10 \times 0.95} \approx 29.6\%$). Requiring composite confirmation ($\ge 2$–$3$ corroborating signals) cuts the false-alarm rate sharply, raising PPV high enough to preserve executive trust.
 
 ### 4.2 The Three-Tier EWS Governance Model
 To keep PPV high and preserve executive attention, every EWI in an AI-IDSS must be assigned to one of three operational tiers—and **no alert may be deployed without a pre-agreed Trigger → Owner → Action → SLA contract**:
