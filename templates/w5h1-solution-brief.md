@@ -11,15 +11,15 @@
 - **Solution Brief ID:** `SB-[DOMAIN]-[NNN]`
 - **Capability Title:** `[e.g., Portfolio Early Warning Intelligence / Pre-Investment VDR Diligence]`
 - **Prepared By (`R` — Author & Coordinator):** `[Strategy & Intelligence Advisor]`
-- **Commercial Sponsor (`A` — Capital / Adoption Gate):** `[Investment Director / IC Chair — single named human]`
-- **Legal / Compliance Gate (`A` — Privacy, External-AI & NDA Purge Gate):** `[General Counsel / Chief Compliance Officer — separate named human]`
+- **Commercial Sponsor (`A` — Commercial, Capital & Portfolio-Intervention Gate):** `[Investment Director / IC Chair — single named human]`
+- **Legal / Compliance Gate (`A` — Privacy, External-AI Permission & NDA Purge Gate):** `[General Counsel / Chief Compliance Officer — separate named human]`
 - **Materiality Tier:** `[Tier 1 (HOTL) / Tier 2 (Advisor HITL) / Tier 3 (Regional Director / IC HITL)]`
 - **Lifecycle Stage:** `[Strategic Posture / Pre-Investment / Post-Investment / Governance]`
 - **Date & Version:** `[YYYY-MM-DD | v1.0]`
 
 ---
 
-## Tier 1 — Business & Decision Requirements *(Owned by Investment Director & Advisor)*
+## Tier 1 — Business & Decision Requirements *(Accountable `A`: Investment Director — Commercial, Capital & Portfolio-Intervention Decisions; Responsible `R`: Strategy & Intelligence Advisor)*
 
 ### 1. WHAT — Capability Required & Explicit Out-of-Scope Boundaries
 - **Target Investment Decision Supported:** `[Name the exact IC, deal, or portfolio decision that changes if this capability exists.]`
@@ -46,14 +46,14 @@
   - **Strategy & Intelligence Advisor (`R`):** `[Drafts W5H1 brief, runs epistemic & ENABLER audits, coordinates Risk/Legal/IT reviews]`
   - **Analysts (`R`):** `[Verify extracted claims against primary sources]`
   - **Independent Risk Challenger (`C`):** `[Validates stress logic, thresholds, and premortems]`
-- **Gate-Separated Human Accountability (Strictly One `A` per Specific Gate — Never AI or a Vendor):**
-  - **Commercial / Capital Decision Gate (`A`):** `[Named Investment Director / IC Chair]`
-  - **Statutory Privacy, External-AI & NDA Purge Gate (`A`):** `[Named Legal / Compliance Officer]`
+- **Gate-Separated Human Accountability (Strictly One `A` per Specific Decision/Governance Gate — Never AI or a Vendor):**
+  - **Commercial, Capital & Portfolio-Intervention Gate (`A`):** `[Named Investment Director / IC Chair — limited to commercial, capital-allocation, and portfolio-intervention decisions]`
+  - **Privacy, External-AI Permission & NDA Purge Gate (`A`):** `[Named Legal / Compliance Officer — separate, independent approval authority]`
 - **Access & Segregation Boundaries:** `[Which teams may view which deals/portfolios; who is strictly excluded]`
 
 ### 4. WHERE — Workflow Context, Confidentiality Tier & Regulatory Scope
 - **Exact Workflow Insertion Point:** `[e.g., Pre-IC Underwriting Stage 2–3 / Monthly Portfolio Review]`
-- **Geographic & Regulatory Scope:** `[Distinguish applicable binding privacy/financial laws (e.g., Indonesia UU PDP, Singapore PDPA), financial supervisory guidance (e.g., OJK, MAS, HKMA), and voluntary frameworks (e.g., ASEAN AI Guide) per jurisdiction]`
+- **Geographic & Regulatory Scope:** `[Distinguish applicable (1) binding laws (e.g., Indonesia UU PDP, Singapore PDPA, South Korea AI Basic Act effective 22 Jan 2026 where triggered), (2) binding sectoral regulations (e.g., Indonesia POJK 11/2022 — IT governance for commercial banks, not AI-specific), (3) regulator-issued supervisory guidance (e.g., OJK Apr 2025 AI Governance guidance for Indonesian banks, HKMA GenAI Circular/ART, MAS FEAT, Japan FSA), and (4) voluntary frameworks (e.g., ASEAN AI Guide, Japan METI/MIC) per jurisdiction]`
 - **Data Classification Tier (Ch. 10):** `[Tier 1 Public / Tier 2 Internal / Tier 3 Deal-Confidential / Tier 4 Restricted & MNPI]`
 - **External-AI & NDA Boundary:** `[Default External-AI Egress = DENIED unless explicitly cleared in writing by Legal; specify NDA purge window]`
 
@@ -85,5 +85,5 @@
 - [ ] **Implementation-Free Check:** Zero software stacks, LLMs, cloud regions, or code schemas prescribed above.
 - [ ] **ENABLER Alignment:** Proposal scheduled for [Ch. 9 Architecture Audit](/chapters/chapter-09/) and [Ch. 10 Data Readiness Check](/chapters/chapter-10/).
 - [ ] **Open Decisions (`OD-01`–`OD-07`) Status:** Legal, Risk, and Sponsor sign-off tracked per [`references/technical-reference-index.md`](/references/technical-reference-index).
-- **Sponsor (`A`) Signature & Date:** `_______________________`
-- **Legal / Compliance Gate Sign-Off & Date:** `_______________________`
+- **Investment Director (`A` — Commercial, Capital & Portfolio-Intervention Gate) Signature & Date:** `_______________________`
+- **Legal / Compliance (`A` — Privacy, External-AI Permission & NDA Purge Gate) Signature & Date:** `_______________________`

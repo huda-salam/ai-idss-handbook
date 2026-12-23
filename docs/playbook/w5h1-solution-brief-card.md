@@ -8,8 +8,8 @@
 
 | Tier | Who Owns It (Gate-Separated RACI) | What Belongs Here |
 |---|---|---|
-| **Tier 1: Business & Decision** | **Investment Director (`A` — Commercial Gate)**; **Advisor (`R`)** | Target investment decision, pain point, risk appetite, gate-separated `A`, outcome criteria |
-| **Tier 2: Functional & Transition (W5H1)** | **Advisor (`R`)** + **Legal/Compliance (`A` — Legal/Privacy Gate)** + Risk (`C`) + IT BA (`C`) | Inputs/outputs, citations, zero-LLM math within rounding tolerances (`OD-05`), `STALE` handling, confidentiality tier, replay/shadow gates, testable acceptance criteria |
+| **Tier 1: Business & Decision** | **Investment Director (`A` — Commercial, Capital & Portfolio-Intervention Gate)**; **Advisor (`R`)** | Target investment decision, pain point, risk appetite, gate-separated `A`, outcome criteria |
+| **Tier 2: Functional & Transition (W5H1)** | **Advisor (`R`)** + **Legal/Compliance (`A` — Privacy, External-AI Permission & NDA Purge Gate)** + Risk (`C`) + IT BA (`C`) | Inputs/outputs, citations, zero-LLM math within rounding tolerances (`OD-05`), `STALE` handling, confidentiality tier, replay/shadow gates, testable acceptance criteria |
 | **Tier 3: Technical Implementation** | **IT Department & External Vendors (`R` — Engineering)** | Code, databases, APIs, LLM adapters, cloud topology, RBAC implementation, automated test harnesses |
 
 *Golden Rule:* **Define, evaluate, and govern the solution — never code the solution.** *(The W5H1 Solution Brief is this handbook's practical executive synthesis, not a formal ISO or IIBA standard.)*
@@ -22,8 +22,8 @@ Lock all six lines before calling IT or issuing an RFP (full worksheet: [W5H1 So
 
 1. **WHAT:** *Exact investment decision supported + required outputs + explicit Human-Only / Out-of-Scope list.*
 2. **WHY:** *Concrete decision pain point + measurable decision-outcome criteria (never prompt counts or login vanity metrics).*
-3. **WHO:** *Primary users + Advisor (`R`) / Analysts (`R`) / Risk (`C`) + **strictly one human `A` per gate** (Investment Director = `A` for capital/adoption; Legal/Compliance = separate `A` for privacy, external-AI & NDA purge) + strict access boundaries.*
-4. **WHERE:** *Exact workflow stage + jurisdiction-specific binding privacy laws, supervisory guidance & voluntary frameworks + 4-tier confidentiality level + NDA / External-AI rule (default `DENIED`).*
+3. **WHO:** *Primary users + Advisor (`R`) / Analysts (`R`) / Risk (`C`) + **strictly one human `A` per gate** (Investment Director = `A` strictly for commercial, capital & portfolio-intervention decisions; Legal/Compliance = separate `A` for privacy, external-AI permission & NDA purge) + strict access boundaries.*
+4. **WHERE:** *Exact workflow stage + jurisdiction-specific **binding laws** (incl. South Korea AI Basic Act eff. 22 Jan 2026), **binding sectoral regulations** (e.g., POJK 11/2022 IT governance for commercial banks), **regulator-issued supervisory guidance** (e.g., OJK Apr 2025 banking AI guidance, HKMA, MAS FEAT), & **voluntary frameworks** + 4-tier confidentiality level + NDA / External-AI rule (default `DENIED`).*
 5. **WHEN:** *Pull vs. push cadence + freshness expiry limits + escalation response windows + **Stage A Replay → Stage B Shadow** phasing.*
 6. **HOW:** *Zero LLM arithmetic (deterministic outputs matching within sponsor-agreed rounding tolerances `OD-05`) + exact source citations + `Fact/Assumption/Unknown` split + `STALE` flags + testable pass/fail acceptance criteria.*
 
