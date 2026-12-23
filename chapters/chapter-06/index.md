@@ -74,7 +74,7 @@ Discounted Cash Flow (DCF) values an operating asset as the present value of its
 
 Because forecast periods are finite (typically 5–10 years), a large share of DCF value sits in the **Terminal Value (TV)**. **Aswath Damodaran (`E-CH06-01`)** formalizes the closure equation that every advisor must audit:
 
-$$\text{Terminal Value}_n = \frac{\text{EBIT}_{n+1}(1 - t)(1 - \text{RR})}{\text{WACC} - g}, \quad \text{where } \text{RR} = \frac{g}{\text{ROIC}}$$
+$$\text{Terminal Value}_n = \frac{\text{EBIT}_{n+1}(1 - t)(1 - \text{RR})}{\text{WACC} - g}, \quad \text{where } \text{RR} = \frac{g}{\text{ROIC} }$$
 
 **Why this matters:** *"Terminal value is not an ATM"* (`E-CH06-01`). If a deal model assumes perpetual growth ($g$) of 5% without reinvesting capital ($\text{RR} = g / \text{ROIC}$) or assumes perpetual $g$ above the economy's long-run nominal growth rate, the model fabricates free value out of thin air. Advisors must always check: **what percentage of Enterprise Value comes from Terminal Value, and does the implied terminal ROIC match the industry's Five Forces moat (Ch. 5)?**
 
@@ -101,7 +101,7 @@ In private equity, growth equity, and infrastructure, **ILPA Reporting Standards
 Even in equity deals, thinking like a senior lender protects against permanent capital loss (`E-CH06-03`):
 - **Cash Conversion & Working-Capital Integrity:** Adjusted EBITDA is not cash. Lenders strip out unfinanced maintenance capex, cash taxes, and working-capital swings to measure real cash available for debt service (CFADS). In M&A, always verify **Normalized Net Working Capital (NWC Peg)**—sellers sometimes stretch supplier payables or accelerate receivables just before closing to artificially inflate closing cash.
 - **DSCR vs. ICR:** The **Debt Service Coverage Ratio (DSCR)** includes **scheduled principal amortization** in the denominator—not just interest (`E-CH06-03`):
-  $$\text{DSCR} = \frac{\text{EBITDA} - \text{Unfinanced Maintenance CapEx} - \text{Cash Taxes}}{\text{Cash Interest} + \text{Scheduled Principal Amortization}}$$
+  $$\text{DSCR} = \frac{\text{EBITDA} - \text{Unfinanced Maintenance CapEx} - \text{Cash Taxes} }{\text{Cash Interest} + \text{Scheduled Principal Amortization} }$$
 - **Coverage Fails Before Leverage Under Rate Shocks (`Evidence`, `E-CH06-03`):** When floating interest rates rise (Ch. 5), a borrower's balance-sheet leverage ($\text{Net Debt} / \text{EBITDA}$) looks unchanged while **DSCR and ICR compress immediately**. Every Layer 2 underwriting engine must therefore run a joint **revenue + rate + FX shock grid** to find the exact break-point where $\text{DSCR} < 1.0\times$.
 
 ---

@@ -42,7 +42,7 @@ In their canonical study of active private-market ownership, **Steven N. Kaplan 
 ### 3.1 The Deterministic Equity Value Bridge (Layer 2 Attribution)
 To verify whether a portfolio company's valuation gain reflects genuine operational engineering or merely temporary market multiple inflation, Layer 2 decomposes equity value creation deterministically:
 
-$$\Delta \text{Equity Value} = \underbrace{(\Delta \text{EBITDA} \times M_{\text{entry}})}_{\text{Operational Growth}} + \underbrace{(\Delta M \times \text{EBITDA}_{\text{exit}})}_{\text{Multiple Re-Rating}} + \underbrace{(-\Delta \text{Net Debt})}_{\text{De-Leveraging / Cash Generation}}$$
+$$\Delta \text{Equity Value} = \underbrace{(\Delta \text{EBITDA} \times M_{\text{entry} })}_{\text{Operational Growth} } + \underbrace{(\Delta M \times \text{EBITDA}_{\text{exit} })}_{\text{Multiple Re-Rating} } + \underbrace{(-\Delta \text{Net Debt})}_{\text{De-Leveraging / Cash Generation} }$$
 
 **Control Boundary (Majority vs. Minority Stakes):** Where your organization holds **majority control or strong board rights** (Private Equity / Infrastructure), AI-IDSS tracks all three pillars against an explicit 100-day and annual value-creation plan. Where your organization holds **minority public-equity stakes** without operational control, post-investment AI-IDSS shifts to **thesis-invalidation monitoring, earnings-quality surveillance, and position-sizing discipline**.
 

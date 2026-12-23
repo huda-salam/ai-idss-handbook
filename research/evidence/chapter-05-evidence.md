@@ -28,11 +28,11 @@
 - **Key Verified Findings:**
   - **Estimating Sovereign Default Spread:** Three primary market-based methods—(1) USD-denominated sovereign bond spread over a risk-free benchmark, (2) 10-year sovereign CDS spread adjusted for US CDS, or (3) local-currency sovereign rating default spread.
   - **Volatility-Adjusted Country Equity Risk Premium:**
-    $$\text{CRP} = \text{Sovereign Default Spread} \times \frac{\sigma_{\text{Country Equity}}}{\sigma_{\text{Country Bond}}}$$
+    $$\text{CRP} = \text{Sovereign Default Spread} \times \frac{\sigma_{\text{Country Equity} } }{\sigma_{\text{Country Bond} } }$$
     Total Equity Risk Premium = Mature Market ERP + CRP.
   - **Company-Level Exposure ($\lambda$ — Operation-Based, Not Headquarters-Based):**
     $$E(\text{Return}) = R_f + \beta(\text{Mature Market ERP}) + \lambda(\text{CRP})$$
-    A revenue-based proxy is $\lambda = (\% \text{ domestic revenue}_{\text{firm}}) / (\% \text{ domestic revenue}_{\text{average firm}})$.
+    A revenue-based proxy is $\lambda = (\% \text{ domestic revenue}_{\text{firm} }) / (\% \text{ domestic revenue}_{\text{average firm} })$.
   - **Empirical Illustration from Source:** Both headquartered in India, Tata Motors (91% domestic revenue $\rightarrow \lambda = 1.14$) carries vastly higher Indian country-risk exposure than Tata Consultancy Services (TCS, 7.62% domestic revenue $\rightarrow \lambda = 0.09$).
   - **Physical Production Nuance:** Even when revenues are exported, immovable physical production facilities (mines, factories, regulated concessions) located inside a country still expose the firm to domestic sovereign, tax, and operational risk.
 - **Evidence Boundary:** Revenue-based $\lambda$ is a tractable first-order approximation; advisors must adjust it for physical asset immobility, FX-denominated debt mismatch, and local regulatory/licensing dependency.

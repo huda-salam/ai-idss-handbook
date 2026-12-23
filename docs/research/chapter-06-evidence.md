@@ -17,7 +17,7 @@
   - Terminal Value in a discounted cash flow (DCF) model is governed by:
     $$\text{Terminal Value}_n = \frac{\text{EBIT}_{n+1}(1 - t)(1 - \text{Reinvestment Rate})}{\text{Cost of Capital} - \text{Expected Growth } (g)}$$
   - Perpetual growth requires capital reinvestment constrained by return on invested capital:
-    $$g = \text{Reinvestment Rate (RR)} \times \text{ROIC} \implies \text{RR} = \frac{g}{\text{ROIC}}$$
+    $$g = \text{Reinvestment Rate (RR)} \times \text{ROIC} \implies \text{RR} = \frac{g}{\text{ROIC} }$$
   - *"Terminal value is not an ATM"*: projecting high perpetual growth without deducting the required reinvestment rate (or letting terminal growth exceed the long-run nominal growth / risk-free rate of the economy) systematically inflates intrinsic value.
 - **Evidence Boundary:** Intrinsic valuation discipline applies across operating businesses; distressed, asset-heavy liquidation, or early-stage pre-revenue ventures require adapted valuation tools (liquidation/NAV or scenario-weighted option frameworks).
 - **Used in Chapter 6 for:** Auditing DCF underwriting packs and exposing terminal-value inflation in Layer 2 valuation models.
@@ -44,7 +44,7 @@
 - **Key Verified Findings:**
   - **Equity vs. Credit Lens:** Whereas equity buyers emphasize growth and multiple expansion, credit underwriters focus on (1) **cash conversion of EBITDA** (does adjusted EBITDA actually become cash after maintenance capex, cash taxes, and working capital?), (2) the **downside floor through an economic cycle**, and (3) **capital-structure seniority and collateral recovery** relative to where enterprise value breaks under stress.
   - **Debt Service Coverage Ratio (DSCR):**
-    $$\text{DSCR} = \frac{\text{EBITDA} - \text{Unfinanced Maintenance CapEx} - \text{Cash Taxes}}{\text{Cash Interest} + \text{Scheduled Principal Amortization}}$$
+    $$\text{DSCR} = \frac{\text{EBITDA} - \text{Unfinanced Maintenance CapEx} - \text{Cash Taxes} }{\text{Cash Interest} + \text{Scheduled Principal Amortization} }$$
     Unlike the simpler **Interest Coverage Ratio (ICR)** ($\text{EBITDA} / \text{Cash Interest}$), DSCR incorporates mandatory principal amortization.
   - **Coverage Fails Before Leverage Under Rate Shocks:** In a rising-rate environment, a business with unchanged operations can breach coverage ratios (DSCR/ICR) purely from higher floating interest costs while balance-sheet leverage ($\text{Net Debt} / \text{EBITDA}$) appears unchanged.
 - **Evidence Boundary:** Exact covenant threshold bands (e.g., 1.20x–1.50x DSCR or 3.5x–5.5x leverage) vary by asset class, sector cyclicality, and local Asian legal enforceability of collateral.

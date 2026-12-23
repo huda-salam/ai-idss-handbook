@@ -10,8 +10,8 @@ hero:
       text: Start Reading Chapter 1
       link: /chapters/chapter-01/
     - theme: alt
-      text: Read Release v1.0 Notes
-      link: /releases/release-v1.0
+      text: Open Pocket Playbook (v1.1)
+      link: /playbook/
 
 features:
   - icon: 🧭
@@ -55,3 +55,4 @@ This repository is locked to **English only** with **Asia Regional + Internation
 | **Part IV — Chapter 9** | **v2.0 (QA Pass)** | [Chapter 9: Human-in-the-Loop & Decision Accountability](/chapters/chapter-09/) |
 | **Part V — Chapter 10** | **v2.0 (QA Pass)** | [Chapter 10: Red-Teaming, Failure Modes & Cognitive Bias](/chapters/chapter-10/) |
 | **Part V — Chapter 11** | **v2.0 (QA Pass — Complete)** | [Chapter 11: The 90-Day Roadmap, Evaluation & Maintenance](/chapters/chapter-11/) |
+| **v1.1 Companion** | **v1.1 (Build Verified)** | [Executive Pocket Playbook](/playbook/) · [Release v1.1 Notes](/releases/release-v1.1) |

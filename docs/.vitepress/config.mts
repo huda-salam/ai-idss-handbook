@@ -7,10 +7,11 @@ export default defineConfig({
   themeConfig: {
     nav: [
       { text: 'Chapters', link: '/chapters/chapter-01/' },
+      { text: 'Pocket Playbook', link: '/playbook/' },
       { text: 'Research', link: '/research/regulatory-and-standards-landscape' },
       { text: 'Foundation', link: '/foundation/book-foundation' },
       { text: 'Reviews', link: '/reviews/review-011-chapter-11-and-release' },
-      { text: 'Release v1.0', link: '/releases/release-v1.0' },
+      { text: 'Release v1.1', link: '/releases/release-v1.1' },
       {
         text: 'Book OS',
         items: [
@@ -23,6 +24,17 @@ export default defineConfig({
       }
     ],
     sidebar: {
+      '/playbook/': [
+        {
+          text: 'Executive Pocket Playbook (v1.1)',
+          items: [
+            { text: 'Overview', link: '/playbook/' },
+            { text: 'Question Bank', link: '/playbook/ic-question-bank' },
+            { text: '1-Page Executive Brief', link: '/playbook/one-page-executive-brief' },
+            { text: 'Anti-Hallucination Prompts', link: '/playbook/anti-hallucination-prompt-cheatsheet' }
+          ]
+        }
+      ],
       '/chapters/': [
         {
           text: 'Part I — Mandate & Reasoning Discipline',
@@ -113,6 +125,7 @@ export default defineConfig({
         {
           text: 'Releases',
           items: [
+            { text: 'Release v1.1 — Executive Pocket Playbook', link: '/releases/release-v1.1' },
             { text: 'Release v1.0 — Complete Handbook', link: '/releases/release-v1.0' }
           ]
         }
