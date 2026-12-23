@@ -3,6 +3,7 @@
   --book-font-heading: var(--book-font-body);
   --book-content-width: 760px;
   --book-sidebar-width: 272px;
+  --vp-sidebar-width: var(--book-sidebar-width);
   --book-radius: 8px;
   --book-shadow: none;
   --book-line-height: 1.78;
@@ -26,8 +27,3 @@ body { font-family: var(--book-font-body); line-height: var(--book-line-height);
   box-shadow: var(--book-shadow);
 }
 .VPDoc .custom-block { border-radius: var(--book-radius); }
-.VPSidebar { width: var(--book-sidebar-width) !important; }
-
-@media (max-width: 960px) {
-  .VPSidebar { width: min(320px, 86vw) !important; }
-}

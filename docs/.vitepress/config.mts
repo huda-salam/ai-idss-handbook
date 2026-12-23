@@ -4,6 +4,9 @@ export default defineConfig({
   title: 'AI-IDSS Handbook',
   description: 'The AI-IDSS Playbook for Executive Advisors — Asia & International Edition, built on Book OS.',
   base: '/ai-idss-handbook/',
+  head: [
+    ['script', {}, "document.documentElement.dataset.bookStyle = 'sky'"]
+  ],
   themeConfig: {
     nav: [
       { text: 'Chapters', link: '/chapters/chapter-01/' },
