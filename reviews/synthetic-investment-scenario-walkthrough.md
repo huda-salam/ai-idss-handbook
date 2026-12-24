@@ -1,7 +1,7 @@
-# Task 32 / 32A — Synthetic Investment Scenario Walkthrough & Usability Audit
+# Task 32 / 32A / 32B — Synthetic Investment Scenario Walkthrough & Usability Audit
 
 - **Repository:** `huda-salam/ai-idss-handbook` (`main`)
-- **Tanggal Audit:** 2026-12-24 *(Diperbarui pada Task 32A — Koreksi Klasifikasi EWS, Reproduksibilitas Kalkulasi, Pelabelan Sintetis, Evaluasi Ulang Gap & Verdict)*
+- **Tanggal Audit:** 2026-12-24 *(Diperbarui pada Task 32A & Task 32B — Artefak Kalkulator Reproduksibel Mandiri [`reviews/artifacts/eaet_scenario_calculator.py`](artifacts/eaet_scenario_calculator.py))*
 - **Mode:** Validasi End-to-End *(Read-Only — nol perubahan pada bab, ADR, arsitektur, template resmi, Pocket Playbook, atau governance)*
 - **Tujuan:** Menguji apakah AI-IDSS Handbook (12 bab / 5 bagian per ADR-0004, Executive Pocket Playbook 5 kartu, W5H1 Template, dan Controlled Pilot Guide) dapat memandu satu kasus investasi portofolio secara utuh — serta memisahkan secara jujur bagian yang **tervalidasi di tingkat tabletop** dari bagian yang **belum tervalidasi sampai pilot lapangan dijalankan**.
 
@@ -67,8 +67,21 @@ Berdasarkan tabel [Ch. 6 §4.2](../chapters/chapter-06/index.md), ambang **EWS T
   - Menembus ambang **`DSCR < 1,10x`** → masuk kategori **`EWS Tier 3 — Red / Executive Escalation`**.
 - **Triase Restrukturisasi (Ch. 5 §5.1):** EAET diklasifikasikan sebagai **`Good Business, Bad Balance Sheet`** (permintaan terminal LNG inti utuh, tetapi ketidaksesuaian mata uang pendapatan IDR vs. utang USD *floating* merusak neraca) + sedikit gejala *working-capital execution drag* (DSO).
 
-#### 3.2 Formula & Asumsi Reproduksibel (Layer 2 Deterministik — Nol Aritmetika LLM)
-Seluruh angka pada tabel berikut dihitung oleh skrip Python deterministik dengan formula eksplisit:
+#### 3.2 Formula, Matriks Parameter Eksplisit & Skrip Reproduksibel (Layer 2 Deterministik — Nol Aritmetika LLM)
+Seluruh angka pada tabel berikut dihitung oleh skrip Python mandiri **[`reviews/artifacts/eaet_scenario_calculator.py`](artifacts/eaet_scenario_calculator.py)** (eksekusi: `python3 reviews/artifacts/eaet_scenario_calculator.py` → **`ALL 24 SCENARIO CHECKS PASSED`**, 6 skenario × 4 metrik dalam toleransi `OD-05`: `±$0,01 jt`, `±0,01x` DSCR, `±0,1 bulan` runway) tanpa asumsi tersembunyi di dalam formula:
+
+**Matriks Parameter yang Berbeda Antar-Skenario (`ScenarioInput`):**
+
+| Kode | Skenario | `fx_shock` | `rate_shock` | `vol_shock` | `tariff_passthrough` | `fx_hedge` | `usd_amort_defer` | `idr_amort_defer` | `usd_paydown` | `wc_drain_mult` |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| `S0` | T0 Entry Baseline | +0% | +0 bps | +0% | 0% | 0% | $0,0 jt | IDR 0,0 m | $0,0 jt | 0,0 |
+| `S1` | Q3–Q4 Actual (EWS Tier 2) | +8% | +50 bps | -10% | 0% | 0% | $0,0 jt | IDR 0,0 m | $0,0 jt | 1,0 |
+| `S2` | Severe Stress (EWS Tier 3) | +15% | +150 bps | -12% | 0% | 0% | $0,0 jt | IDR 0,0 m | $0,0 jt | 1,0 |
+| `S3` | Opsi A *(Provisional)* | +15% | +150 bps | -12% | 40% | 50% | $4,0 jt | IDR 24,0 m | $0,0 jt | 0,5 |
+| `S4` | Opsi B (Status Quo) | +15% | +150 bps | -12% | 0% | 0% | $0,0 jt | IDR 0,0 m | $0,0 jt | 1,0 |
+| `S5` | Opsi C *(Provisional)* | +15% | +150 bps | -12% | 0% | 0% | $0,0 jt | IDR 0,0 m | $25,0 jt | 1,0 |
+
+**Formula Deterministik Terverifikasi (`evaluate_scenario`):**
 - `FX = FX_0 × (1 + fx_shock)` dengan `FX_0 = 16.000`
 - `Rev_IDR = 1.600,0 × (1 + vol_shock) × (1 + fx_shock × passthrough_ratio)` *(IDR miliar)*
 - `EBITDA_IDR = Rev_IDR × 0,36`; `CFADS_IDR = EBITDA_IDR − 128,0`; `CFADS_USD = CFADS_IDR / (FX / 1.000)` *(USD juta)*
