@@ -17,7 +17,7 @@ If a brief exceeds **450 words**, move detailed valuation grids, data-room excer
 
 - **Decision ID:** [DR-YYYY-NNN]
 - **Date & Data Cut-off:** [YYYY-MM-DD HH:MM TZ] | **Oldest Material Feed:** [YYYY-MM-DD]
-- **Materiality Gate:** [Gate Tier 1 HOTL / Gate Tier 2 Advisor HITL / Gate Tier 3 Regional Director-IC HITL] | **Data Class:** [Data Tier 1–4]
+- **Materiality Gate:** [Gate Tier 1 HOTL / Gate Tier 2 Advisor HITL / Gate Tier 3 Investment Director / IC HITL] | **Data Class:** [Data Tier 1–4]
 - **Accountable Owner (`A`):** [Single Named Human & Title]
 - **Responsible Advisor (`R`):** [Name & Title]
 
@@ -63,9 +63,9 @@ If a brief exceeds **450 words**, move detailed valuation grids, data-room excer
 
 - **Decision ID:** `DR-DRY-001` `[ILLUSTRATIVE ONLY]`
 - **Date & Data Cut-off:** 2026-12-23 09:00 WIB | **Oldest Material Feed:** 2026-12-18 (BI FX & JIBOR curve)
-- **Materiality Gate:** `Gate Tier 3` — Regional IC Formal HITL Sign-Off | **Data Class:** `Data Tier 3` (Deal-Confidential)
-- **Accountable Owner (`A`):** Regional Director, ASEAN Infrastructure & Private Credit
-- **Responsible Advisor (`R`):** Special Assistant — AI-IDSS Strategy & Intelligence Advisor
+- **Materiality Gate:** `Gate Tier 3` — Investment Director / IC Formal HITL Sign-Off | **Data Class:** `Data Tier 3` (Deal-Confidential)
+- **Accountable Owner (`A`):** Investment Director / IC Chair, ASEAN Infrastructure & Private Credit *(or Regional Director where designated by firm DAM)*
+- **Responsible Advisor (`R`):** AI-IDSS Strategy & Intelligence Advisor
 
 #### 1. Bottom Line
 Approve **Option A (Modified 60% IDR-Hedged Tranche 1)** rather than the sponsor's proposed 100% USD facility, strictly conditioned on executing the unsigned Surabaya lease addendum and independent land appraisal before financial close. Under Option A, maintaining covenant headroom over 24 months is assessed as **Likely (55–80%)** with **Moderate Confidence**, capped by two unresolved legal and governance `Unknown`s.

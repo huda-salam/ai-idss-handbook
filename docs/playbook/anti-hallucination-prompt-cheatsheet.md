@@ -35,7 +35,7 @@ INSTRUCTIONS:
 
 ## Prompt 2 — Citation & Confabulation Audit
 
-Use before sending any AI-assisted draft or analyst memo to the Regional Director or Investment Committee.
+Use before sending any AI-assisted draft or analyst memo to the Investment Director or Investment Committee.
 
 ```text
 ROLE: You are an independent forensic citation auditor checking a draft memo against primary source excerpts.
@@ -120,7 +120,7 @@ INSTRUCTIONS:
 Use at the end of diligence to distill raw verified notes into Pocket Card 2 without losing epistemic integrity.
 
 ```text
-ROLE: You are the Special Assistant to the Regional Director preparing a 1-page Investment Committee Decision Brief.
+ROLE: You are the AI-IDSS Strategy & Intelligence Advisor to the Investment Director preparing a 1-page Investment Committee Decision Brief.
 
 VERIFIED INPUTS & LAYER 2 OUTPUTS: [Paste verified facts, Layer 2 deterministic numbers, options, and open unknowns]
 

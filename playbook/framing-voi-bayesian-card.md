@@ -11,7 +11,7 @@ Lock these six lines with the Investment Director before launching any Tier 2 or
 1. **Strategic Question & Trigger:** *What exact decision is needed, why now, and what is out of scope?*
 2. **Primary & Secondary Objectives:** *What are we optimizing (risk-adjusted Net IRR, principal preservation, liquidity/DPI, strategic entry)?*
 3. **Hard Constraints (Non-Negotiable):** *Ticket cap, country/FX limit, DSCR floor, regulatory/ESG red lines.*
-4. **Reversibility & Materiality Gate:** *Gate Tier 1 (HOTL) / Gate Tier 2 (Advisor HITL) / Gate Tier 3 (Regional Director-IC HITL).* *(Distinct from Data Confidentiality Tiers `Data Tier 1–4`, Ch. 10.)*
+4. **Reversibility & Materiality Gate:** *Gate Tier 1 (HOTL) / Gate Tier 2 (Advisor HITL) / Gate Tier 3 (Investment Director / IC HITL).* *(Distinct from Data Confidentiality Tiers `Data Tier 1–4`, Ch. 10.)*
 5. **Priority Intelligence Requirements (PIRs):** *Top 3–5 questions whose answers could actually flip our decision.*
 6. **Named Accountable (`A`) Owner & Deadline:** *Single human owner and target vote date.*
 
@@ -37,7 +37,7 @@ Use banded probability updates for **recurring, measurable risks**; switch to **
 2. **Test Diagnosticity (ACH — Heuer, 1999):** Ask: *"Is this new evidence much more likely under Thesis A than under Competing Thesis B?"* If it fits *both* hypotheses equally, its updating power is **zero**.
 3. **Grade Non-Audited Sources (Admiralty Code):** Tag source reliability (`A`–`F`) separately from information credibility (`1`–`6`) so prestigious sources never launder unverified rumors (`B4` ≠ `Fact`).
 4. **Update in ICD-203 Bands (Never Decimals):** Shift the likelihood band (e.g., *Likely 55–80%* → *Roughly Even 45–55%*) and execute any numeric odds update in **Layer 2 deterministic code**.
-5. **Log for Brier Calibration (Ch. 2 & Ch. 11):** Never score vague predictions like *"investment success."* Record four explicit fields in the Decision Record: **(a) falsifiable binary event**, **(b) objective resolution criteria**, **(c) fixed evaluation date/window**, and **(d) ICD-203 likelihood band midpoint (`p`)** scored against the realized binary outcome (`1` = occurred, `0` = did not occur).
+5. **Log for Brier Calibration (Ch. 2 & Ch. 11):** Never score vague predictions like *"investment success."* Record four explicit fields in the Decision Record: **(a) falsifiable binary event**, **(b) objective resolution criteria**, **(c) exact fixed calendar evaluation date (`YYYY-MM-DD` locked at decision time — convert planning horizons like *"T + 24 months"* into a concrete date)**, and **(d) ICD-203 likelihood band midpoint (`p`)** scored against the realized binary outcome (`1` = occurred, `0` = did not occur).
 
 ---
 

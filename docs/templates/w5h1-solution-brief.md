@@ -13,7 +13,7 @@
 - **Prepared By (`R` — Author & Coordinator):** `[Strategy & Intelligence Advisor]`
 - **Commercial Sponsor (`A` — Commercial, Capital & Portfolio-Intervention Gate):** `[Investment Director / IC Chair — single named human]`
 - **Legal / Compliance Gate (`A` — Privacy, External-AI Permission & NDA Purge Gate):** `[General Counsel / Chief Compliance Officer — separate named human]`
-- **Materiality Gate:** `[Gate Tier 1 (HOTL) / Gate Tier 2 (Advisor HITL) / Gate Tier 3 (Regional Director-IC HITL)]` *(distinct from Data Confidentiality Tiers below)*
+- **Materiality Gate:** `[Gate Tier 1 (HOTL) / Gate Tier 2 (Advisor HITL) / Gate Tier 3 (Investment Director / IC HITL)]` *(distinct from Data Confidentiality Tiers below)*
 - **Lifecycle Stage:** `[Strategic Posture / Pre-Investment / Post-Investment / Governance]`
 - **Date & Version:** `[YYYY-MM-DD | v1.0]`
 

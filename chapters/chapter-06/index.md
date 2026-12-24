@@ -83,7 +83,7 @@ To keep PPV high and preserve executive attention, every EWI in an AI-IDSS must 
 |---|---|---|---|
 | **Tier 1 — Green / Watchlist Log** | Single leading indicator deviates (e.g., 1 macro metric or minor DSO uptick) | Analyst / AI-IDSS Monitoring Queue (**Never** paged to Regional Director) | Logged silently for monthly review; zero executive interruption |
 | **Tier 2 — Amber / Advisor Review** | $\ge 2$ corroborating indicators breach (e.g., DSO + DPO stretch, or Z''-Score enters *Gray Zone*) | **Strategy & Intelligence Advisor** + Deal Lead | Verify data freshness (Ch. 10) & deliver 1-page review memo within **48 hours** |
-| **Tier 3 — Red / Executive Escalation** | Composite crisis/covenant breach ($\ge 3$ KLR macro signals, DSCR $< 1.10\times$, or acute liquidity/regulatory shock) | **Regional Director / IC Chair** (Human HITL Gate, Ch. 11) | **3-Bullet Flash Alert within 2 hours** + emergency containment / restructuring triage within **24 hours** |
+| **Tier 3 — Red / Executive Escalation** | Composite crisis/covenant breach ($\ge 3$ KLR macro signals, DSCR $< 1.10\times$, or acute liquidity/regulatory shock) | **Investment Director / IC Chair** (Human HITL Gate, Ch. 11) | **3-Bullet Flash Alert within 2 hours** + emergency containment / restructuring triage within **24 hours** |
 
 ### 4.3 Crisis Mode: The 3-Bullet Flash Alert Template (Tier 3 Shocks)
 When an acute, high-materiality event breaks (e.g., sudden capital controls, counterparty default, or abrupt regulatory ban), do **not** delay for a polished 2-page memo. Issue a verified 3-bullet Flash Alert immediately:

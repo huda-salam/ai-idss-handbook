@@ -8,7 +8,7 @@
 
 - **Core Question:** Where must human control gates sit inside an AI-IDSS workflow, and how should approvals, challenges, and overrides be documented?
 - **Core Mechanism:** Human oversight must scale with **materiality and irreversibility**, mapped cleanly across the four stages of human–automation interaction (`E-CH09-01`): high auditable automation in **information acquisition and analysis** (Stages 1–2), paired with strict human authority in **decision selection and capital execution** (Stages 3–4). Crucially, nominal *"a human clicked approve"* workflows fail into **rubber-stamping** (`E-CH09-02`) unless backed by **Effective Challenge** (`E-CH09-03`), explicit **Decision Rights (RACI)**, and immutable **Decision Records**.
-- **Executive Takeaway:** An AI system—or an external AI vendor—is **never** the Accountable (`A`) owner of a capital or risk decision. When a Regional Director approves or overrides an AI-IDSS recommendation, institutional safety depends on recording **who decided, what evidence and counterevidence existed at decision time, and why any AI warning was overridden**.
+- **Executive Takeaway:** An AI system—or an external AI vendor—is **never** the Accountable (`A`) owner of a capital or risk decision. When an **Investment Director / IC Chair** approves or overrides an AI-IDSS recommendation, institutional safety depends on recording **who decided, what evidence and counterevidence existed at decision time, and why any AI warning was overridden**.
 
 ::: tip Evidence Boundary
 Human–automation staging is grounded in Parasuraman, Sheridan & Wickens (2000, *IEEE Transactions on Systems, Man, and Cybernetics*, `E-CH09-01`); structural critiques of rubber-stamp human oversight are grounded in Green (2022, *Computer Law & Security Review*, `E-CH09-02`); institutional Effective Challenge, non-transferable senior accountability, and override-KRI tracking are grounded in Federal Reserve SR 11-7 (`E-CH09-03`) alongside Asian supervisory expectations (MAS FEAT, Indonesia OJK 2025, HKMA ART, Japan METI/FSA in [Regulatory Landscape](/research/regulatory-and-standards-landscape)). Firm-specific currency thresholds and binding fiduciary law remain `Unknown` and require alignment with your Delegated Authority Matrix and General Counsel.
@@ -45,13 +45,13 @@ To make human oversight real rather than theatrical, pair **SR 11-7 Effective Ch
 |---|---|---|---|
 | **Gate Tier 1 — Monitored Automation** | **Human-on-the-Loop (HOTL)** | Low-risk, reversible information tasks (public-news tagging, macro feed ingestion, routine peer-table refresh) | Automated execution with periodic sampling audit & drift monitoring (Ch. 10) |
 | **Gate Tier 2 — Advisor Effective Challenge** | **Human-in-the-Loop (HITL)** | Medium-materiality analytical outputs (deal screening shortlists, Amber EWS portfolio reviews, valuation stress updates) | **Advisor** independently audits lineage, assumptions, and counterevidence before forwarding to leadership |
-| **Gate Tier 3 — Executive / IC Sign-Off** | **Formal Multi-Person HITL** | High-materiality or hard-to-reverse commitments (capital deployment, covenant waivers, restructuring, exits, Red EWS escalations) | **Regional Director / Investment Committee** formal vote after dedicated pre-read, explicit red-team challenge (Ch. 7), and logged **Decision Record** |
+| **Gate Tier 3 — Executive / IC Sign-Off** | **Formal Multi-Person HITL** | High-materiality or hard-to-reverse commitments (capital deployment, covenant waivers, restructuring, exits, Red EWS escalations) | **Investment Director / IC Chair** *(or Regional Director where designated by firm governance)* formal vote after dedicated pre-read, explicit red-team challenge (Ch. 7), and logged **Decision Record** |
 
 ```mermaid
 flowchart LR
     AI["AI-IDSS Stages 1–2<br/>(Acquisition & Deterministic Analysis)"] --> T1["Tier 1: HOTL<br/>(Low-Risk / Reversible)<br/>Periodic Sampling Audit"]
     AI --> T2["Tier 2: HITL<br/>(Medium Materiality)<br/>Advisor Effective Challenge"]
-    T2 --> T3["Tier 3: Multi-Person HITL<br/>(High Stakes / Hard to Reverse)<br/>Regional Director / IC Vote"]
+    T2 --> T3["Gate Tier 3: Multi-Person HITL<br/>(High Stakes / Hard to Reverse)<br/>Investment Director / IC Vote"]
     T3 --> DR["Immutable Decision Record<br/>(Approve / Modify / Override + Kill Triggers)"]
     DR --> KRI["Quarterly Override-KRI<br/>& Model Re-Validation Loop"]
     KRI -.-> AI
@@ -92,15 +92,15 @@ Human leaders *should* override AI-IDSS recommendations whenever off-model conte
 ```markdown
 # Decision Record — [ID: DR-YYYY-NNN]
 - **Date & Data Cut-off:** [Timestamp] | **W3C PROV-DM Lineage ID:** [PROV-YYYY-NNN]
-- **Decision Materiality Gate:** Gate Tier 2 (Advisor HITL) / Gate Tier 3 (Regional Director-IC HITL) | **Data Classification:** Data Tier 1–4 (Ch. 10)
-- **Named Accountable Owner (A — Gate 5):** [Full Name & Title]
+- **Decision Materiality Gate:** Gate Tier 2 (Advisor HITL) / Gate Tier 3 (Investment Director / IC HITL) | **Data Classification:** Data Tier 1–4 (Ch. 10)
+- **Named Accountable Owner (A — Gate 5):** [Full Name & Title — default: Investment Director / IC Chair]
 - **Decision Chosen:** [Exact Option Selected from Ch. 6 Memo]
 - **AI-IDSS Signal / Model Output:** [Summary + Layer 2 Version + Epistemic Tags]
 - **Reference Class Benchmark:** [Outside-view base rate from Reference-Class Store]
 - **Brier-Scorable Forecast Specification (No Vague "Investment Success" Labels):**
   - *Falsifiable Binary Event:* [e.g., "Trailing TTM DSCR remains >= 1.15x across all 8 quarters post-close"]
   - *Resolution Criteria & Source:* [e.g., Audited/reconciled quarterly lender compliance certificates]
-  - *Evaluation Date / Window:* [Exact calendar date, e.g., T + 24 months]
+  - *Fixed Calendar Evaluation Date:* [YYYY-MM-DD — exact calendar date locked at decision time, e.g., 2028-12-24; convert planning horizons like "T + 24 months" into a fixed date before sign-off]
   - *Stated Probability:* [ICD-203 Likelihood band + midpoint `p`, e.g., Likely (55–80%), midpoint 0.675]
 - **Override Status:** [Aligned / Modified / Overridden]
 - **Rationale & Counterevidence Considered:** [Why chosen over alternatives; off-model facts if overridden]
@@ -118,10 +118,10 @@ Human leaders *should* override AI-IDSS recommendations whenever off-model conte
 
 > **Label:** *Composite Illustrative Scenario* (synthetic governance walkthrough illustrating documented override discipline).
 
-During a regional infrastructure credit review, Layer 2 flags a **Tier 2 Amber Warning** because the borrower's trailing 12-month DSCR sits at **1.18x (Illustrative)** due to a temporary one-time port closure. The Regional Director decides to **override the Amber pass-flag and approve a structured tranche**—but enforces the Chapter 11 protocol:
+During a regional infrastructure credit review, Layer 2 flags a **Tier 2 Amber Warning** because the borrower's trailing 12-month DSCR sits at **1.18x (Illustrative)** due to a temporary one-time port closure. The **Investment Director** decides to **override the Amber pass-flag and approve a structured tranche**—but enforces the Chapter 11 protocol:
 1. **Effective Challenge:** The Advisor and Risk Officer verify via port-authority records (`Fact`) that throughput has already recovered, while flagging lingering FX refinancing exposure (`Assumption`).
 2. **Compensating Control:** Approval is conditioned on a **6-month Debt Service Reserve Account (DSRA)** funded at closing and a mandatory **90-day DSCR re-test**.
-3. **Logged Decision Record:** All facts, counterarguments, and the 90-day kill trigger are committed to `DR-2026-014` under the Regional Director's name—turning an override into an auditable institutional learning asset rather than an untraceable gut call.
+3. **Logged Decision Record:** All facts, counterarguments, and the 90-day kill trigger are committed to `DR-2026-014` under the **Investment Director's** name—turning an override into an auditable institutional learning asset rather than an untraceable gut call.
 
 ---
 
