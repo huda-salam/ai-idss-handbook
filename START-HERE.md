@@ -23,7 +23,7 @@ Start here if you are new to AI-Enabled Intelligent Decision Support Systems and
 
 Start here if you need fast executive synthesis, clear decision framing, anti-advocacy option comparison, and governance guardrails without technical jargon:
 
-1. **Immediate Boardroom Tools (2–4 min per card):** [Executive Pocket Playbook (v2.0)](playbook/index.md)
+1. **Immediate Boardroom Tools (2–4 min per card):** [Executive Pocket Playbook (5 Field Cards)](playbook/index.md)
    - [Pocket Card 1: IC & Due Diligence Question Bank](playbook/ic-question-bank.md)
    - [Pocket Card 2: 1-Page Executive Brief Template](playbook/one-page-executive-brief.md)
    - [Pocket Card 4: Strategic Framing, VoI & Bayesian Calibration](playbook/framing-voi-bayesian-card.md)
@@ -31,7 +31,7 @@ Start here if you need fast executive synthesis, clear decision framing, anti-ad
    - [Chapter 6: Decision Memos & Early Warning Systems](chapters/chapter-06/index.md) — Pull-mode decision memos and push-mode early warning discipline
    - [Chapter 7: Red-Teaming, Failure Modes & Cognitive Bias](chapters/chapter-07/index.md) — Premortems, regime shifts, and bias defenses
    - [Chapter 11: Human-in-the-Loop & Decision Accountability](chapters/chapter-11/index.md) — Non-transferable human ownership (`A`), RACI, overrides, and Decision Records
-3. **Commissioning a Capability Without Coding It:** Read [Chapter 8: Translating Advisory Needs into Solution Briefs (W5H1)](chapters/chapter-08/index.md), use the reusable [W5H1 Solution Brief Template](templates/w5h1-solution-brief.md), and keep [Pocket Card 5](playbook/w5h1-solution-brief-card.md) on hand when scoping IT or vendor proposals.
+3. **Commissioning & Controlled Pilot Execution:** Read [Chapter 8: Translating Advisory Needs into Solution Briefs (W5H1)](chapters/chapter-08/index.md), use the reusable [W5H1 Solution Brief Template](templates/w5h1-solution-brief.md) and [Pocket Card 5](playbook/w5h1-solution-brief-card.md), and govern your first field test using the [Controlled Pilot Guide (60-Day Field-Test Design)](pilot/controlled-pilot-guide.md).
 
 ---
 
@@ -48,7 +48,7 @@ Start here if you act as the strategic and epistemic bridge between Regional Lea
    - [Chapter 8: Translating Advisory Needs into Solution Briefs — The W5H1 Framework](chapters/chapter-08/index.md) *(paired with [W5H1 Template](templates/w5h1-solution-brief.md) & [Pocket Card 5](playbook/w5h1-solution-brief-card.md))*
    - [Chapter 9: Anatomy of an AI-IDSS *(ENABLER)*](chapters/chapter-09/index.md) — 10-Question Technical Architecture Audit
    - [Chapter 10: Data Governance, Signal Quality & Security *(ENABLER)*](chapters/chapter-10/index.md) — 8-Point Data Readiness Checklist
-3. **Daily Field Tools:** Keep [Executive Pocket Playbook (v2.0)](playbook/index.md) (including [Pocket Card 3: Anti-Hallucination Prompting Cheatsheet](playbook/anti-hallucination-prompt-cheatsheet.md)) on hand before every committee session.
+3. **Daily Field Tools & Controlled Pilot:** Keep [Executive Pocket Playbook (5 Field Cards)](playbook/index.md) (including [Pocket Card 3: Anti-Hallucination Prompting Cheatsheet](playbook/anti-hallucination-prompt-cheatsheet.md)) on hand before every committee session, and use the [Controlled Pilot Guide](pilot/controlled-pilot-guide.md) to run a bounded Gate Tier 2 pilot aligned to Chapter 12.
 
 ---
 
@@ -69,7 +69,7 @@ This repository operates on **Book OS** editorial, epistemic, and quality-gate s
 1. **Read the Strategic & Editorial Anchors First:**
    - [`foundation/ai-idss-strategic-north-star.md`](foundation/ai-idss-strategic-north-star.md) — Identity, 7 capability domains, W5H1, and `CORE / ENABLER / HANDOVER` rules
    - [`foundation/book-foundation.md`](foundation/book-foundation.md) & [`foundation/architecture.md`](foundation/architecture.md) — Canonical ownership and terminology
-   - [`decisions/0004-executive-first-12-chapter-architecture.md`](decisions/0004-executive-first-12-chapter-architecture.md) & [`reviews/task-15-chapter-migration-map.md`](reviews/task-15-chapter-migration-map.md) — Approved ADR 0004 12-chapter architecture and legacy-to-target crosswalk *(structurally migrated in Task 16; Ch. 8 W5H1 full authoring queued for Task 17)*
+   - [`decisions/0004-executive-first-12-chapter-architecture.md`](decisions/0004-executive-first-12-chapter-architecture.md) & [`reviews/task-15-chapter-migration-map.md`](reviews/task-15-chapter-migration-map.md) — Approved ADR 0004 12-chapter architecture and legacy-to-target crosswalk *(structurally migrated in Task 16; Ch. 8 W5H1 authored in Task 17)*
 2. **Follow Repository & Evidence Workflows:**
    - [`workflow/repository-contribution-guide.md`](workflow/repository-contribution-guide.md)
    - [`workflow/research-and-evidence.md`](workflow/research-and-evidence.md)

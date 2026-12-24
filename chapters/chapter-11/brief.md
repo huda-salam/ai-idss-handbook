@@ -41,7 +41,7 @@ Human oversight scales with materiality and irreversibility: the higher the capi
 - Low-risk public-news tagging can run under *Human-on-the-Loop* periodic sampling.
 
 ### Practical implications
-- Advisors maintain a 3-tier gate model: Tier 1 Monitored Automation, Tier 2 Advisor Review, Tier 3 Investment Committee Sign-Off.
+- Advisors maintain a 3-tier gate model: Gate Tier 1 Monitored Automation, Gate Tier 2 Advisor Review, Gate Tier 3 Investment Director / IC Sign-Off.
 
 ## Evidence boundary
 - **Established:** Governance principles and decision-rights separation.
@@ -55,7 +55,7 @@ Human oversight scales with materiality and irreversibility: the higher the capi
 ## Retrieval metadata
 - **Questions:** Who owns an AI-assisted decision? How do we avoid rubber-stamp HITL? What goes into a Decision Record?
 - **Concepts:** HITL Gate, Decision Rights (RACI), Override Protocol, Decision Record
-- **Cases:** Documenting a Regional Director's override of an AI risk flag
+- **Cases:** Documenting an Investment Director's override of an AI risk flag
 - **Red flags:** Missing named human decision owner
 
 ## v2.0 Additions (ADR 0003)

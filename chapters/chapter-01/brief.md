@@ -3,7 +3,7 @@
 ## Identity
 
 - **Chapter:** 1 (Part I — Strategic North Star, Mandate & Epistemic Discipline | Class: **CORE**)
-- **Purpose:** Establish the strategic mandate of the *Special Assistant to the Regional Director – AI-IDSS Strategy & Intelligence Advisor* and define a clear taxonomy distinguishing BI dashboards, predictive analytics, generative AI, and AI-IDSS.
+- **Purpose:** Establish the strategic mandate of the *AI-IDSS Strategy & Intelligence Advisor for the Investment Director* and define a clear taxonomy distinguishing BI dashboards, predictive analytics, generative AI, and AI-IDSS.
 - **Reader capability improved:** Map investment decision problems to the right system class and articulate the advisor's boundary clearly to both executives and technical teams.
 - **Primary question:** What structurally separates AI-IDSS from BI and generative AI, and how does the advisor turn technology into stronger investment decisions?
 - **Related questions:** When should a team *not* build an AI-IDSS? Where does the advisor add irreplaceable value?

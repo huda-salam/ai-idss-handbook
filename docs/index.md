@@ -13,7 +13,7 @@ hero:
       text: Start Chapter 1
       link: /chapters/chapter-01/
     - theme: alt
-      text: Open Pocket Playbook (v2.0)
+      text: Open Pocket Playbook (5 Cards)
       link: /playbook/
 
 features:
@@ -70,6 +70,7 @@ This handbook equips the **Investment Director** and **AI-IDSS Strategy & Intell
 |---|---|---|
 | **Strategic North Star** | **CORE** | [AI-IDSS Strategic North Star](/foundation/ai-idss-strategic-north-star) · [Book Foundation](/foundation/book-foundation) · [Knowledge Architecture](/foundation/architecture) |
 | **Executive Pocket Playbook** | **CORE** | [Playbook Overview (5 Field Cards)](/playbook/) · [Release v2.0 Record](/releases/release-v2.0) |
+| **Controlled Pilot Guide** | **CORE** | [Controlled Pilot & Field-Test Design (60-Day Gate Tier 2 Plan)](/pilot/controlled-pilot-guide) |
 | **Part I — Strategic North Star, Mandate & Epistemic Discipline** | **CORE** | [Ch. 1: Advisor Mandate & Decision Architecture](/chapters/chapter-01/) · [Ch. 2: Epistemic & Probabilistic Discipline](/chapters/chapter-02/) |
 | **Part II — Strategic, Investment & Risk Intelligence** | **CORE** | [Ch. 3: Country Macro & Sector Micro](/chapters/chapter-03/) · [Ch. 4: Pre-Investment Underwriting](/chapters/chapter-04/) · [Ch. 5: Post-Investment Portfolio & Exit](/chapters/chapter-05/) |
 | **Part III — Intelligent Advisory & Decision Resilience** | **CORE** | [Ch. 6: Decision Memos & Early Warning Systems](/chapters/chapter-06/) · [Ch. 7: Red-Teaming, Failure Modes & Bias](/chapters/chapter-07/) |

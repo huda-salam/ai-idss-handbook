@@ -45,7 +45,7 @@ Language models and analytical pipelines output fluent, confident text. Because 
 - During urgent risk alerts (*circuit breakers*), immediate defensive action may be required before evidence is complete—yet uncertainty remains explicitly labeled.
 
 ### Practical implications
-- Include a compact *What We Know / What We Infer / What Remains Unknown* block and a 10-minute Epistemic Audit Checklist before any major brief reaches the Regional Director.
+- Include a compact *What We Know / What We Infer / What Remains Unknown* block and a 10-minute Epistemic Audit Checklist before any major brief reaches the Investment Director / IC Chair.
 
 ## Evidence boundary
 - **Established:** Book OS epistemic rules, intelligence tradecraft standards (Kent 1964, ICD 203), processing fluency mechanism, and NIST confabulation taxonomy.
