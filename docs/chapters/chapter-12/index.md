@@ -31,8 +31,8 @@ Regardless of market cycle, foundation-model generation, or Asian jurisdiction, 
 
 Michael Watkins's *The First 90 Days* (`E-CH11-03`) demonstrates that executive transitions fail when leaders impose a uniform playbook without diagnosing institutional reality. Before proposing a single AI workflow, the advisor classifies the regional office using Watkins's **STARS** lens:
 
-- **Start-up:** No existing AI-IDSS, fragmented data rooms, informal IC memos. *Priority:* Build foundational data hygiene (Ch. 10) and one narrow Tier 2 workflow before touching Tier 3 capital decisions.
-- **Turnaround:** A prior vendor AI tool failed, hallucinated in front of the Regional Director, or triggered a compliance freeze. *Priority:* Audit failure root causes, lock down RBAC and epistemic labeling (Ch. 2, Ch. 10), and rebuild trust through verifiable provenance.
+- **Start-up:** No existing AI-IDSS, fragmented data rooms, informal IC memos. *Priority:* Build foundational data hygiene (Ch. 10) and one narrow Gate Tier 2 workflow before touching Gate Tier 3 capital decisions.
+- **Turnaround:** A prior vendor AI tool failed, hallucinated in front of the Investment Director, or triggered a compliance freeze. *Priority:* Audit failure root causes, lock down RBAC and epistemic labeling (Ch. 2, Ch. 10), and rebuild trust through verifiable provenance.
 - **Realignment:** Existing BI dashboards and analysts work well, but regional cross-border risks (macro/FX/regulatory) are surfacing too late. *Priority:* Wire an Early Warning System (Ch. 6) into existing portfolio reviews rather than replacing core underwriting tools.
 - **Sustaining Success / Accelerated Growth:** Mature data warehouse and disciplined IC already exist. *Priority:* Compress the Days 1–30 audit and focus on scaling red-team premortems (Ch. 7) and multi-market coverage across Asia.
 
@@ -52,7 +52,7 @@ flowchart LR
 1. **Negotiate the Mandate (Ch. 1 & Ch. 11):** Align explicitly with the Investment Director (`A` for commercial/capital/portfolio-intervention decisions) and Legal/Compliance (`A` for privacy, external-AI permission & NDA purge) on gate-separated Decision Rights RACI (Ch. 8 & Ch. 11).
 2. **Inventory Data & 4-Tier Regulatory Boundaries (Ch. 8 & Ch. 10):** Map confidential/stale data sources and distinguish applicable **binding laws** (e.g., Indonesia's pre-existing UU PDP binding since 17 Oct 2024 + secondary-reported implementing PP 33/2026 effective 6 months post-promulgation, Singapore PDPA, South Korea AI Basic Act Act No. 20676 eff. 22 Jan 2026 where Art. 4(1)/Art. 2(4)(g) triggers apply, China PIPL/CAC), **binding sectoral regulations** (e.g., POJK 11/2022 commercial-bank IT governance), **regulator-issued supervisory guidance** (OJK Apr 2025, MAS FEAT, HKMA ART), and **voluntary frameworks** via [International & Asia AI Governance Landscape](/research/regulatory-and-standards-landscape).
 3. **Lock the Pre-Deployment Baseline (`E-CH11-02`):** Following Kaplan & Norton's baseline-before-target rule, measure 30 days of *current* IC operations before introducing AI: average memo turnaround time, IC rework/clarification cycles, EWS false-alarm rate, and completeness of risk documentation. Without a baseline, post-launch ROI claims are unfalsifiable.
-4. **Select One Narrow High-Signal Pilot & Sign the W5H1 Solution Brief (Ch. 8):** Choose a medium-frequency, bounded-risk (Tier 2) workflow — such as automated covenant-headroom extraction for monthly portfolio monitoring (Ch. 5) or structured country-macro stress briefs (Ch. 3) — rather than an irreversible Tier 3 deal-approval engine. Before engaging IT or vendors, author and sign a technology-neutral **W5H1 Solution Brief** ([Ch. 8](/chapters/chapter-08/), [W5H1 Template](/templates/w5h1-solution-brief), [Pocket Card 5](/playbook/w5h1-solution-brief-card)) and formally close firm-specific **Open Decisions (`OD-01`–`OD-07`)** (Delegated Authority Matrix mapping, IPS hard rules, External-AI Permission Policy, freshness limits, numeric rounding tolerances, legally cleared replay cases, and NDA purge standards per [`references/technical-reference-index.md`](/references/technical-reference-index)).
+4. **Select One Narrow High-Signal Pilot & Sign the W5H1 Solution Brief (Ch. 8):** Choose a medium-frequency, bounded-risk (Gate Tier 2) workflow — such as automated covenant-headroom extraction for monthly portfolio monitoring (Ch. 5) or structured country-macro stress briefs (Ch. 3) — rather than an irreversible Gate Tier 3 deal-approval engine. Before engaging IT or vendors, author and sign a technology-neutral **W5H1 Solution Brief** ([Ch. 8](/chapters/chapter-08/), [W5H1 Template](/templates/w5h1-solution-brief), [Pocket Card 5](/playbook/w5h1-solution-brief-card)) and formally close firm-specific **Open Decisions (`OD-01`–`OD-07`)** (Delegated Authority Matrix mapping, IPS hard rules, External-AI Permission Policy, freshness limits, numeric rounding tolerances, legally cleared replay cases, and NDA purge standards per [`references/technical-reference-index.md`](/references/technical-reference-index)).
 
 #### Phase 2 (Days 31–60): Narrow High-Signal Pilot & Guardrails
 1. **Deploy Inside the Real Workflow (Not a Toy Sandbox):** Run the pilot on live deals or portfolio companies in *shadow-then-assisted* mode alongside existing analysts for 3–5 full committee cycles.
@@ -92,9 +92,9 @@ Following Kaplan & Norton's Balanced Scorecard (`E-CH11-02`), the advisor mainta
 | Perspective | Metric Name | Type | What It Measures (Operational Definition) | Anti-Gaming Guardrail |
 |---|---|---|---|---|
 | **Decision Quality** | **IC Memo Rework Rate** | Lagging Outcome | % of IC memos sent back for missing evidence, unverified claims, or unmodeled downside scenarios. | Audited by IC Secretary / independent reviewer, not self-reported by deal sponsor. |
-| **Risk Detection** | **Early-Warning Lead Time** | Lagging Outcome | Median days between first verified Tier 2/3 EWS alert and formal covenant breach, downgrade, or liquidity event. | Paired with **False-Alarm Ratio** (Ch. 6) so teams cannot inflate lead time by flooding noisy alerts. |
+| **Risk Detection** | **Early-Warning Lead Time** | Lagging Outcome | Median days between first verified EWS Tier 2/3 alert and formal covenant breach, downgrade, or liquidity event. | Paired with **False-Alarm Ratio** (Ch. 6) so teams cannot inflate lead time by flooding noisy alerts. |
 | **Epistemic Integrity** | **Verified Provenance Coverage** | Leading Driver | % of material factual claims in AI-assisted memos linked to primary, timestamped, non-hallucinated sources. | Spot-checked monthly via random 10% red-team citation audit. |
-| **Governance & HITL** | **Decision Record Completeness** | Leading Driver | % of Tier 2/3 AI-assisted decisions with logged human owner, assumptions, override rationale, and kill triggers (Ch. 11). | Audited quarterly against compliance checklist (ISO 42001 / MAS / OJK). |
+| **Governance & HITL** | **Decision Record Completeness** | Leading Driver | % of Gate Tier 2/3 AI-assisted decisions with logged human owner, assumptions, override rationale, and kill triggers (Ch. 11). | Audited quarterly against compliance checklist (ISO 42001 / MAS / OJK). |
 | **Calibration & Bias** | **Meaningful Override Rate** | Guardrail | % of AI recommendations modified or rejected by human reviewers *with documented analytical justification*. | Flag both extremes: near-0% signals automation bias; >80% signals broken model utility. |
 | **Cycle Efficiency** | **Time-to-Verified-Brief** | Leading Driver | Hours from request intake to *citation-verified* executive brief (not raw first draft). | Never tracked without Rework Rate and Provenance Coverage to prevent speed-over-accuracy gaming. |
 
@@ -108,7 +108,7 @@ An AI-IDSS handbook written once and shelved becomes dangerous within two quarte
 
 ### A. Scheduled Governance Reviews (Time-Driven)
 - **Monthly (30 min — Operational Health):** Review EWS false-alarm ratios, data-feed freshness logs, and spot-check 10% of Decision Record citations.
-- **Quarterly (90 min — Committee & Model Audit):** Present the Balanced Outcome KPI dashboard to the Regional Director and Risk Lead; audit override rates for automation bias; review vendor model version changes and RBAC permissions.
+- **Quarterly (90 min — Committee & Model Audit):** Present the Balanced Outcome KPI dashboard to the Investment Director and Risk Lead; audit override rates for automation bias; review vendor model version changes and RBAC permissions.
 - **Annually (Full Playbook Refresh):** Re-verify the regulatory landscape (OJK, MAS, HKMA, FSA/METI, Korea, China, EU AI Act), re-validate macro/micro radar weights, and retire obsolete workflows.
 
 ### B. Event-Driven Maintenance Triggers (Immediate Action)
@@ -125,11 +125,11 @@ Do **not** wait for the quarterly review when any of the following four events o
 
 *(Note: All figures and entities below are composite illustrations designed to show the 90-day mechanism in practice.)*
 
-**Context:** A Southeast Asian multi-strategy regional office (*Turnaround* STARS profile) previously spent six months on a vendor-led generative AI "deal copilot." Usage dashboards boasted 400+ prompts/week, yet the Regional Director ignored its outputs because an early memo fabricated a borrower's EBITDA covenant threshold.
+**Context:** A Southeast Asian multi-strategy regional office (*Turnaround* STARS profile) previously spent six months on a vendor-led generative AI "deal copilot." Usage dashboards boasted 400+ prompts/week, yet the Investment Director ignored its outputs because an early memo fabricated a borrower's EBITDA covenant threshold.
 
 - **Days 1–30 (Audit & Baseline):** The newly appointed AI-IDSS Advisor halts broad expansion, audits the failure (ungrounded RAG chunking of PDF footnotes + zero RBAC separation), and logs a 30-day baseline: monthly portfolio credit memos average 14 analyst hours with a 35% IC rework rate due to missing FX-sensitivity checks.
-- **Days 31–60 (Narrow High-Signal Pilot):** Instead of rebuilding a full deal copilot, the advisor launches a single Tier 2 pilot: *Monthly Covenant & FX-Headroom Extraction* across 12 portfolio companies, enforcing mandatory primary-source page citations, `[Fact]/[Assumption]` tags, and a 1-page Decision Record. At Day 60, the pilot clears its gate: citation provenance hits 98% (audited), time-to-verified-brief drops from 14 to 7.5 hours, and IC rework drops from 35% to 12% across four committee cycles.
-- **Days 61–90 (Cadence & Living Governance):** The Regional Director formally adopts the workflow into the standing monthly portfolio review. A parallel experimental "automated valuation commentary" pilot that failed to beat analyst verification speed is **killed cleanly at Day 60** rather than kept alive as a vanity demo. Quarterly event-driven maintenance is wired into the office's risk calendar.
+- **Days 31–60 (Narrow High-Signal Pilot):** Instead of rebuilding a full deal copilot, the advisor launches a single Gate Tier 2 pilot: *Monthly Covenant & FX-Headroom Extraction* across 12 portfolio companies, enforcing mandatory primary-source page citations, `[Fact]/[Assumption]` tags, and a 1-page Decision Record. At Day 60, the pilot clears its gate: citation provenance hits 98% (audited), time-to-verified-brief drops from 14 to 7.5 hours, and IC rework drops from 35% to 12% across four committee cycles.
+- **Days 61–90 (Cadence & Living Governance):** The Investment Director formally adopts the workflow into the standing monthly portfolio review. A parallel experimental "automated valuation commentary" pilot that failed to beat analyst verification speed is **killed cleanly at Day 60** rather than kept alive as a vanity demo. Quarterly event-driven maintenance is wired into the office's risk calendar.
 
 ---
 
@@ -141,7 +141,7 @@ Do **not** wait for the quarterly review when any of the following four events o
 **Advisor Rebuttal & Boundary:** A big-bang rollout only succeeds when an institution *already* possesses clean, unified data lineage, mature model risk governance, and high analytical standardization (*Sustaining Success* STARS profile — where Phase 1 can indeed be compressed). For the vast majority of regional investment offices operating across heterogeneous Asian markets, currencies, and legal systems, big-bang deployment multiplies unverified hallucinations across every committee simultaneously, triggering a trust collapse (*Turnaround* failure) that sets adoption back 12–24 months.
 
 ### Core Failure Modes to Guard Against
-1. **Pilot Purgatory:** Running perpetual "Phase 2" proofs-of-concept with no Day-60 kill-or-promote authority. *Fix:* Pre-commit to a binary Day-60 gate signed by the Regional Director.
+1. **Pilot Purgatory:** Running perpetual "Phase 2" proofs-of-concept with no Day-60 kill-or-promote authority. *Fix:* Pre-commit to a binary Day-60 gate signed by the Investment Director.
 2. **Vanity-Metric Theater:** Reporting prompt counts or tool logins to senior management while decision quality stagnates (`E-CH11-01`). *Fix:* Report only Balanced Outcome KPIs tied to verified baselines.
 3. **Playbook Ossification:** Treating this handbook and its guardrails as a static PDF rather than a versioned operating system (`E-CH11-04`). *Fix:* Tie playbook revisions directly to the four event-driven triggers.
 
@@ -151,10 +151,10 @@ Do **not** wait for the quarterly review when any of the following four events o
 
 ### Phase 1: Days 1–30 (Audit, Baseline & Alignment)
 - [ ] Classify regional office maturity using the **STARS** diagnosis (`E-CH11-03`).
-- [ ] Sign off on the **Decision Rights RACI** and Tier 1/2/3 materiality boundaries with the Regional Director (Ch. 11).
+- [ ] Sign off on the **Decision Rights RACI** and Gate Tier 1/2/3 materiality boundaries with the Investment Director (Ch. 11).
 - [ ] Complete **Data Classification & 4-Tier Cross-Border Regulatory Audit** (Ch. 8 & Ch. 10; see [Regulatory Landscape](/research/regulatory-and-standards-landscape)).
 - [ ] Lock the **30-Day Pre-Deployment Baseline** (IC rework rate, EWS false-alarm rate, time-to-verified-brief).
-- [ ] Select **one narrow Tier 2 pilot**, sign its **W5H1 Solution Brief** ([Ch. 8](/chapters/chapter-08/) / [Template](/templates/w5h1-solution-brief)), formally close firm-specific **Open Decisions (`OD-01`–`OD-07`)**, and pre-publish its **Day-60 Scale-or-Kill Criteria**.
+- [ ] Select **one narrow Gate Tier 2 pilot**, sign its **W5H1 Solution Brief** ([Ch. 8](/chapters/chapter-08/) / [Template](/templates/w5h1-solution-brief)), formally close firm-specific **Open Decisions (`OD-01`–`OD-07`)**, and pre-publish its **Day-60 Scale-or-Kill Criteria**.
 
 ### Phase 2: Days 31–60 (Narrow High-Signal Pilot & Guardrails)
 - [ ] Run the pilot on live committee inputs for **3–5 full decision cycles**.

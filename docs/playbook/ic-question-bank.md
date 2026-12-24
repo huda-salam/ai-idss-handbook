@@ -6,7 +6,7 @@
 
 ## How to Use This Card
 
-Pick **3 to 5 questions** matching the live decision stage—never read all 15 like a mechanical checklist. Every question is phrased in plain executive language so you can challenge deal teams, risk officers, or external advisors without needing to debate code. Listen specifically for the **Red-Flag Non-Answer**: if a presenter dodges the question with narrative polish or an unverified model score, pause the gate (`Tier 2` / `Tier 3`) until primary evidence or Layer 2 deterministic math is produced.
+Pick **3 to 5 questions** matching the live decision stage—never read all 15 like a mechanical checklist. Every question is phrased in plain executive language so you can challenge deal teams, risk officers, or external advisors without needing to debate code. Listen specifically for the **Red-Flag Non-Answer**: if a presenter dodges the question with narrative polish or an unverified model score, pause the gate (`Gate Tier 2` / `Gate Tier 3`) until primary evidence or Layer 2 deterministic math is produced.
 
 ---
 

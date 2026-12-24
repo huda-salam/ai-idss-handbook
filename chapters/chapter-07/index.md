@@ -8,7 +8,7 @@
 
 - **Core Question:** How can we systematically break an AI-assisted recommendation before markets or operational reality do it for us?
 - **Core Mechanism:** Across all three layers of the 3-Layer Executive Mental Model (Ch. 1; technical enablers detailed in Ch. 9–10), AI-IDSS failures rarely announce themselves with an error screen; they fail **silently and fluently** through six technical failure modes (*Data Drift, Model/Concept Drift, Structural Regime Shift, Hallucination, Silent Staleness, and Indirect Prompt Injection*) compounded by human cognitive traps (*Automation Bias, Algorithm Aversion, Anchoring, and Redundant-Signal Overconfidence*). **Structured Red-Teaming** inverts normal advocacy by using **Prospective Hindsight (Premortems)** (`E-CH10-02`) to hunt for hidden break-points before capital is committed.
-- **Executive Takeaway:** Never treat a clean historical backtest as proof of future resilience. Before any Tier 3 capital commitment (Ch. 11), run a structured **Red-Team & Premortem Protocol**—starting from the assumption that the investment has *already failed*—to surface the exact macro, micro, data, or governance crack that breaks the thesis.
+- **Executive Takeaway:** Never treat a clean historical backtest as proof of future resilience. Before any Gate Tier 3 capital commitment (Ch. 11), run a structured **Red-Team & Premortem Protocol**—starting from the assumption that the investment has *already failed*—to surface the exact macro, micro, data, or governance crack that breaks the thesis.
 
 ::: tip Evidence Boundary
 Cognitive bias mechanisms (anchoring, representativeness, availability, and redundant-input overconfidence) are grounded in Tversky & Kahneman (1974, *Science*, `E-CH10-01`); decision noise hygiene is grounded in Kahneman, Sibony & Sunstein (2021, `E-CH10-04`); automation bias (*omission* vs. *commission* errors), algorithm aversion, and explanation-induced over-reliance are grounded in Parasuraman & Manzey (2010, `E-CH01-03`), Dietvorst, Simmons & Massey (2015, `E-CH01-06`), and Bansal et al. (2021, *ACM CHI*, `E-CH10-04`); premortem prospective hindsight is grounded in Klein (2007, *Harvard Business Review*, `E-CH10-02`); concept drift and structural regime switching are grounded in Gama et al. (2014, *ACM Computing Surveys*) and Hamilton (1989, *Econometrica*, `E-CH10-03`). Firm-specific loss-reduction rates and novel geopolitical shock timing remain `Unknown`.
@@ -58,7 +58,7 @@ AI does not eliminate human bias—poorly designed AI interfaces **turbocharge**
 
 ## 5. The Structured Red-Team & Premortem Protocol
 
-Drawing on **Gary Klein's Project Premortem** (2007, *Harvard Business Review*, `E-CH10-02`)—a practical risk technique informed by laboratory behavioral research on prospective hindsight (**Mitchell, Russo & Pennington, 1989**, *Journal of Behavioral Decision Making*, which found that while temporal perspective alone had relatively little independent influence, framing an outcome as *certain* rather than uncertain produced longer, more specific explanations)—and **NIST AI RMF / AI 600-1** adversarial testing (`E-CH10-04`), every Tier 3 decision (Ch. 11) must pass a repeatable **4-Step Red-Team Protocol** *(note: applying premortems to Investment Committee red-teaming is a practical institutional inference, not an empirical investment-industry benchmark)*:
+Drawing on **Gary Klein's Project Premortem** (2007, *Harvard Business Review*, `E-CH10-02`)—a practical risk technique informed by laboratory behavioral research on prospective hindsight (**Mitchell, Russo & Pennington, 1989**, *Journal of Behavioral Decision Making*, which found that while temporal perspective alone had relatively little independent influence, framing an outcome as *certain* rather than uncertain produced longer, more specific explanations)—and **NIST AI RMF / AI 600-1** adversarial testing (`E-CH10-04`), every Gate Tier 3 decision (Ch. 11) must pass a repeatable **4-Step Red-Team Protocol** *(note: applying premortems to Investment Committee red-teaming is a practical institutional inference, not an empirical investment-industry benchmark)*:
 
 ```mermaid
 flowchart LR
@@ -112,7 +112,7 @@ An investment team proposes backing a regional consumer-fintech expansion across
 
 ### 7.1 Core Trade-Offs
 - **Adversarial Rigor vs. Team Cohesion:** Red-teaming can feel politically abrasive if deal teams interpret challenges as personal attacks; institutionalizing it as a **mandatory, non-personal protocol** on all Tier 3 deals removes personal friction.
-- **Red-Team Scope vs. Speed:** Running a full 15-point premortem on trivial operational updates wastes bandwidth; restrict full red-team sessions to Tier 3 material/irreversible decisions (Ch. 11).
+- **Red-Team Scope vs. Speed:** Running a full 15-point premortem on trivial operational updates wastes bandwidth; restrict full red-team sessions to Gate Tier 3 material/irreversible decisions (Ch. 11).
 
 ### 7.2 High-Frequency Failure Modes
 1. **Theater Red-Teaming:** Testing only mild, comfortable scenarios guaranteed to pass while avoiding the true thesis-killer.
@@ -128,7 +128,7 @@ Growth-oriented partners sometimes argue: *"If you always imagine failure first,
 
 ## 8. Advisor Action Protocol: 6-Step Red-Team Execution
 
-1. **Gate by Materiality:** Mandate full red-team premortems for all Tier 3 capital commitments, restructurings, and major model launches; exempt trivial Tier 1 updates.
+1. **Gate by Materiality:** Mandate full red-team premortems for all Gate Tier 3 capital commitments, restructurings, and major model launches; exempt trivial Gate Tier 1 updates.
 2. **Enforce Challenger Independence:** Appoint a red-team lead outside the deal sponsor's reporting line (Ch. 11).
 3. **Collect Blind First-Pass Views:** Have IC reviewers note key risks *before* seeing the AI recommendation to curb anchoring (`E-CH10-01`).
 4. **Run the 20-Minute Premortem:** Frame the session as *"assume this failed in 24 months—write down why"* (`E-CH10-02`).

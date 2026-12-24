@@ -120,7 +120,7 @@ Standard DCF spreadsheets miss four structural realities of Asian capital market
 4. **Adverse Selection & Agency Screening (Akerlof, 1970; Jensen & Meckling, 1976):** Sellers and local promoters systematically hold private information about customer churn, deferred capex, or related-party leakage. Rather than relying solely on narrative assurances in a VDR, convert suspected information asymmetries into **contractual screening devices**—earn-outs, escrow holdbacks, NWC pegs, arm's-length related-party covenants, and independent audit conditions.
 
 ### 4.6 Structured Non-Financial & Strategic Impact Scorecard
-To ensure non-financial implications are evaluated systematically alongside Layer 2 DCF/DSCR outputs (rather than buried as ad-hoc caveats), score every Tier 2/3 deal qualitatively (*Strong / Adequate / Fragile / Unknown*) across five dimensions:
+To ensure non-financial implications are evaluated systematically alongside Layer 2 DCF/DSCR outputs (rather than buried as ad-hoc caveats), score every Gate Tier 2/3 deal qualitatively (*Strong / Adequate / Fragile / Unknown*) across five dimensions:
 1. **Strategic Optionality & Real-Option Value:** Does the deal unlock staged expansion or asymmetric downside protection?
 2. **Regulatory & Political Durability:** Exposure to licensing renewals, price caps, or cross-border policy shifts (Ch. 3).
 3. **Governance & Promoter Integrity:** Related-party transparency, minority veto rights, and alignment of incentives.
@@ -138,7 +138,7 @@ Where does AI-IDSS genuinely create an edge in pre-investment, and where does it
 | **1. Sourcing & Screening** | Ingest market filings, news, and teasers; map sector/geography against IPS filters; cluster peer comps | Final shortlist judgment and relationship sourcing | IPS rule check; no autonomous outreach |
 | **2. VDR Triage & Diligence** | Index Virtual Data Room (VDR) with citations; hunt contradictions between management deck, audited footnotes, and contracts (Ch. 9 RAG) | Verifying off-book liabilities, promoter integrity, site visits, and legal enforceability | **Strict Deal-Level ACL & MNPI Isolation** (Ch. 10 — never mix VDR files across deals or external public LLMs) |
 | **3. Valuation & Stress Testing** | Extract historical line items into structured tables (with page-level provenance) | **All DCF, WACC/$\lambda$, Terminal Value ($\text{RR}=g/\text{ROIC}$), IRR/MOIC, and DSCR math** in deterministic code/templates | Automated sanity checks (currency match, TV % of EV, DSCR downside floor) |
-| **4. IC Memo & Structuring** | Draft structured first-pass IC memo sections tagged with *Fact / Assumption / Inference / Unknown* (Ch. 2, Ch. 6) | Pricing approval, covenant negotiation, legal terms, and final Invest / Pass vote | **Tier 3 IC HITL Gate** & logged **Decision Record** (Ch. 11) |
+| **4. IC Memo & Structuring** | Draft structured first-pass IC memo sections tagged with *Fact / Assumption / Inference / Unknown* (Ch. 2, Ch. 6) | Pricing approval, covenant negotiation, legal terms, and final Invest / Pass vote | **Gate Tier 3 IC HITL Gate** & logged **Decision Record** (Ch. 11) |
 
 ---
 

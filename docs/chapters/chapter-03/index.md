@@ -190,7 +190,7 @@ Suppose a Southeast Asian economy experiences a **12% local-currency depreciatio
 ## 8. Trade-Offs, Failure Modes & The Strong Counterargument
 
 ### 8.1 Core Trade-Offs
-- **Sensitivity vs. Alert Fatigue:** Lowering KLR EWS thresholds catches downturns earlier but increases false positives; advisors must explicitly agree on an acceptable false-alarm budget with the Regional Director (`E-CH05-01`).
+- **Sensitivity vs. Alert Fatigue:** Lowering KLR EWS thresholds catches downturns earlier but increases false positives; advisors must explicitly agree on an acceptable false-alarm budget with the Investment Director (`E-CH05-01`).
 - **Granularity vs. Data Burden:** Computing accurate company-specific $\lambda$ and pass-through lags requires clean revenue-geography and unit-cost data—forcing stronger Layer 1 data contracts (Ch. 10) and CFO reporting discipline (Ch. 5).
 
 ### 8.2 High-Frequency Failure Modes
@@ -222,7 +222,7 @@ Before signing off on any AI-IDSS macro module or country-level investment brief
 ## 10. Evidence Boundaries, Open Unknowns & Cross-References
 
 ### Open Unknowns (*And How Your Office Can Know Them*)
-- **Optimal EWS Threshold Percentiles Across Diverse Asian FX Regimes (`Unknown`):** No universal percentile fits floating (JPY/KRW), managed-float (IDR/SGD/THB), and pegged (HKD) economies alike. *How to know it:* backtest candidate composite KLR thresholds over 10–15 years of local drawdown episodes and sign off on the noise-to-signal trade-off with the Regional Director.
+- **Optimal EWS Threshold Percentiles Across Diverse Asian FX Regimes (`Unknown`):** No universal percentile fits floating (JPY/KRW), managed-float (IDR/SGD/THB), and pegged (HKD) economies alike. *How to know it:* backtest candidate composite KLR thresholds over 10–15 years of local drawdown episodes and sign off on the noise-to-signal trade-off with the Investment Director.
 - **Private-Company Input-Cost Pass-Through Elasticity (`Unknown`):** Listed-peer averages rarely match unlisted Asian SMEs or mid-cap portfolio firms. *How to know it:* track realized ASP vs. unit COGS quarterly across 8 quarters of portfolio operating data (Ch. 5).
 - **Timing of Discrete Political-Economy Interventions (`Unknown`):** Export bans, windfall taxes, or capital controls cannot be predicted reliably by time-series models. *How to know it:* pair quantitative macro feeds with structured local regulatory-gazette monitoring and human counsel review.
 

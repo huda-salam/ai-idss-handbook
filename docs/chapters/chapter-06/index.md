@@ -79,13 +79,13 @@ Peer-reviewed human-factors research explains why naive AI-IDSS alert dashboards
 ### 4.2 The Three-Tier EWS Governance Model
 To keep PPV high and preserve executive attention, every EWI in an AI-IDSS must be assigned to one of three operational tiers—and **no alert may be deployed without a pre-agreed Trigger → Owner → Action → SLA contract**:
 
-| Severity Tier | Trigger Standard (Composite PPV) | Primary Recipient / Owner | Required Action & SLA |
+| EWS Severity Tier | Trigger Standard (Composite PPV) | Primary Recipient / Owner | Required Action & SLA |
 |---|---|---|---|
-| **Tier 1 — Green / Watchlist Log** | Single leading indicator deviates (e.g., 1 macro metric or minor DSO uptick) | Analyst / AI-IDSS Monitoring Queue (**Never** paged to Regional Director) | Logged silently for monthly review; zero executive interruption |
-| **Tier 2 — Amber / Advisor Review** | $\ge 2$ corroborating indicators breach (e.g., DSO + DPO stretch, or Z''-Score enters *Gray Zone*) | **Strategy & Intelligence Advisor** + Deal Lead | Verify data freshness (Ch. 10) & deliver 1-page review memo within **48 hours** |
-| **Tier 3 — Red / Executive Escalation** | Composite crisis/covenant breach ($\ge 3$ KLR macro signals, DSCR $< 1.10\times$, or acute liquidity/regulatory shock) | **Investment Director / IC Chair** (Human HITL Gate, Ch. 11) | **3-Bullet Flash Alert within 2 hours** + emergency containment / restructuring triage within **24 hours** |
+| **EWS Tier 1 — Green / Watchlist Log** | Single leading indicator deviates (e.g., 1 macro metric or minor DSO uptick) | Analyst / AI-IDSS Monitoring Queue (**Never** paged to Investment Director) | Logged silently for monthly review; zero executive interruption |
+| **EWS Tier 2 — Amber / Advisor Review** | $\ge 2$ corroborating indicators breach (e.g., DSO + DPO stretch, or Z''-Score enters *Gray Zone*) | **Strategy & Intelligence Advisor** + Deal Lead | Verify data freshness (Ch. 10) & deliver 1-page review memo within **48 hours** |
+| **EWS Tier 3 — Red / Executive Escalation** | Composite crisis/covenant breach ($\ge 3$ KLR macro signals, DSCR $< 1.10\times$, or acute liquidity/regulatory shock) | **Investment Director / IC Chair** (Human HITL Gate, Ch. 11) | **3-Bullet Flash Alert within 2 hours** + emergency containment / restructuring triage within **24 hours** |
 
-### 4.3 Crisis Mode: The 3-Bullet Flash Alert Template (Tier 3 Shocks)
+### 4.3 Crisis Mode: The 3-Bullet Flash Alert Template (EWS Tier 3 Shocks)
 When an acute, high-materiality event breaks (e.g., sudden capital controls, counterparty default, or abrupt regulatory ban), do **not** delay for a polished 2-page memo. Issue a verified 3-bullet Flash Alert immediately:
 1. **Verified Fact & Timestamp:** What exact event occurred, from which primary source, and what remains unverified (`Unknown`).
 2. **Direct Portfolio / Deal Exposure:** Exact holdings, unhedged FX/debt exposure, or live deal commitments affected (Layer 2 deterministic lookup).
@@ -114,10 +114,10 @@ flowchart LR
 
 > **Label:** *Composite Illustrative Scenario* (synthetic operational comparison demonstrating memo and EWS discipline).
 
-- **Before (Legacy Workflow):** Ahead of a regional portfolio review, an analyst emails a 38-slide deck alongside 14 automated "Amber" macro/news alerts generated that week. The Regional Director skims three slides, ignores the noisy alerts (classic probability matching, `E-CH08-02`), and misses a covenant-headroom squeeze buried on slide 29.
+- **Before (Legacy Workflow):** Ahead of a regional portfolio review, an analyst emails a 38-slide deck alongside 14 automated "Amber" macro/news alerts generated that week. The Investment Director skims three slides, ignores the noisy alerts (classic probability matching, `E-CH08-02`), and misses a covenant-headroom squeeze buried on slide 29.
 - **After (Chapter 6 Protocol):**
-  - Routine single-indicator news items stay silently in **Tier 1**.
-  - When a portfolio company simultaneously hits **DSO > 70 days** and **projected DSCR = 1.12x** under the Ch. 3 FX curve, Layer 3 fires **one Tier 2 Amber alert** to the Advisor.
+  - Routine single-indicator news items stay silently in **EWS Tier 1**.
+  - When a portfolio company simultaneously hits **DSO > 70 days** and **projected DSCR = 1.12x** under the Ch. 3 FX curve, Layer 3 fires **one EWS Tier 2 Amber alert** to the Advisor.
   - The Advisor delivers a **1.5-page Decision Memo** (BLUF upfront, 3 structured options—*Proactive Refinancing*, *Working-Capital Facility + Covenant Waiver*, or *Accelerated Divestiture*—explicit `Fact`/`Assumption`/`Unknown` tags, and kill triggers). The IC approves Option B in 20 minutes and logs the Decision Record (Ch. 11).
 
 ---
@@ -135,7 +135,7 @@ flowchart LR
 4. **Missing Kill Criteria:** Approving capital without writing down in advance what evidence would force a reversal.
 
 ### 7.3 The Strong Counterargument: "Senior Leaders Want All the Detail Before Signing"
-Analysts often push back: *"If I send a 1–2 page memo, our Regional Director will think we skipped the deep work and ask for every raw table anyway."*
+Analysts often push back: *"If I send a 1–2 page memo, our Investment Director will think we skipped the deep work and ask for every raw table anyway."*
 
 **Our Response (`Judgment`):** Executives rarely complain about clarity; they complain when brevity hides missing rigor. A disciplined 1–2 page memo paired with a **hyperlinked, page-cited Technical Appendix** gives leadership immediate decision clarity while proving that every Layer 2 calculation and VDR footnote is one click away.
 
@@ -143,7 +143,7 @@ Analysts often push back: *"If I send a 1–2 page memo, our Regional Director w
 
 ## 8. Advisor Action Protocol: 6-Step Memo & EWS Gate
 
-1. **Test the 30-Second BLUF:** Can the Regional Director identify the decision needed, recommended option, and top downside in the first 3 lines?
+1. **Test the 30-Second BLUF:** Can the Investment Director identify the decision needed, recommended option, and top downside in the first 3 lines?
 2. **Audit All Six DQ Elements:** Confirm $\ge 2$ genuine alternatives (no single-option advocacy), explicit trade-offs, and named ownership (`E-CH08-01`).
 3. **Verify Epistemic Tags & Lineage:** Check that every headline metric carries `Fact` / `Assumption` / `Inference` / `Unknown` status (Ch. 2) and a freshness timestamp (Ch. 10).
 4. **Lock In "What Would Change Our Mind":** Require at least two quantitative kill/reversal triggers wired directly into Layer 2 monitoring.

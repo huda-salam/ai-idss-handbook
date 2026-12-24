@@ -6,11 +6,11 @@
 
 ## 1. The Three-Tier Boundary Rule (Keep Executive & Engineering Separate)
 
-| Tier | Who Owns It (Gate-Separated RACI) | What Belongs Here |
+| Requirement Tier | Who Owns It (Gate-Separated RACI) | What Belongs Here |
 |---|---|---|
-| **Tier 1: Business & Decision** | **Investment Director (`A` — Commercial, Capital & Portfolio-Intervention Gate)**; **Advisor (`R`)** | Target investment decision, pain point, risk appetite, gate-separated `A`, outcome criteria |
-| **Tier 2: Functional & Transition (W5H1)** | **Advisor (`R`)** + **Legal/Compliance (`A` — Privacy, External-AI Permission & NDA Purge Gate)** + Risk (`C`) + IT BA (`C`) | Inputs/outputs, citations, zero-LLM math within rounding tolerances (`OD-05`), `STALE` handling, confidentiality tier, replay/shadow gates, testable acceptance criteria |
-| **Tier 3: Technical Implementation** | **IT Department & External Vendors (`R` — Engineering)** | Code, databases, APIs, LLM adapters, cloud topology, RBAC implementation, automated test harnesses |
+| **Requirement Tier 1: Business & Decision** | **Investment Director (`A` — Commercial, Capital & Portfolio-Intervention Gate)**; **Advisor (`R`)** | Target investment decision, pain point, risk appetite, gate-separated `A`, outcome criteria |
+| **Requirement Tier 2: Functional & Transition (W5H1)** | **Advisor (`R`)** + **Legal/Compliance (`A` — Privacy, External-AI Permission & NDA Purge Gate)** + Risk (`C`) + IT BA (`C`) | Inputs/outputs, citations, zero-LLM math within rounding tolerances (`OD-05`), `STALE` handling, Data Classification Tier, replay/shadow gates, testable acceptance criteria |
+| **Requirement Tier 3: Technical Implementation** | **IT Department & External Vendors (`R` — Engineering)** | Code, databases, APIs, LLM adapters, cloud topology, RBAC implementation, automated test harnesses |
 
 *Golden Rule:* **Define, evaluate, and govern the solution — never code the solution.** *(The W5H1 Solution Brief is this handbook's practical executive synthesis, not a formal ISO or IIBA standard.)*
 

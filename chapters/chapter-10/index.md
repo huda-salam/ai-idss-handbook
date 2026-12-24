@@ -98,7 +98,7 @@ A common executive misconception is: *"If we self-host the LLM inside our own cl
 To mitigate **OWASP `LLM02:2025`** and **`LLM08:2025` (*Vector and Embedding Weaknesses*)**, verify that IT or vendors enforce five conceptual security controls *(low-level implementation mechanics—such as `BM25`/cache predicates, `CDC/webhooks/ReBAC`, and `Vec2Text` protections—are documented for engineers in [Technical Reference Index §5](/references/technical-reference-index))*:
 
 1. **Pre-Retrieval Document Access Filtering:** Every indexed document chunk must inherit the exact permissions of its source file and be filtered **before** search ranking—never filtered only after retrieval (post-filtering degrades quality and risks leaking that a restricted deal exists).
-2. **Consistent Access Enforcement Across All Search & Cache Paths:** Enforce identical user-permission checks across every search path and saved-answer cache so an un-scoped cache never serves a Regional Director's confidential answer to an unauthorized user.
+2. **Consistent Access Enforcement Across All Search & Cache Paths:** Enforce identical user-permission checks across every search path and saved-answer cache so an un-scoped cache never serves an Investment Director's confidential answer to an unauthorized user.
 3. **Prompt Permission Revocation:** When an analyst leaves a deal team or resigns, access rights in the AI search store must revoke promptly (automated near-real-time sync)—never waiting for weekly manual batch updates.
 4. **Protect AI Search Indexes Like Source Documents:** Because mathematical text representations (embeddings) can partially reconstruct original text if exposed, require IT/vendors to encrypt AI search stores at rest, lock down raw access, and include them in NDA deletion and retention schedules.
 5. **Immutable Retrieval Audit Logs:** Log *who* queried, *which document IDs/versions* were retrieved, and *when*—essential for OJK, MAS, HKMA, and internal audit examinations.
@@ -111,7 +111,7 @@ To mitigate **OWASP `LLM02:2025`** and **`LLM08:2025` (*Vector and Embedding Wea
 
 A regional investment firm deploys a self-hosted RAG assistant across its SharePoint folders using one shared service account:
 - **Failure Path (Flat Index):** An analyst in the public-equities desk asks: *"Summarize our current exposure and valuation multiples for Southeast Asian cold-chain logistics."* Because the vector index dropped SharePoint folder ACLs, the assistant retrieves chunks from a restricted *Project Glacier* M&A folder (MNPI) alongside public reports—triggering an immediate compliance breach.
-- **Governed Path (3-Gate Layer 1):** *Project Glacier* is tagged `Tier 4 (MNPI)` with deal-team-only ACLs enforced pre-retrieval across both BM25 and vector indexes. The public-equities analyst's query returns *only* Tier 1–2 permitted research, logs the retrieval audit trail, and never reveals that *Project Glacier* exists.
+- **Governed Path (3-Gate Layer 1):** *Project Glacier* is tagged `Data Tier 4 (MNPI)` with deal-team-only ACLs enforced pre-retrieval across both BM25 and vector indexes. The public-equities analyst's query returns *only* Data Tier 1–2 permitted research, logs the retrieval audit trail, and never reveals that *Project Glacier* exists.
 
 ---
 
@@ -119,13 +119,13 @@ A regional investment firm deploys a self-hosted RAG assistant across its ShareP
 
 ### Key Trade-offs
 - **Onboarding Friction vs. Breach Prevention:** Enforcing metadata schemas, lineage registration, and pre-retrieval ACLs slows adding new data sources from hours to days—yet prevents catastrophic MNPI leaks and silent data-staleness errors.
-- **PII Redaction vs. Contextual Fidelity:** Scrubbing names at ingestion permanently reduces privacy risk, but in KYC or sponsor due diligence authorized teams need exact entity names; in those cases, enforce strict Tier 4 ACLs internally and redact only at external API boundaries.
+- **PII Redaction vs. Contextual Fidelity:** Scrubbing names at ingestion permanently reduces privacy risk, but in KYC or sponsor due diligence authorized teams need exact entity names; in those cases, enforce strict Data Tier 4 ACLs internally and redact only at external API boundaries.
 
 ### Strong Counterargument & Boundary Condition: *Governance Bottleneck on Public Research*
 - **Counterargument:** *"If analysts must file BCBS 239 lineage tickets and legal transfer reviews just to test a new public macroeconomic API or scrape regional trade news, our intelligence team will move slower than competitors."*
 - **Boundary Resolution:** Split your environment cleanly into two zones:
-  - **Zone A — Public Research Sandbox (Tier 1 Only):** Fast self-service ingestion of verified public feeds with automated `as_of_timestamp` tagging and zero access to internal/deal data.
-  - **Zone B — Governed Production & Deal Vault (Tiers 2–4):** Mandatory 3-Gate controls, BCBS 239 definitions, pre-retrieval ACLs, and cross-border compliance gates.
+  - **Zone A — Public Research Sandbox (Data Tier 1 Only):** Fast self-service ingestion of verified public feeds with automated `as_of_timestamp` tagging and zero access to internal/deal data.
+  - **Zone B — Governed Production & Deal Vault (Data Tiers 2–4):** Mandatory 3-Gate controls, BCBS 239 definitions, pre-retrieval ACLs, and cross-border compliance gates.
 
 ---
 
@@ -138,7 +138,7 @@ Require engineering and data owners to sign off on all eight items before approv
 3. **Lineage Recorded:** Can every aggregated figure be traced back to source system, version, and manual adjustments?
 4. **Freshness SLA:** Are `as_of_timestamp` and normal vs. stress staleness thresholds automated and visible to users?
 5. **Bias & Missingness Declared:** Are survivorship-bias status and missing-field rates explicitly documented?
-6. **4-Tier Classification & DLP:** Is the source tagged (Tier 1–4), and are Tier 3–4 PII/MNPI items blocked—both via API routing and endpoint DLP—from ungoverned consumer or unauthorized offshore endpoints?
+6. **4-Tier Data Classification & DLP:** Is the source tagged (`Data Tier 1–4`), and are Data Tier 3–4 PII/MNPI items blocked—both via API routing and endpoint DLP—from ungoverned consumer or unauthorized offshore endpoints?
 7. **Pre-Retrieval Access & Cache Parity:** Are source document permissions enforced pre-retrieval across all search paths and answer caches with prompt revocation sync?
 8. **Audit & Deletion Parity:** Are retrieval logs immutable and vector chunks wired into retention/deletion schedules?
 
@@ -154,7 +154,7 @@ Require engineering and data owners to sign off on all eight items before approv
   - BCBS 239 is formally a banking prudential standard; non-bank capital allocators adopt it proportionally.
   - Cross-border privacy guidance here is an architectural governance reference, not formal legal advice.
 - **Explicit Unknowns & How to Know Them:**
-  - *Whether dense vector embeddings legally constitute personal data under every Asian privacy regulator's enforcement practice:* **Unknown / Evolving**. **How your office should handle it:** treat embeddings generated from Tier 4 PII as PII (encrypt, enforce ACLs, honor deletion requests) and review quarterly with regional legal counsel.
+  - *Whether dense vector embeddings legally constitute personal data under every Asian privacy regulator's enforcement practice:* **Unknown / Evolving**. **How your office should handle it:** treat embeddings generated from Data Tier 4 PII as PII (encrypt, enforce ACLs, honor deletion requests) and review quarterly with regional legal counsel.
 - **Cross-references:**
   - **Previous Chapter:** [Chapter 9 — Anatomy of an AI-IDSS *(ENABLER)*](/chapters/chapter-09/)
   - **Next in Learning Path:** [Chapter 11 — Human-in-the-Loop & Decision Accountability](/chapters/chapter-11/)

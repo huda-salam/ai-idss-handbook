@@ -133,7 +133,7 @@ Two years after closing a regional industrial-packaging buyout, reported quarter
 2. **Layer 2 Deterministic Solvency & Correlation Engine:**
    - Emerging Market **Z''-Score** slips from **2.85 (Safe) to 1.68 (Gray Zone, Illustrative)**.
    - Cross-portfolio aggregation reveals that **three other portfolio companies** in the same country also face floating-rate refinancing walls within 15 months—exposing a hidden portfolio-wide liquidity correlation (`E-CH07-03`).
-3. **Advisor Escalation (Ch. 6 & 11):** Instead of waiting for a missed debt payment, the Regional Director initiates a proactive out-of-court maturity extension, tightens receivables collection, and halts non-essential capex—preserving equity value while credit markets remain open.
+3. **Advisor Escalation (Ch. 6 & 11):** Instead of waiting for a missed debt payment, the Investment Director initiates a proactive out-of-court maturity extension, tightens receivables collection, and halts non-essential capex—preserving equity value while credit markets remain open.
 
 ---
 

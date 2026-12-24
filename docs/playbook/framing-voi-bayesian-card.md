@@ -6,7 +6,7 @@
 
 ## 1. Stage 0 — 6-Line Decision Framing Charter (Before Collecting Data)
 
-Lock these six lines with the Investment Director before launching any Tier 2 or Tier 3 review:
+Lock these six lines with the Investment Director before launching any Gate Tier 2 or Gate Tier 3 review:
 
 1. **Strategic Question & Trigger:** *What exact decision is needed, why now, and what is out of scope?*
 2. **Primary & Secondary Objectives:** *What are we optimizing (risk-adjusted Net IRR, principal preservation, liquidity/DPI, strategic entry)?*

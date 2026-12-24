@@ -20,7 +20,7 @@ Human–automation staging is grounded in Parasuraman, Sheridan & Wickens (2000,
 
 | Accountability Lens | What You Must Watch (Time-Independent) | Red Flag (Governance Failure) | Required Advisor Control |
 |---|---|---|---|
-| **Human Authority Boundary** | Named human Accountable (`A`) owner for every Tier 2–3 capital or risk decision | "The model/vendor recommended it" cited in post-mortems; missing named owner | Enforce AI-IDSS RACI Matrix (§4) — AI & vendors are never `A` |
+| **Human Authority Boundary** | Named human Accountable (`A`) owner for every Gate Tier 2–3 capital or risk decision | "The model/vendor recommended it" cited in post-mortems; missing named owner | Enforce AI-IDSS RACI Matrix (§4) — AI & vendors are never `A` |
 | **Effective Challenge vs. Rubber-Stamp** | Review time spent, counterevidence examined, independent validation separation | 30-second one-click approvals; deal sponsor also validates own AI model | Enforce **Effective Challenge** (`E-CH09-03`) & mandatory counterevidence block |
 | **Override Discipline** | Logged rationale, supporting evidence, and quarterly override-frequency KRI | **Silent overrides** (ignoring red flags off the record) or chronic unexamined override spikes | Enforce **Override Protocol & Decision Record** (§5) |
 | **Delegated Automation Tiering** | Alignment between decision irreversibility/materiality and HITL vs. HOTL tier | Full automation on illiquid deals, or manual sign-off on trivial news tags | Enforce **3-Tier HITL Gate Model** (§3.2) |
@@ -49,8 +49,8 @@ To make human oversight real rather than theatrical, pair **SR 11-7 Effective Ch
 
 ```mermaid
 flowchart LR
-    AI["AI-IDSS Stages 1–2<br/>(Acquisition & Deterministic Analysis)"] --> T1["Tier 1: HOTL<br/>(Low-Risk / Reversible)<br/>Periodic Sampling Audit"]
-    AI --> T2["Tier 2: HITL<br/>(Medium Materiality)<br/>Advisor Effective Challenge"]
+    AI["AI-IDSS Stages 1–2<br/>(Acquisition & Deterministic Analysis)"] --> T1["Gate Tier 1: HOTL<br/>(Low-Risk / Reversible)<br/>Periodic Sampling Audit"]
+    AI --> T2["Gate Tier 2: HITL<br/>(Medium Materiality)<br/>Advisor Effective Challenge"]
     T2 --> T3["Gate Tier 3: Multi-Person HITL<br/>(High Stakes / Hard to Reverse)<br/>Investment Director / IC Vote"]
     T3 --> DR["Immutable Decision Record<br/>(Approve / Modify / Override + Kill Triggers)"]
     DR --> KRI["Quarterly Override-KRI<br/>& Model Re-Validation Loop"]
@@ -82,7 +82,7 @@ Per **SR 11-7** (`E-CH09-03`), **Chapter 8** (W5H1 Commissioning), and Asian sup
 Human leaders *should* override AI-IDSS recommendations whenever off-model context (promoter integrity, local political shifts, or strategic relationship value) outweighs quantitative signals. What breaks governance is not overriding the AI—it is **silent overriding** without logging the reasoning (`E-CH09-03`).
 
 ### 5.1 Four-Step Override Protocol
-1. **Explicit Declaration:** The Decision Owner formally declares an override of an AI-IDSS Tier 2/3 flag or deterministic model boundary.
+1. **Explicit Declaration:** The Decision Owner formally declares an override of an AI-IDSS Gate Tier 2/3 flag or deterministic model boundary.
 2. **Written Rationale & Counter-Evidence:** Record the exact off-model facts, assumptions, or strategic trade-offs justifying the override *at the time of decision* (preventing hindsight rationalization).
 3. **Compensating Control & Kill Trigger:** Attach a binding safeguard (e.g., smaller ticket size, tighter covenant, 90-day review gate, or explicit kill trigger per Ch. 6).
 4. **Override Frequency & Value-Add as KRIs (`E-CH09-03`, `E-CH09-04`):** Track both override *frequency* and *realized override value-add* quarterly. A **0% override rate** warns of dangerous automation bias / rubber-stamping (Ch. 7); a **chronically high override rate** warns that the AI-IDSS model is miscalibrated or out of regime and requires re-validation. Comparing 12–24 month outcomes of overridden vs. aligned decisions tells leadership empirically *where* human off-model judgment beats vs. lags Layer 2 models.
@@ -118,7 +118,7 @@ Human leaders *should* override AI-IDSS recommendations whenever off-model conte
 
 > **Label:** *Composite Illustrative Scenario* (synthetic governance walkthrough illustrating documented override discipline).
 
-During a regional infrastructure credit review, Layer 2 flags a **Tier 2 Amber Warning** because the borrower's trailing 12-month DSCR sits at **1.18x (Illustrative)** due to a temporary one-time port closure. The **Investment Director** decides to **override the Amber pass-flag and approve a structured tranche**—but enforces the Chapter 11 protocol:
+During a regional infrastructure credit review, Layer 2 flags an **EWS Tier 2 Amber Warning** because the borrower's trailing 12-month DSCR sits at **1.18x (Illustrative)** due to a temporary one-time port closure. The **Investment Director** decides to **override the Amber pass-flag and approve a structured tranche**—but enforces the Chapter 11 protocol:
 1. **Effective Challenge:** The Advisor and Risk Officer verify via port-authority records (`Fact`) that throughput has already recovered, while flagging lingering FX refinancing exposure (`Assumption`).
 2. **Compensating Control:** Approval is conditioned on a **6-month Debt Service Reserve Account (DSRA)** funded at closing and a mandatory **90-day DSCR re-test**.
 3. **Logged Decision Record:** All facts, counterarguments, and the 90-day kill trigger are committed to `DR-2026-014` under the **Investment Director's** name—turning an override into an auditable institutional learning asset rather than an untraceable gut call.
@@ -128,13 +128,13 @@ During a regional infrastructure credit review, Layer 2 flags a **Tier 2 Amber W
 ## 7. Trade-Offs, Failure Modes & The Strong Counterargument
 
 ### 7.1 Core Trade-Offs
-- **Governance Rigor vs. Execution Speed:** Multi-person Tier 3 gates slow decision turnaround; reserve them strictly for material or hard-to-reverse commitments while keeping routine data tasks at Tier 1 HOTL.
+- **Governance Rigor vs. Execution Speed:** Multi-person Gate Tier 3 reviews slow decision turnaround; reserve them strictly for material or hard-to-reverse commitments while keeping routine data tasks at Gate Tier 1 HOTL.
 - **Audit Transparency vs. Psychological Safety:** Logging overrides exposes human judgment to future review; leadership must evaluate Decision Records on **Decision Quality at decision time** (Ch. 6), not hindsight punishment, or teams will hide disagreements.
 
 ### 7.2 High-Frequency Failure Modes
 1. **Accountability Vacuum:** Diffusing ownership across "the committee," "the vendor," or "the AI model" so no individual owns the downside.
 2. **Independence Theater (`E-CH09-03`):** Letting the deal sponsor or model builder serve as the sole "independent validator."
-3. **Rubber-Stamp Fatigue (`E-CH09-02`):** Routing hundreds of minor Tier 1 alerts to senior executives until they click *Approve* without reading.
+3. **Rubber-Stamp Fatigue (`E-CH09-02`):** Routing hundreds of minor EWS Tier 1 alerts to senior executives until they click *Approve* without reading.
 4. **Silent Overrides:** Ignoring AI red flags verbally in meetings without recording rationale or compensating controls.
 
 ### 7.3 The Strong Counterargument: "Logging Overrides Creates Fear and Slows Decisive Leaders"
@@ -146,10 +146,10 @@ Senior executives sometimes resist formal Decision Records: *"If every time I us
 
 ## 8. Advisor Action Protocol: 6-Step Accountability Audit
 
-1. **Check the Single `A` Owner:** Verify every Tier 2/3 decision has one named human Accountable owner—never a model, vendor, or anonymous committee.
+1. **Check the Single `A` Owner:** Verify every Gate Tier 2/3 decision has one named human Accountable owner—never a model, vendor, or anonymous committee.
 2. **Audit Stage Boundaries:** Confirm AI-IDSS automation is concentrated in Stages 1–2 (acquisition/analysis) and strictly gated in Stages 3–4 (selection/execution, `E-CH09-01`).
 3. **Verify Real Effective Challenge:** Confirm the reviewer has dedicated pre-read time, raw evidence access, and reporting-line independence from deal sponsors (`E-CH09-03`).
-4. **Enforce No-Silent-Overrides:** Require a completed Decision Record with rationale and compensating controls whenever leadership departs from a Tier 2/3 AI warning.
+4. **Enforce No-Silent-Overrides:** Require a completed Decision Record with rationale and compensating controls whenever leadership departs from a Gate Tier 2/3 AI warning.
 5. **Track Override Rate as a KRI:** Review quarterly override frequency—investigate both suspiciously low rates (rubber-stamping) and chronically high rates (broken model).
 6. **Align with Local Counsel:** Verify Decision Record retention and sign-off rules against local Asian regulatory expectations (`research/evidence/regulatory-and-standards-landscape.md`).
 
@@ -158,7 +158,7 @@ Senior executives sometimes resist formal Decision Records: *"If every time I us
 ## 9. Evidence Boundaries, Open Unknowns & Cross-References
 
 ### Open Unknowns (*And How Your Office Can Know Them*)
-- **Firm-Specific Capital Materiality Cutoffs (`Unknown`):** Exact thresholds separating Tier 1, Tier 2, and Tier 3 gates vary by organization. *How to know it:* map your existing Delegated Authority Matrix (DAM) directly onto the 3-Tier Gate table.
+- **Firm-Specific Capital Materiality Cutoffs (`Unknown`):** Exact thresholds separating Gate Tier 1, Gate Tier 2, and Gate Tier 3 vary by organization. *How to know it:* map your existing Delegated Authority Matrix (DAM) directly onto the 3-Tier Gate table.
 - **Binding Local Fiduciary & Statutory Liability (`Unknown`):** Legal accountability rules differ across Indonesia, Singapore, Hong Kong, Japan, South Korea, and China. *How to know it:* obtain formal General Counsel sign-off on your RACI and Decision Record retention policy.
 
 ### Cross-References

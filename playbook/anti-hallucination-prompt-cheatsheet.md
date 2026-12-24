@@ -98,7 +98,7 @@ INSTRUCTIONS:
 
 ## Prompt 5 — 5-Minute Devil's Advocate / Premortem (Ch. 7)
 
-Use to break confirmation bias and anchoring before a `Tier 2` or `Tier 3` vote.
+Use to break confirmation bias and anchoring before a `Gate Tier 2` or `Gate Tier 3` vote.
 
 ```text
 ROLE: You are an independent Red-Team Challenger with zero career incentive to see this deal approved.
@@ -126,7 +126,7 @@ VERIFIED INPUTS & LAYER 2 OUTPUTS: [Paste verified facts, Layer 2 deterministic 
 
 INSTRUCTIONS:
 Compress the inputs strictly into the 5-section Pocket Card 2 Executive Brief structure:
-- Header: Decision ID, Date & Data Cut-off, Oldest Material Feed, Materiality Gate (Tier 1/2/3), Accountable Owner (A), Responsible Advisor (R)
+- Header: Decision ID, Date & Data Cut-off, Oldest Material Feed, Materiality Gate (Gate Tier 1/2/3), Data Class (Data Tier 1–4), Accountable Owner (A), Responsible Advisor (R)
 - 1. Bottom Line (strictly max 2 sentences, including ICD-203 Likelihood band + Analytic Confidence)
 - 2. Three Highest-Signal Facts & Indicators (with exact source & timestamp)
 - 3. Core Tension, Critical Assumption, and Biggest Open Unknown

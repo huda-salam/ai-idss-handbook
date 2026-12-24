@@ -11,7 +11,7 @@
 If you have 60 seconds before a Regional Investment Committee meeting, keep three distinctions clear:
 
 1. **AI-IDSS is not a faster dashboard and not a general-purpose chatbot.** BI tells you *what happened*; predictive analytics estimates *what might happen*; generative AI synthesizes *unstructured text*; an **AI-Enabled Intelligent Decision Support System (AI-IDSS)** connects governed data, deterministic calculation, scenario modeling, and structured option framing directly to a named human decision.
-2. **The advisor is an *epistemic bridge*, not an AI operator.** Your mandate as *Special Assistant to the Regional Director – AI-IDSS Strategy & Intelligence Advisor* is to translate technical signals into auditable executive reasoning—making assumptions, evidence boundaries, and reversal triggers explicit before capital moves.
+2. **The advisor is an *epistemic bridge*, not an AI operator.** Your mandate as **AI-IDSS Strategy & Intelligence Advisor to the Investment Director** *(titled "Special Assistant to the Regional Director" in some regional-office governance structures)* is to translate technical signals into auditable executive reasoning—making assumptions, evidence boundaries, and reversal triggers explicit before capital moves.
 3. **Asia's regulatory landscape converges on human accountability.** Across international standards (NIST AI RMF 1.0/600-1, ISO/IEC 42001, EU AI Act) and Asian supervisory regimes (ASEAN, Indonesia OJK/UU PDP, Singapore MAS FEAT, Hong Kong HKMA ART, Japan METI/MIC & FSA, South Korea, China), deploying AI never transfers decision ownership to a model or vendor.
 
 ---
@@ -23,7 +23,7 @@ If you have 60 seconds before a Regional Investment Committee meeting, keep thre
 When that gap goes unmanaged, two symmetric failure patterns emerge:
 
 - **Over-trust (*automation bias* and *complacency*):** Peer-reviewed human-factors synthesis demonstrates that humans using automated decision aids frequently commit both *omission errors* (missing unflagged risks) and *commission errors* (following faulty recommendations)—and that **this affects both novices and experts** under high workload or multitasking (Parasuraman & Manzey, 2010; *see Evidence Boundary below*). NIST AI RMF 1.0 (2023) similarly warns that users often perceive AI systems as more objective than human judgment, while NIST AI 600-1 (2024) highlights *confabulation*—confidently stated erroneous content—as a core generative AI risk.
-- **Under-trust (*algorithmic aversion* / executive dismissal):** Empirical experiments show decision-makers disproportionately abandon algorithmic tools after observing a single error, even when the tool still outperforms unaided human judgment (Dietvorst, Simmons & Massey, 2015, `E-CH01-06`). When technical teams deliver dense notebooks or opaque risk scores without framing the capital choice, opportunity cost, or downside boundary, time-constrained Regional Directors rationally ignore the output and revert purely to intuition.
+- **Under-trust (*algorithmic aversion* / executive dismissal):** Empirical experiments show decision-makers disproportionately abandon algorithmic tools after observing a single error, even when the tool still outperforms unaided human judgment (Dietvorst, Simmons & Massey, 2015, `E-CH01-06`). When technical teams deliver dense notebooks or opaque risk scores without framing the capital choice, opportunity cost, or downside boundary, time-constrained Investment Directors rationally ignore the output and revert purely to intuition.
 
 > **Central Thesis (Book Anchor):** The strategic advantage of AI-IDSS in regional investment and capital industries is not automating capital decisions—it is **raising the quality of reasoning and evidence discipline** between technical teams and executive decision-makers.
 
@@ -67,7 +67,7 @@ Extending Simon's (1960) classic *Intelligence → Design → Choice* model to i
 1. **Signal Ingestion (AI-assisted, governance-gated):** Collects structured portfolio/macro feeds and unstructured filings, news, or due-diligence notes tied to Stage 0 PIRs. *Advisor check:* Are freshness thresholds and confidentiality/ACL gates enforced? *(Canonical home: Chapter 10.)*
 2. **Analysis & Scenario Modeling (Hybrid: deterministic math + AI):** Runs deterministic financial, sensitivity, and VoI models alongside AI pattern detection and document synthesis. *Advisor check:* Are financial ratios calculated by deterministic code rather than guessed by an LLM? *(Canonical home: Chapter 9.)*
 3. **Option Framing (Advisor-led, AI-supported):** Converts technical outputs into 2–4 genuinely distinct capital options using structured option generation and trade-off comparison, explicitly separating *Fact*, *Assumption*, *Evidence*, *Inference*, *Interpretation*, *Judgment*, *Recommendation*, and *Unknown*. *(Canonical homes: Chapters 2 & 6.)*
-4. **Executive Decision & HITL Gate (Human-owned):** The Regional Director or Investment Committee approves, modifies, defers, or rejects the option. *Advisor check:* Does the workflow enforce dedicated review time rather than rubber-stamping? *(Canonical home: Chapter 11.)*
+4. **Executive Decision & HITL Gate (Human-owned):** The Investment Director or Investment Committee approves, modifies, defers, or rejects the option. *Advisor check:* Does the workflow enforce dedicated review time rather than rubber-stamping? *(Canonical home: Chapter 11.)*
 5. **Decision Record & Feedback Loop (Institutional memory):** Logs the decision, assumptions, probability bands, counterevidence, and any override rationale so future outcomes calibrate both the system and leadership judgment. *(Canonical homes: Chapters 11 & 12.)*
 
 ::: tip 3-Layer Executive Mental Model (Quick Reference for Parts II–III)
@@ -78,18 +78,18 @@ Throughout Parts II and III (Chapters 3–7), this handbook refers to three conc
 :::
 
 ### Stage 0 Artifact: The 1-Page Decision Framing Charter
-Before launching a Tier 2 or Tier 3 diligence or strategic review, lock six fields with the Investment Director in under 15 minutes:
+Before launching a Gate Tier 2 or Gate Tier 3 diligence or strategic review, lock six fields with the Investment Director in under 15 minutes:
 1. **Exact Strategic Question & Trigger:** What choice must be made, why now, and what is explicitly *out of scope*?
 2. **Objective Hierarchy:** Primary objective (e.g., risk-adjusted Net IRR / principal preservation / strategic market entry) and secondary objectives (liquidity, DPI, portfolio diversification).
 3. **Hard Constraints vs. Soft Preferences:** Non-negotiable floors/caps (ticket ceiling, FX/country cap, DSCR floor, regulatory/ESG red lines) vs. tradable preferences.
-4. **Reversibility & Materiality Tier:** Is this commitment reversible (Tier 1/2) or hard-to-reverse (Tier 3)?
+4. **Reversibility & Materiality Gate:** Is this commitment reversible (Gate Tier 1/2) or hard-to-reverse (Gate Tier 3)?
 5. **Priority Intelligence Requirements (PIRs):** The top 3–5 questions whose answers could actually change the decision (feeding Chapter 2 VoI triage and Chapter 3 collection).
 6. **Named Accountable (`A`) Owner & Decision Deadline:** Single human owner and target committee date.
 
 ### Illustrative Scenario *(Labeled Example — Multi-Asset Asia Allocation)*
 > *Note: The scenario below is a composite illustration to demonstrate mechanism, not an empirical case study.*
 
-Suppose a Regional Director in Southeast Asia is evaluating a **$75M co-investment in a regional logistics & cold-chain infrastructure platform** across Indonesia and Vietnam:
+Suppose an Investment Director in Southeast Asia is evaluating a **$75M co-investment in a regional logistics & cold-chain infrastructure platform** across Indonesia and Vietnam:
 
 - **BI alone** shows historical occupancy rates and past EBITDA margins across existing portfolio assets—useful context, but silent on forward FX/tariff risk and sponsor governance.
 - **Predictive ML alone** produces a 5-year demand forecast based on pre-2025 trade volume—vulnerable if trade corridors or financing rates undergo a structural regime shift.
@@ -104,7 +104,7 @@ Technical teams naturally optimize for **model metrics** (accuracy, latency, rec
 
 ### Core Responsibilities of the AI-IDSS Advisor
 - **Decision-First Scoping:** Block any AI initiative that cannot name the specific executive decision, human owner, and reversal criteria it improves.
-- **Epistemic Translation:** Audit model outputs and analyst syntheses before they reach the Regional Director—stripping false precision and surfacing hidden assumptions.
+- **Epistemic Translation:** Audit model outputs and analyst syntheses before they reach the Investment Director—stripping false precision and surfacing hidden assumptions.
 - **Governance Stewardship:** Coordinate data readiness, access controls, HITL gates, and red-team reviews across investment, risk, legal, and engineering teams.
 - **Feedback Calibration:** Maintain the Decision Record so institutional judgment improves across cycles.
 
@@ -117,7 +117,7 @@ Technical teams naturally optimize for **model metrics** (accuracy, latency, rec
 
 ## 5. Asia Regional & International Regulatory Reality
 
-For a Regional Director operating across Asia, AI and data governance spans **four distinct legal and normative tiers**—each with different binding force and jurisdictional scope (aligned with Chapter 8; full primary-source registry in [International & Asia AI Governance Landscape](/research/regulatory-and-standards-landscape)):
+For an Investment Director operating across Asia, AI and data governance spans **four distinct legal and normative tiers**—each with different binding force and jurisdictional scope (aligned with Chapter 8; full primary-source registry in [International & Asia AI Governance Landscape](/research/regulatory-and-standards-landscape)):
 
 1. **Binding National Laws:** General personal data protection statutes and statutory AI acts—including Indonesia's pre-existing *UU PDP* (`UU No. 27/2022`, Art. 74 transition ended **17 October 2024**, already binding) alongside implementing *PP No. 33/2026* *(secondary-reported: Art. 225 effective 6 months post-promulgation on 16 January 2027; official JDIH gazette text pending direct verification)*, Singapore's *PDPA*, South Korea's *AI Basic Act* (**Act No. 20676**, effective **22 January 2026**; extraterritorial trigger under **Art. 4(1)** for acts conducted abroad affecting the Korean domestic market or users; high-impact AI under **Art. 2(4)(g)** limited to judgments significantly affecting **individuals' rights and obligations** such as hiring and individual loan screening—not automatically every corporate credit model), China's *CAC Interim GenAI Measures* (public-facing Mainland services), and the *EU AI Act* (global benchmark for EU-touching deployments).
 2. **Binding Sectoral Regulations:** Enforceable financial-sector rules such as Indonesia's *POJK 11/POJK.03/2022*—which governs **IT governance, cybersecurity, and outsourcing for commercial banks** (not AI-specific requirements)—alongside existing banking, securities, and AML statutes across each jurisdiction.
