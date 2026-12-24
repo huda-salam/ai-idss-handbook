@@ -61,18 +61,17 @@ flowchart LR
 
 ## 4. Decision Rights Matrix (Gate-Separated RACI for AI-IDSS)
 
-Per **SR 11-7** (`E-CH09-03`), **Chapter 8** (W5H1 Commissioning), and Asian supervisory frameworks (MAS FEAT, Indonesia OJK 2025, HKMA ART, Japan METI/FSA), senior management and the board retain **non-transferable accountability** for model-supported decisions. Consistent with Chapter 8, this matrix enforces **strictly one human Accountable (`A`) per specific decision or governance gate**—limiting the **Investment Director / IC Chair's `A`** to commercial, capital, and portfolio-intervention decisions, preserving **separate Legal/Compliance `A`** for privacy, external-AI permission, and NDA purge gates, and keeping the **Strategy & Intelligence Advisor strictly `R`** (Responsible for drafting, challenge coordination, and audit stewardship):
+Per **SR 11-7** (`E-CH09-03`), **Chapter 8** (W5H1 Commissioning), and Asian supervisory frameworks (MAS FEAT, Indonesia OJK 2025, HKMA ART, Japan METI/FSA), senior management and the board retain **non-transferable accountability** for model-supported decisions. Consistent with Chapter 8, this matrix enforces **strictly one human Accountable (`A`) per specific decision or governance gate**, explicitly separating **analytical execution** from **independent risk validation**, limiting the **Investment Director / IC Chair's `A`** to commercial, capital, and portfolio-intervention decisions, preserving **separate Legal/Compliance `A`** for privacy, external-AI permission, and NDA purge gates, and keeping the **Strategy & Intelligence Advisor strictly `R`**:
 
-| Decision / Governance Gate | Investment Director / IC Chair | Strategy & Intelligence Advisor | Deal / Portfolio Lead | Data / AI Engineering | Risk / Legal / Compliance | AI-IDSS System |
-|---|---|---|---|---|---|---|
-| **Privacy, External-AI Permission, NDA Purge & ACL Policy Gate (Ch. 8 & 10)** | `I` | `C` | `I` | `R` *(Tech Controls)* | **`A` *(Legal / Compliance)*** | *Tool Only* |
-| **W5H1 Solution Brief & Pilot Go/Kill Commercial Gate (Ch. 8 & 12)** | **`A` *(Commercial / Adoption)*** | `R` *(Author & Audit)* | `C` | `C` *(Feasibility)* | `C` *(Risk)* | *Tool Only* |
-| **Macro/Micro & Underwriting Analysis Execution (Ch. 3–5)** | `I` | `C` *(Challenge)* | `R` *(Execution)* | `C` *(Layer 2 Code)* | `A` *(Independent Risk Validation)* | *Tool Only* |
-| **Decision Memo & EWS Epistemic Packaging (Ch. 6)** | `I` | `R` *(Epistemic Gate & Synthesis)* | `C` | `I` | `A` *(Policy / Challenge Compliance)* | *Drafting Aid Only* |
-| **Commercial, Capital & Portfolio-Intervention Decision / Override** | **`A` *(Final Capital Owner)*** | `R` *(Logs Decision Record)* | `R` *(Execution)* | `I` | `C` *(Compliance Sign-Off)* | **Never `R` or `A`** |
-| **Quarterly Override-KRI & Model Re-Validation Gate** | `I` | `R` | `C` | `C` | **`A` *(Independent Risk Validation)*** | *Telemetry Only* |
+| Decision / Governance Gate | Investment Director / IC Chair | Strategy & Intelligence Advisor | Deal / Portfolio Lead | Data / AI Engineering | Independent Risk / Model Validation | Legal & Compliance | AI-IDSS System |
+|---|---|---|---|---|---|---|---|
+| **1. Privacy, External-AI Permission, NDA Purge & ACL Policy Gate (Ch. 8 & 10)** | `I` | `C` | `I` | `R` *(Tech Controls)* | `C` | **`A` *(Legal / Compliance)*** | *Tool Only* |
+| **2. W5H1 Solution Brief & Pilot Go/Kill Commercial Gate (Ch. 8 & 12)** | **`A` *(Commercial & Adoption)*** | `R` *(Author & Coordination)* | `C` | `C` *(Feasibility)* | `C` | `C` *(Legal Gate Linked)* | *Tool Only* |
+| **3. Analytical Work-Product Execution (Macro, Underwriting & Portfolio, Ch. 3–5)** | `I` | `C` *(Epistemic Review)* | **`A` *(Work-Product Delivery; Analysts `R`)*** | `C` *(Layer 2 Models)* | `I` | `I` | *Tool Only* |
+| **4. Independent Risk, Model Validation & Quarterly Override-KRI Gate (Ch. 7, 9–11)** | `I` | `R` *(Coordinates Red-Team / Telemetry)* | `C` | `C` | **`A` *(Independent Risk Validation)*** | `I` | *Telemetry Only* |
+| **5. Commercial, Capital & Portfolio-Intervention Decision / Override (Ch. 6 & 11)** | **`A` *(Final Capital & Intervention Owner)*** | `R` *(Decision Memo & Record Logging)* | `R` *(Execution)* | `I` | `C` *(Independent Challenge)* | `C` *(Compliance Sign-Off)* | **Never `R` or `A`** |
 
-> **Legend:** `A` = Accountable (**strictly one named human owner per specific gate**; never AI or a vendor), `R` = Responsible (does the work), `C` = Consulted (mandatory input/challenge), `I` = Informed.
+> **Legend:** `A` = Accountable (**strictly one named human owner per specific gate**; never AI or a vendor), `R` = Responsible (does the work), `C` = Consulted (mandatory input/challenge), `I` = Informed. Note that **Gate 3 (Analytical Execution)** and **Gate 4 (Independent Risk Validation)** are intentionally split so the team building or championing a deal never validates its own risk model (`E-CH09-03`).
 
 **Third-Party & Vendor Accountability Rule (`E-CH09-03`):** Buying a third-party LLM, data feed, or valuation platform does **not** transfer model risk or fiduciary accountability to the vendor. Every vendor-supplied AI component remains subject to internal inventorying, independent validation, and named human `A` ownership.
 

@@ -50,17 +50,17 @@ A resilient AI-IDSS enforces **separation of concerns** so that when an output l
 - **Auditability:** Supervisors (OJK, MAS, HKMA, Japan FSA) increasingly ask institutions to trace how an AI-assisted recommendation was produced. Layered logs show exact source versions (Layer 1), exact mathematical formulas run (Layer 2), and who approved the output (Layer 3).
 - **Model Portability:** Foundation models change every 6–12 months. When business logic, deterministic models, and data permissions live outside the LLM prompt, you can swap models without rebuilding your governance.
 
-### 1.1 Validating Six Advisory Functions Across the 3-Layer Stack
-A common design temptation is expanding the software stack into six separate sequential layers—one per advisory function. **Do not build a 6-layer software stack:** it multiplies latency and splits governance ownership. Instead, map all **six advisory capabilities** cleanly onto the canonical **3-Layer Execution Stack**:
+### 1.1 Mapping Six Advisory Functions Across the 3-Layer Stack
+A common design temptation is expanding the system into six separate sequential layers—one per advisory function. **Do not approve a 6-layer architecture:** it adds operational friction and fragments governance ownership. Instead, verify that IT or vendors map all **six advisory capabilities** cleanly onto the canonical **3-Layer Stack** (*Data → Analytics → Advisory*):
 
-| Advisory Capability | Primary Layer Home | Concrete AI-IDSS Subsystem |
+| Advisory Capability | Primary Layer Home | Executive Capability Delivered |
 |---|---|---|
-| **(A) Strategic Intelligence** | Layer 1 + Layer 2 | PIR collection feeds, Admiralty source-reliability metadata, ACH hypothesis workspace, regulatory gazette trackers (Ch. 2, Ch. 3). |
-| **(B) Investment Intelligence** | Layer 2 | Deterministic CRP/$\lambda$, DCF/$\text{RR}$, ILPA returns, DSCR stress, Altman EMS, real-option & portfolio CVaR engines (Ch. 3–5). |
-| **(C) Decision Science** | Layer 2 + Layer 3 | **Deterministic Decision-Science Engine** (Tornado/global sensitivity, VoI Decision-Flip, banded Bayesian updater) + Strategy Table & MCDA trade-off UI (Ch. 2, Ch. 6). |
-| **(D) Knowledge & Evidence** | Layer 1 | BCBS 239 lineage, **W3C PROV-DM provenance graph**, and **Scoped Entity Knowledge Graph** under pre-retrieval ACLs (Ch. 10). |
-| **(E) AI Reasoning & Orchestration** | Layer 2 | Hybrid Vector + GraphRAG retrieval, **State-Machine Orchestrator** with typed JSON handoffs, and automated **Citation Verifier**. |
-| **(F) Governance & Human Oversight** | Layer 3 | Blind-first-pass pre-AI input capture, 3-tier HITL/HOTL gates, immutable Decision Records, and Brier/override calibration telemetry (Ch. 7, 11–12). |
+| **(A) Strategic Intelligence** | Layer 1 + Layer 2 | Priority Intelligence Requirements (PIRs), source-reliability grading, competing-hypothesis checks, and regulatory watchlists (Ch. 2–3). |
+| **(B) Investment Intelligence** | Layer 2 | Deterministic valuation, country-risk scaling, ILPA return checks, DSCR stress, solvency zones, and portfolio tail-risk models (Ch. 3–5). |
+| **(C) Decision Science** | Layer 2 + Layer 3 | Deterministic sensitivity ranking, Value-of-Information triage, banded belief updates, and multi-option trade-off comparisons (Ch. 2, Ch. 6). |
+| **(D) Knowledge & Evidence** | Layer 1 | Auditable source-to-report lineage, corporate/SPV relationship mapping, and permission-controlled institutional memory (Ch. 10). |
+| **(E) AI Reasoning & Control** | Layer 2 | Grounded document retrieval, step-by-step controlled workflow handoffs, and automated citation checking against verified sources. |
+| **(F) Governance & Human Oversight** | Layer 3 | Blind-first-pass human review capture, 3-tier HITL/HOTL gates, immutable Decision Records, and calibration/override tracking (Ch. 7, 11–12). |
 
 ---
 
@@ -70,10 +70,10 @@ Most vendor demos collapse four very different technical functions into a single
 
 | Function | What It Actually Does | Best Engine | Primary Failure Mode If Misassigned |
 |---|---|---|---|
-| **1. Retrieval (RAG)** | Locates relevant clauses, filings, or historical memos | Hybrid search (structured filters + keyword + semantic vectors) | *Missing context*, *draft-version collision*, or *incomplete extraction* |
-| **2. Quantitative Math & Simulation** | Computes IRR, DSCR, covenant headroom, VaR, or FX sensitivity | **Deterministic code** (Python/SQL/verified financial engines) | *Arithmetic hallucination* when delegated to probabilistic text generation |
+| **1. Retrieval (RAG)** | Locates relevant clauses, filings, or historical memos | Governed search combining exact keywords, document filters, and semantic lookup | *Missing context*, *draft-version collision*, or *incomplete extraction* |
+| **2. Quantitative Math & Simulation** | Computes IRR, DSCR, covenant headroom, VaR, or FX sensitivity | **Deterministic financial engines** (audited models/code—never generative text) | *Arithmetic hallucination* when delegated to probabilistic text generation |
 | **3. Synthesis & Reasoning** | Summarizes evidence, compares options, maps trade-offs and unknowns | LLM grounded strictly on Layer 1–2 verified outputs | *Confabulation*, *fluency bias*, or silent extrapolation |
-| **4. Action / Execution** | Sends alerts, updates records, triggers approvals, or calls external APIs | Least-privilege application code behind **HITL Gates** | *Excessive agency* or *indirect prompt injection* hijacking downstream systems |
+| **4. Action / Execution** | Sends alerts, updates records, triggers approvals, or calls external systems | Least-privilege workflow controls behind **HITL Gates** | *Excessive agency* or *indirect prompt injection* hijacking downstream systems |
 
 ### Evidence on Deterministic Offloading (*Why LLMs Must Not Compute Ratios*)
 In *PAL: Program-Aided Language Models* (ICML 2023), Gao et al. demonstrated empirically that while LLMs decompose natural-language steps effectively, their numerical accuracy degrades sharply on complex or large numbers: on the GSM-HARD benchmark, pure Chain-of-Thought prompting dropped from **65.6% to 20.1%** accuracy (a ~70% relative collapse), whereas offloading calculation to a deterministic Python interpreter remained stable at **61.5%** (+40 percentage points absolute). Even as newer frontier models improve on routine arithmetic, probabilistic token generation remains non-deterministic; institutional financial math belongs in auditable deterministic code.
@@ -83,20 +83,20 @@ In *Seven Failure Points When Engineering a Retrieval Augmented Generation Syste
 
 > **Asia Deal-Room Reality:** Regional investment data rooms routinely mix English term sheets with local-language statutory filings (Indonesian, Vietnamese, Japanese, Thai, or Chinese), scanned permits, and complex multi-currency financial tables. Naive fixed-size text chunking breaks table headers and local-language definitions; production Layer 1–2 ingestion requires table-aware parsing, OCR verification flags, and explicit language/currency metadata.
 
-### 2.1 Hybrid Retrieval: Why Flat Vector RAG Needs a Scoped Entity Knowledge Graph
-Flat vector search excels at localized lookup (*"What is the DSCR covenant in Facility Agreement §7.2?"*), but empirical research shows it struggles with global, multi-hop corpus questions (Edge et al., 2024, `E-CH03-06`)—such as *"Which of our portfolio companies across Indonesia and Vietnam share a common promoter, offshore guarantor, or regulated utility supplier?"*
+### 2.1 Why Simple Document Search Needs Corporate-Structure Mapping
+Standard document search excels at localized lookup (*"What is the DSCR covenant in Facility Agreement §7.2?"*), but research shows it struggles with cross-portfolio, multi-hop questions (Edge et al., 2024, `E-CH03-06`)—such as *"Which of our portfolio companies across Indonesia and Vietnam share a common promoter, offshore guarantor, or regulated utility supplier?"*
 
-Pairing vector/BM25 retrieval with a **Scoped Entity Knowledge Graph (Hybrid GraphRAG)** anchored in an explicit domain ontology (Gruber, 1993, `E-CH03-06`; governed in Ch. 10) solves multi-hop corporate-structure queries. Keep the graph strictly scoped to **five high-value entity classes**—*Legal Entities/SPVs, Sponsors/Related Parties, Facilities/Covenants, Countries/Regulators, and Decision Records*—enforcing identical pre-retrieval ACLs across both vector and graph queries.
+When evaluating IT or vendor proposals for multi-entity portfolios, ask whether they pair document search with a **scoped relationship map** covering five high-value business entities—*Legal Entities/SPVs, Sponsors/Related Parties, Facilities/Covenants, Countries/Regulators, and Decision Records*—governed by identical access controls (`Gruber, 1993`, `E-CH03-06`). *(Detailed hybrid GraphRAG and ontology engineering specifications belong to IT/vendors; see [Technical Reference Index §5](/references/technical-reference-index).)*
 
 ---
 
 ## 3. The Deterministic Decision-Science & Scenario Engine
 
-For regional investment decisions, static point forecasts and ad-hoc 2-factor shocks are insufficient. A mature Layer 2 pairs its retrieval pipeline with a **Deterministic Decision-Science & Scenario Engine** governed by a strict **State-Machine Orchestrator Contract**:
+For regional investment decisions, static point forecasts and isolated single-factor shocks are insufficient. When auditing a Layer 2 proposal, verify three conceptual control stages:
 
-1. **Structured Parameter Extraction & Unit Gate:** The LLM extracts candidate contractual terms (e.g., interest-rate floor, FX denomination, capex schedule) from deal-room PDFs **with exact page/clause citations**, mandatory currency/unit schema validation (e.g., IDR billions vs. USD millions; GAAP EBITDA vs. Adjusted EBITDA), and human verification before entering the model—preventing *precisely wrong* deterministic outputs caused by mis-extracted inputs.
-2. **Tornado Ranking & Global Interaction Sensitivity (`E-CH03-05`):** Per Borgonovo & Plischke (2016), one-at-a-time shocks miss non-linear interaction effects. Layer 2 first runs a **Tornado Sensitivity Chart** identifying the top 3–5 assumptions driving NPV/DSCR variance, then executes joint multi-factor stress grids (e.g., simultaneous +150 bps rate hike + 12% FX depreciation + 2-quarter pass-through lag) plus deterministic VoI Decision-Flip and banded Bayesian updates (Ch. 2).
-3. **Typed State-Machine Orchestration & Citation Verifier:** Rather than letting an unconstrained agent loop freely, enforce typed JSON handoffs (`RAG Extraction → Unit/Schema Validator → Deterministic Math Engine → Grounded Narrative Synthesizer → Automated Citation Verifier`). The Citation Verifier checks that every number and legal clause in the Layer 3 draft matches a locked Layer 2 output or verbatim Layer 1 quote before rendering—blocking arithmetic drift and citation laundering automatically.
+1. **Structured Parameter Extraction & Unit Verification:** The AI extracts candidate contractual terms (e.g., interest-rate floor, FX denomination, capex schedule) from deal-room PDFs **with exact page/clause citations**, mandatory currency/unit verification (e.g., IDR billions vs. USD millions; GAAP vs. Adjusted EBITDA), and human sign-off before entering the financial model—preventing *precisely wrong* deterministic outputs caused by mis-extracted inputs.
+2. **Driver Ranking & Joint Stress Testing (`E-CH03-05`):** Per Borgonovo & Plischke (2016), one-at-a-time shocks miss compounding interactions. Layer 2 should first rank the top 3–5 assumptions driving valuation or DSCR variance (a Tornado sensitivity check), then run joint multi-factor stress grids (e.g., simultaneous rate hike + FX depreciation + margin pass-through lag) alongside deterministic Value-of-Information and banded belief updates (Ch. 2).
+3. **Controlled Workflow Handoffs & Automated Citation Verification:** Reject unconstrained "autonomous agent" loops. Require IT/vendors to enforce a strict step-by-step handoff (`Document Extraction → Unit Validation → Deterministic Financial Model → Grounded Draft Synthesis → Automated Citation Check`) so every number and legal clause in a Layer 3 executive brief matches a locked Layer 2 output or verbatim Layer 1 quote before reaching leadership. *(For typed state-machine and JSON interface handoff details, see [Technical Reference Index §5](/references/technical-reference-index).)*
 
 ---
 
@@ -113,7 +113,7 @@ In an **indirect prompt injection**, hostile instructions are hidden inside an e
 ### Boundary 2 — Preventing Excessive Agency (`LLM06:2025`)
 OWASP distills agentic risk into three concrete architectural defects:
 - **Excessive Functionality:** Giving a document-reading agent tools it does not need (e.g., write/delete access or external email dispatch).
-- **Excessive Permissions:** Running an agent under a shared high-privilege service account rather than the requesting user's least-privilege OAuth/RBAC identity.
+- **Excessive Permissions:** Running an agent under a shared high-privilege service account rather than the requesting user's least-privilege identity.
 - **Excessive Autonomy:** Allowing an agent to execute consequential actions without a mandatory **HITL Gate** (Chapter 11).
 
 HKMA's October 2026 guidance reinforces this directly: institutions must not rely solely on model instructions or prompt filters for cybersecurity assurance—agents calling tools require hard software controls outside the prompt.
@@ -129,7 +129,7 @@ A regional credit and private-assets office evaluates a vendor pitching *"DealGP
 | Architectural Dimension | Red-Flag Vendor Architecture | Governed AI-IDSS Architecture |
 |---|---|---|
 | **Document Ingestion** | Uploads entire deal folder into one shared vector index with no version tags | Tags every document with `Status` (Draft vs. Signed), `Effective Date`, and user-level ACLs |
-| **Financial Calculation** | Prompts the LLM directly to calculate IRR, leverage ratio, and DSCR from PDFs | Extracts inputs with clause citations → verifies → executes IRR/DSCR in deterministic Python/SQL engine |
+| **Financial Calculation** | Prompts the LLM directly to calculate IRR, leverage ratio, and DSCR from PDFs | Extracts inputs with clause citations → verifies → executes IRR/DSCR in deterministic financial engine |
 | **Retrieval Transparency** | Outputs fluent 3-page investment thesis with generic footnotes | Links every factual claim to exact document ID, version, page, and clause; flags missing fields as `Unknown` |
 | **Agentic Permissions** | Service account has read/write access to SharePoint, CRM, and email | Read-only scoped to user's RBAC permissions; any write/send action requires explicit human confirmation |
 | **Evaluation Cadence** | One-time sales demo on clean sample PDFs | Quarterly 30-case golden benchmark tracking recall, groundedness, and math accuracy on real anonymized deals |

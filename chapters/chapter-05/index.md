@@ -40,9 +40,7 @@ In their canonical study of active private-market ownership, **Steven N. Kaplan 
 3. **Operational Engineering:** Deploying genuine industry and operating discipline—pricing optimization, procurement efficiency, working-capital release, commercial expansion, and digital/AI productivity—rather than hoping financial leverage or market multiples carry the return (`E-CH07-01`).
 
 ### 3.1 The Deterministic Equity Value Bridge (Layer 2 Attribution)
-To verify whether a portfolio company's valuation gain reflects genuine operational engineering or merely temporary market multiple inflation, Layer 2 decomposes equity value creation deterministically:
-
-$$\Delta \text{Equity Value} = \underbrace{(\Delta \text{EBITDA} \times M_{\text{entry} })}_{\text{Operational Growth} } + \underbrace{(\Delta M \times \text{EBITDA}_{\text{exit} })}_{\text{Multiple Re-Rating} } + \underbrace{(-\Delta \text{Net Debt})}_{\text{De-Leveraging / Cash Generation} }$$
+To verify whether a portfolio company's valuation gain reflects genuine operational engineering or merely temporary market multiple inflation, Layer 2 decomposes equity value creation deterministically into three executive components: **Operational EBITDA Growth** (at entry multiple), **Multiple Re-Rating** (market tailwind), and **De-Leveraging / Cash Generation** (net debt paydown). *(Exact formula preserved in the Optional Mathematical Audit Reference below.)*
 
 **Control Boundary (Majority vs. Minority Stakes):** Where your organization holds **majority control or strong board rights** (Private Equity / Infrastructure), AI-IDSS tracks all three pillars against an explicit 100-day and annual value-creation plan. Where your organization holds **minority public-equity stakes** without operational control, post-investment AI-IDSS shifts to **thesis-invalidation monitoring, earnings-quality surveillance, and position-sizing discipline**.
 
@@ -54,9 +52,8 @@ By the time an audited quarterly or annual income statement reports a net loss o
 
 ### 4.1 Operational Telemetry vs. Accounting Lag
 - **Leading Operational Signals (Weeks to 1–2 Quarters Early):** Expanding receivables aging (DSO), slow-moving inventory build-up (DIO), stretched supplier payables (DPO), rising customer churn, or sudden CFO/auditor turnover.
-- **Composite Solvency Scoring (Altman, 1968; 2005, `E-CH07-02`):** **Edward I. Altman's (NYU Stern)** four-variable Emerging Market Score (**EMS / $Z''$-Score**) aggregates **working capital / total assets ($X_1$)**, **retained earnings / total assets ($X_2$)**, **EBIT / total assets ($X_3$)**, and **book value of equity / total liabilities ($X_4$)** into a deterministic Layer 2 equation:
-  $$\text{EMS} = 3.25 + 6.56X_1 + 3.26X_2 + 6.72X_3 + 1.05X_4$$
-  - **Scale Discipline (Critical Layer 2 Guardrail):** With the $+3.25$ Emerging Market bond-equivalent constant included (`Altman, 2005`), **Safe Zone** is $\text{EMS} > 5.85$ (investment-grade BBB and above), **Gray Zone** is $4.35 \le \text{EMS} \le 5.85$, and **Distress Zone** is $\text{EMS} < 4.35$ (with `0` approximating Default). Without the $+3.25$ constant (unshifted $Z''$), the exact equivalent thresholds are $> 2.60$, $1.10$–$2.60$, and $< 1.10$. Layer 2 code must enforce one consistent scale—never mix the shifted equation with unshifted cutoffs.
+- **Composite Solvency Scoring (Altman, 1968; 2005, `E-CH07-02`):** **Edward I. Altman's (NYU Stern)** Emerging Market Score (**EMS / $Z''$-Score**) combines four balance-sheet and earnings ratios—*liquidity (working capital/assets)*, *cumulative profitability (retained earnings/assets)*, *operating efficiency (EBIT/assets)*, and *capital cushion (book equity/liabilities)*—inside Layer 2 deterministic models to classify non-financial companies into three action zones:
+  - **Executive Interpretation & Scale Guardrail:** On the standard Emerging Market shifted scale (`+3.25` bond-equivalent constant, `Altman, 2005`), **Safe Zone** is `> 5.85` (investment-grade BBB equivalent), **Gray Zone** is `4.35–5.85` (trigger watchlist review), and **Distress Zone** is `< 4.35` (initiate restructuring triage). *(On the unshifted $Z''$ scale without `+3.25`, the exact equivalent cutoffs are `> 2.60`, `1.10–2.60`, and `< 1.10`.)* An executive never computes the weighted sum by hand—your audit job is verifying that Layer 2 never mixes the shifted equation with unshifted cutoffs.
   - *Sector Scope Boundary:* Altman Z-Score models apply strictly to **non-financial corporate entities**—never apply them to banks, insurers, or financial institutions, where regulatory capital adequacy (CAR), non-performing loans (NPL), and liquidity coverage ratios govern solvency.
 
 ::: warning Red Flag — Accounting Distortion Under Acute Distress
@@ -68,11 +65,22 @@ Monitoring ten portfolio companies in ten separate spreadsheets creates a danger
 
 In an Asian regional portfolio, an FX shock or monetary tightening cycle (Ch. 3) simultaneously hits floating-rate borrowers, USD-input importers, and cyclical consumer businesses across countries—even if their quarterly private-market NAVs appear smoothly uncorrelated in calm periods. **AI-IDSS Layer 2 must therefore aggregate risk exposures horizontally across the entire portfolio** (total unhedged USD debt, total refinancing maturing within 18 months, and shared supplier/regulatory dependencies via the Ch. 10 Entity Knowledge Graph).
 
-### 4.3 Portfolio Risk Budgeting, Tail Risk (CVaR) & Stock-and-Flow Liquidity
-Moving from single-deal tracking to portfolio-level capital allocation requires three disciplined quantitative lenses (`E-CH07-04`):
-1. **Limits of Naive Mean-Variance Optimization:** Classical **Markowitz (1952)** optimization is notoriously sensitive to noisy return forecasts and fails when bear-market correlations spike (`E-CH07-03`). Where quantitative portfolio weights are modeled, anchor investor views to market/mandate equilibrium (**Black & Litterman, 1992**) rather than feeding raw optimistic IRR projections into an unconstrained optimizer.
-2. **Conditional Value-at-Risk (CVaR) & Fractional Sizing:** Standard VaR ignores the severity of losses beyond the cutoff; **Conditional Value-at-Risk / Expected Shortfall** (Rockafellar & Uryasev, 2000) measures expected loss *in the tail* coherently. Similarly, while **Kelly (1956)** sizing maximizes long-run compounding under known odds, parameter uncertainty in illiquid Asian assets makes full-Kelly sizing dangerously volatile—enforce **fractional position caps** and hard IPS concentration ceilings.
-3. **Stock-and-Flow Liquidity Contagion (Sterman, 2000):** Treat liquidity as a **stock** (cash + committed undrawn lines) depleted by **flows** (debt service, working-capital outflow, capital calls). During regional stress, multiple portfolio companies draw liquidity simultaneously while exit inflows freeze—requiring horizontal 13-week portfolio cash-runway aggregation.
+### 4.3 Portfolio Risk Budgeting, Tail Risk & Stock-and-Flow Liquidity
+Moving from single-deal tracking to portfolio-level capital allocation requires three practical executive guardrails (`E-CH07-04`):
+1. **Do Not Trust Unconstrained Portfolio Optimizers:** Classical mean-variance optimization is notoriously fragile when fed noisy return forecasts and breaks when bear-market correlations spike (`E-CH07-03`). Anchor portfolio weights to mandate/equilibrium baselines rather than letting an optimizer concentrate capital in whichever deal has the highest projected IRR.
+2. **Measure Tail Severity & Cap Position Sizes:** Standard Value-at-Risk (VaR) hides how bad losses get beyond the cutoff; require Layer 2 to report **expected tail loss** (Conditional Value-at-Risk / Expected Shortfall) and enforce **conservative fractional position caps** and hard IPS concentration ceilings because illiquid Asian asset odds are never known with textbook precision.
+3. **Track Portfolio-Wide Liquidity as Stocks and Flows (Sterman, 2000):** Treat liquidity as a **stock** (cash + committed undrawn lines) depleted by **flows** (debt service, working-capital outflow, capital calls). During regional stress, multiple portfolio companies draw liquidity simultaneously while exit inflows freeze—requiring horizontal 13-week portfolio cash-runway aggregation.
+
+::: details Optional Mathematical Audit Reference (Layer 2 Portfolio & Solvency Formulas — Ch. 5)
+*For analysts, risk officers, and IT/vendor validators auditing Layer 2 deterministic calculations (`E-CH07-01`, `E-CH07-02`, `E-CH07-04`):*
+- **Deterministic Equity Value Bridge:**
+  $$\Delta \text{Equity Value} = (\Delta \text{EBITDA} \times M_{\text{entry} }) + (\Delta M \times \text{EBITDA}_{\text{exit} }) + (-\Delta \text{Net Debt})$$
+- **Altman Emerging Market Score (EMS / Shifted $Z''$-Score, Altman 2005):**
+  $$\text{EMS} = 3.25 + 6.56X_1 + 3.26X_2 + 6.72X_3 + 1.05X_4$$
+  where $X_1 = \text{Working Capital}/\text{Total Assets}$, $X_2 = \text{Retained Earnings}/\text{Total Assets}$, $X_3 = \text{EBIT}/\text{Total Assets}$, and $X_4 = \text{Book Value of Equity}/\text{Total Liabilities}$.
+  *Scale Cutoffs:* Shifted EMS (`+3.25`): Safe $> 5.85$, Gray $4.35$–$5.85$, Distress $< 4.35$. Unshifted $Z''$ (without `+3.25`): Safe $> 2.60$, Gray $1.10$–$2.60$, Distress $< 1.10$. Non-financial corporates only.
+- **Portfolio Risk-Budgeting Canon:** Anchored in Markowitz (1952) fragility limits, Black & Litterman (1992) equilibrium-anchored views, Rockafellar & Uryasev (2000) Conditional Value-at-Risk (CVaR / Expected Shortfall), and Kelly (1956) fractional sizing under parameter uncertainty (`E-CH07-04`).
+:::
 
 ---
 

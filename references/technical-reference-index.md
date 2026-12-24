@@ -93,7 +93,20 @@
 
 ---
 
-## 5. Summary of Pre-Implementation Prerequisites *(Zero Approvals Inferred)*
+## 5. Conceptual-to-Technical Engineering Notes *(Preserved from ENABLER Ch. 9–10)*
+
+**Label:** *Supporting Technical Reference / IT-Vendor Handover — Not Primary Executive Book Content.*  
+*(Preserved here per ADR-0004 & Task 22 so ENABLER Chapters 9–10 remain executive-readable without losing engineering guidance for IT architects and vendors.)*
+
+- **Hybrid Retrieval & GraphRAG Topology (from Ch. 9):** Combine dense vector search with lexical keyword search (`BM25`) and metadata/version filters, paired with a **Scoped Entity Knowledge Graph (Hybrid GraphRAG)** anchored in a 5-class ontology (*Legal Entities/SPVs, Sponsors/Related Parties, Facilities/Covenants, Countries/Regulators, Decision Records*) for multi-hop corporate-structure queries (`Edge et al., 2024`; `Gruber, 1993`).
+- **Deterministic Orchestrator Contract (from Ch. 9):** Enforce a **State-Machine Orchestrator** with typed JSON handoffs (`RAG Extraction → Unit/Schema Validator → Deterministic Python/SQL Math Engine → Grounded Narrative Synthesizer → Automated Citation Verifier`) rather than unconstrained autonomous agent loops. Bind tool calls to the requesting user's least-privilege `OAuth/RBAC` identity (never a shared super-admin service account).
+- **W3C PROV-DM Provenance Implementation (from Ch. 10):** Implement BCBS 239 source-to-report lineage using **W3C PROV-DM** linked primitives—`Entity` (source filing, contract version, computed table), `Activity` (extraction, FX conversion, stress run), and `Agent` (pipeline version, analyst, reviewer).
+- **Pre-Retrieval ACL Enforcement & Revocation Sync (from Ch. 10):** Apply identical user/group ACL predicates **pre-retrieval** across vector search, keyword search (`BM25`), rerankers, and **semantic caches** (preventing cross-user cache leakage). Synchronize permission revocations via **webhooks / change-data-capture (CDC)** or live Identity Provider / **ReBAC** checks rather than weekly batch jobs.
+- **Embedding Inversion & Vector Store Security (from Ch. 10):** Because embedding-inversion research (*Vec2Text*) shows dense vectors can leak substantial portions of source text, encrypt vector stores at rest, restrict raw vector-read APIs, and include vector chunks in legal deletion/NDA purge pipelines.
+
+---
+
+## 6. Summary of Pre-Implementation Prerequisites *(Zero Approvals Inferred)*
 
 No artifact in this index authorizes software development, vendor procurement, external AI egress, or live-deal deployment on its own. Before IT or any vendor begins building:
 

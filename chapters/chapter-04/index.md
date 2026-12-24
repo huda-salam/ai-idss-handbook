@@ -72,11 +72,9 @@ Per Chapter 9 (`E-CH03-02`), LLMs must never compute financial valuation or retu
 ### 4.1 Intrinsic Valuation (DCF) & Terminal Value Discipline
 Discounted Cash Flow (DCF) values an operating asset as the present value of its expected future cash flows discounted at its risk-adjusted cost of capital (inheriting the currency-consistent WACC, CRP, and company-specific $\lambda$ from Ch. 3).
 
-Because forecast periods are finite (typically 5–10 years), a large share of DCF value sits in the **Terminal Value (TV)**. **Aswath Damodaran (`E-CH06-01`)** formalizes the closure equation that every advisor must audit:
+Because forecast periods are finite (typically 5–10 years), a large share of DCF value sits in the **Terminal Value (TV)**. **Aswath Damodaran (`E-CH06-01`)** states the core executive audit rule: **"Terminal value is not an ATM."** Perpetual growth ($g$) is never free—it requires reinvesting a proportional share of operating profit ($\text{Reinvestment Rate} = g / \text{ROIC}$). If a deal model assumes 5% perpetual growth with minimal capex, or assumes perpetual growth above the economy's long-run nominal growth rate, it fabricates value out of thin air.
 
-$$\text{Terminal Value}_n = \frac{\text{EBIT}_{n+1}(1 - t)(1 - \text{RR})}{\text{WACC} - g}, \quad \text{where } \text{RR} = \frac{g}{\text{ROIC} }$$
-
-**Why this matters:** *"Terminal value is not an ATM"* (`E-CH06-01`). If a deal model assumes perpetual growth ($g$) of 5% without reinvesting capital ($\text{RR} = g / \text{ROIC}$) or assumes perpetual $g$ above the economy's long-run nominal growth rate, the model fabricates free value out of thin air. Advisors must always check: **what percentage of Enterprise Value comes from Terminal Value, and does the implied terminal ROIC match the industry's Five Forces moat (Ch. 3)?**
+**Executive Audit Check:** Always verify two outputs from the deterministic Layer 2 model: (1) what percentage of Enterprise Value comes from Terminal Value (flag above 75–80%), and (2) whether the implied terminal ROIC matches the industry's Five Forces moat (Ch. 3).
 
 ### 4.2 Relative Valuation (Multiples) — Useful Cross-Check, Dangerous Crutch
 Trading comparables (EV/EBITDA, P/E, P/B) and precedent M&A transactions show what the market is currently paying for similar assets. However, multiples are shorthand for underlying cash-flow fundamentals:
@@ -100,9 +98,18 @@ In private equity, growth equity, and infrastructure, **ILPA Reporting Standards
 ### 4.4 Structural Credit Asymmetry & Downside Underwriting: Cash Conversion, NWC & Coverage Before Leverage
 Even in equity deals, thinking like a senior lender protects against permanent capital loss. **Robert Merton's (1974) structural credit model** (`E-CH06-03`) establishes why credit underwriting is fundamentally asymmetric: corporate debt is economically equivalent to risk-free debt minus a **put option on the firm's assets** written to equity holders. Lenders earn capped contractual coupon upside while absorbing full downside loss if enterprise value falls below the debt threshold. Consequently:
 - **Cash Conversion & Working-Capital Integrity:** Adjusted EBITDA is not cash. Lenders strip out unfinanced maintenance capex, cash taxes, and working-capital swings to measure real cash available for debt service (CFADS). In M&A, always verify **Normalized Net Working Capital (NWC Peg)**—sellers sometimes stretch supplier payables or accelerate receivables just before closing to artificially inflate closing cash.
-- **DSCR vs. ICR:** The **Debt Service Coverage Ratio (DSCR)** includes **scheduled principal amortization** in the denominator—not just interest (`E-CH06-03`):
-  $$\text{DSCR} = \frac{\text{EBITDA} - \text{Unfinanced Maintenance CapEx} - \text{Cash Taxes} }{\text{Cash Interest} + \text{Scheduled Principal Amortization} }$$
+- **DSCR vs. ICR:** Unlike Interest Coverage (ICR), the **Debt Service Coverage Ratio (DSCR)** tests whether actual cash available for debt service (after unfinanced maintenance capex and cash taxes) covers **both cash interest and scheduled principal amortization** (`E-CH06-03`). A borrower can pass an ICR check while still defaulting on principal repayment.
 - **Coverage Fails Before Leverage Under Rate Shocks (`E-CH06-03`):** When floating interest rates rise (Ch. 3), a borrower's balance-sheet leverage ($\text{Net Debt} / \text{EBITDA}$) looks unchanged while **DSCR and ICR compress immediately**. Every Layer 2 underwriting engine must therefore run a **Tornado sensitivity ranking** (Borgonovo & Plischke, 2016, `E-CH03-05`) followed by a joint **revenue + rate + FX shock grid** to find the exact break-point where $\text{DSCR} < 1.0\times$.
+
+::: details Optional Mathematical Audit Reference (Layer 2 Underwriting Formulas — Ch. 4)
+*For analysts, credit officers, and IT/vendor validators auditing Layer 2 deterministic calculations (`E-CH06-01`, `E-CH06-03`):*
+- **Damodaran Terminal Value & Reinvestment Constraint:**
+  $$\text{Terminal Value}_n = \frac{\text{EBIT}_{n+1}(1 - t)(1 - \text{RR})}{\text{WACC} - g}, \qquad \text{RR} = \frac{g}{\text{ROIC} }$$
+  *Assumptions & Limits:* Requires $\text{WACC} > g$ and perpetual $g$ capped at or below long-run nominal economic growth; terminal $\text{ROIC}$ above $\text{WACC}$ must be justified by durable Five Forces barriers (Ch. 3).
+- **Debt Service Coverage Ratio (DSCR):**
+  $$\text{DSCR} = \frac{\text{EBITDA} - \text{Unfinanced Maintenance CapEx} - \text{Cash Taxes} }{\text{Cash Interest} + \text{Scheduled Principal Amortization} }$$
+  *Audit Guardrail:* Reconcile numerator to actual cash flow available for debt service (CFADS) and verify no double-hedging or omitted bullet/amortizing principal tranches.
+:::
 
 ### 4.5 Four Underwriting Discipline Shields (Real Options, Auctions, Adverse Selection & Base Rates)
 Standard DCF spreadsheets miss four structural realities of Asian capital markets (`E-CH06-04`):

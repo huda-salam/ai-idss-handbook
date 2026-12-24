@@ -67,7 +67,14 @@ Peer-reviewed human-factors research explains why naive AI-IDSS alert dashboards
 - **Probability Matching (Bliss, Gilson & Deaton, 1995):** Across varying alarm reliabilities, approximately **90% of operators match their response rate to the alarm's historical true-positive rate** (`E-CH08-02`). If an EWS fires 70% false alarms, executives subconsciously stop opening roughly 70% of alerts—including the real crisis warning.
 - **The Cry-Wolf Effect Under High Workload (Breznitz, 1984; Bliss & Dunn, 2000):** Senior regional directors operate under chronic high cognitive workload. Under high workload, unreliable secondary alarms are systematically ignored in favor of urgent primary tasks (`E-CH08-02`).
 - **Why "Making Everything Red" Fails:** Escalating visual urgency without raising underlying **Positive Predictive Value (PPV)** increases stress without restoring trust (`E-CH08-02`).
-- **The Bayesian Base-Rate Fallacy in EWS (`E-CH02-07`, `E-CH05-01`):** Even an indicator with 80% true-positive sensitivity and only a 10% false-alarm rate yields a **PPV below 30%** if the underlying crisis base rate is 5% per year (`[ILLUSTRATIVE ONLY]` via Bayes' rule: $\text{PPV} = \frac{0.80 \times 0.05}{0.80 \times 0.05 + 0.10 \times 0.95} \approx 29.6\%$). Requiring composite confirmation ($\ge 2$–$3$ corroborating signals) cuts the false-alarm rate sharply, raising PPV high enough to preserve executive trust.
+- **The Base-Rate Trap in Rare-Event Alerts (`E-CH02-07`, `E-CH05-01`):** Because true sovereign or covenant crises are rare, even a strong single indicator (catching 80% of real crises with only a 10% false-alarm rate) still produces **roughly 7 out of 10 false alarms** when the underlying crisis frequency is 5% per year (`[ILLUSTRATIVE ONLY]`). Requiring **composite confirmation** ($\ge 2$–$3$ independent corroborating signals) cuts false alarms sharply and preserves executive trust.
+
+::: details Optional Mathematical Audit Reference (Bayesian EWS PPV Calculation — Ch. 6)
+*For analysts and risk teams calibrating EWS thresholds in Layer 2 deterministic models (`E-CH02-07`, `E-CH05-01`):*
+- **Illustrative Single-Indicator PPV (`[ILLUSTRATIVE ONLY]`):** Given sensitivity $= 80\%$, false-alarm rate $= 10\%$, and annual crisis base rate $= 5\%$:
+  $$\text{PPV} = \frac{0.80 \times 0.05}{0.80 \times 0.05 + 0.10 \times 0.95} \approx 29.6\%$$
+- *Implication:* Roughly 70% of single-indicator alarms are false positives, directly triggering Bliss et al. (1995) probability-matching alert dismissal unless composite confirmation raises PPV.
+:::
 
 ### 4.2 The Three-Tier EWS Governance Model
 To keep PPV high and preserve executive attention, every EWI in an AI-IDSS must be assigned to one of three operational tiers—and **no alert may be deployed without a pre-agreed Trigger → Owner → Action → SLA contract**:

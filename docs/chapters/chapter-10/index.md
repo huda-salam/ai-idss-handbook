@@ -48,12 +48,12 @@ The global gold standard for financial risk data is the Basel Committee on Banki
 - **Timeliness Under Normal & Stress Conditions (Principle 5):** Freshness thresholds are not static. Monthly lag may be acceptable for steady-state private equity monitoring, whereas liquidity, FX, and counterparty exposures require **intraday or rapid-stress refresh** during market dislocations.
 - **Third-Party Parity (§19):** BCBS 239 explicitly applies to **processes outsourced to third parties**—matching Asian supervisory expectations (OJK 2025, MAS FEAT, HKMA ART 2026) that vendor data or cloud AI never dilutes institutional accountability.
 
-### 2.1 W3C PROV-DM Provenance, Scoped Entity Ontology & Reference-Class Store
-To operationalize BCBS 239 lineage across unstructured deal rooms and Layer 2 engines (`E-CH04-05`), Layer 1 implements three lightweight knowledge-engineering structures:
+### 2.1 Institutional Memory, Auditable Lineage & Reference-Class Baselines
+To turn BCBS 239 principles into durable **institutional memory** across deal cycles (`E-CH04-05`), verify that Layer 1 maintains three executive-level knowledge assets *(technical implementation details for IT/vendors live in [Technical Reference Index §5](/references/technical-reference-index))*:
 
-1. **W3C PROV-DM Provenance Graph (2013):** Every derived metric or memo claim records three linked primitives—**Entity** (source filing, contract version, or computed table), **Activity** (extraction, FX conversion, Layer 2 stress run), and **Agent** (specific pipeline version, analyst, or named reviewer). Supervisors and auditors can trace any boardroom figure back to its exact origin in one query.
-2. **Scoped Asian Corporate/SPV/Guarantor Ontology (Gruber, 1993):** Directly remedies Signal Trap #4 (*Unreconciled Entity Drift*) across regional conglomerates by maintaining canonical entity IDs and directed relationships (`Parent → Operating Sub → Offshore SPV → Guarantor → Related Party → Facility Covenant`). Both the relational store and Layer 1–2 GraphRAG (Ch. 9) inherit identical pre-retrieval ACLs.
-3. **Governed Reference-Class Store:** Maintains anonymized historical base-rate tables (e.g., actual vs. underwriting capex overruns, exit-multiple dispersion, and default recovery rates by sector/country) so Layer 2 can automatically supply an objective **Outside View** during underwriting (Ch. 4) without leaking deal-level MNPI.
+1. **End-to-End Provenance Trail:** Every derived number or memo claim must trace back across three questions—*which exact source document/version was used*, *what calculation or conversion step ran*, and *which system version or human reviewer approved it* (anchored in W3C PROV-DM standards). Auditors can inspect any boardroom figure in one step.
+2. **Reconciled Corporate & Guarantor Directory:** Directly remedies Signal Trap #4 (*Unreconciled Entity Drift*) across regional conglomerates by linking `Parent → Operating Sub → Offshore SPV → Guarantor → Related Party → Facility Covenant` under identical access permissions—so hidden cross-portfolio concentrations surface early.
+3. **Governed Reference-Class Store:** Preserves anonymized historical base-rate tables (e.g., actual vs. underwriting capex overruns, exit-multiple dispersion, and default recovery rates by sector/country) so Layer 2 supplies an objective **Outside View** during underwriting (Ch. 4) without leaking deal-level MNPI.
 
 ---
 
@@ -94,12 +94,12 @@ Routing raw deal documents containing client, director, or guarantor PII to an o
 
 A common executive misconception is: *"If we self-host the LLM inside our own cloud VPC, our data is safe."* **False.** Self-hosting stops data from leaving to an external model provider, but it does **zero** to stop **internal horizontal privilege escalation**—where an analyst outside a restricted M&A deal team queries the RAG assistant and receives confidential deal valuations pulled from an unpartitioned vector database.
 
-To mitigate **OWASP `LLM02:2025`** and **`LLM08:2025` (*Vector and Embedding Weaknesses*)**, Layer 1–2 RAG pipelines must enforce five technical controls:
+To mitigate **OWASP `LLM02:2025`** and **`LLM08:2025` (*Vector and Embedding Weaknesses*)**, verify that IT or vendors enforce five conceptual security controls *(low-level implementation mechanics—such as `BM25`/cache predicates, `CDC/webhooks/ReBAC`, and `Vec2Text` protections—are documented for engineers in [Technical Reference Index §5](/references/technical-reference-index))*:
 
-1. **Pre-Retrieval Document-Level ACL Filtering:** Every text chunk inherits the exact access-control list (ACL) of its source document and is filtered **before** vector similarity ranking—never *post-filtering* alone (post-filtering collapses recall when top-*k* hits belong to restricted docs and risks leaking document existence via timing or count differences).
-2. **Identical Filtering Across Hybrid & Cache Paths:** Enforce the exact same user/group ACL predicate across vector search, keyword search (BM25), rerankers, and **semantic caches** (an un-scoped cache can serve a Regional Director's confidential answer to a junior user asking a similar question).
-3. **Timely Permission Revocation Sync:** When a staff member leaves a deal team or resigns, cached ACL metadata in the vector store must update via webhooks/change-data-capture (CDC) or live Identity Provider / ReBAC checks—not weekly batch jobs.
-4. **Encrypt & Govern Embeddings Like Source Text:** Research on embedding inversion (*Vec2Text*) shows dense vectors can leak substantial portions of original text. Encrypt vector stores at rest, restrict raw vector-read APIs, and include vector chunks in legal deletion/retention workflows.
+1. **Pre-Retrieval Document Access Filtering:** Every indexed document chunk must inherit the exact permissions of its source file and be filtered **before** search ranking—never filtered only after retrieval (post-filtering degrades quality and risks leaking that a restricted deal exists).
+2. **Consistent Access Enforcement Across All Search & Cache Paths:** Enforce identical user-permission checks across every search path and saved-answer cache so an un-scoped cache never serves a Regional Director's confidential answer to an unauthorized user.
+3. **Prompt Permission Revocation:** When an analyst leaves a deal team or resigns, access rights in the AI search store must revoke promptly (automated near-real-time sync)—never waiting for weekly manual batch updates.
+4. **Protect AI Search Indexes Like Source Documents:** Because mathematical text representations (embeddings) can partially reconstruct original text if exposed, require IT/vendors to encrypt AI search stores at rest, lock down raw access, and include them in NDA deletion and retention schedules.
 5. **Immutable Retrieval Audit Logs:** Log *who* queried, *which document IDs/versions* were retrieved, and *when*—essential for OJK, MAS, HKMA, and internal audit examinations.
 
 ---
@@ -138,7 +138,7 @@ Require engineering and data owners to sign off on all eight items before approv
 4. **Freshness SLA:** Are `as_of_timestamp` and normal vs. stress staleness thresholds automated and visible to users?
 5. **Bias & Missingness Declared:** Are survivorship-bias status and missing-field rates explicitly documented?
 6. **4-Tier Classification & DLP:** Is the source tagged (Tier 1–4), and are Tier 3–4 PII/MNPI items blocked—both via API routing and endpoint DLP—from ungoverned consumer or unauthorized offshore endpoints?
-7. **Pre-Retrieval ACL & Cache Scope:** Are source ACLs enforced pre-retrieval across vector, BM25, and semantic-cache paths with timely revocation sync?
+7. **Pre-Retrieval Access & Cache Parity:** Are source document permissions enforced pre-retrieval across all search paths and answer caches with prompt revocation sync?
 8. **Audit & Deletion Parity:** Are retrieval logs immutable and vector chunks wired into retention/deletion schedules?
 
 ---

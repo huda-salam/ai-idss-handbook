@@ -100,34 +100,33 @@ If a vendor or internal team pitches an AI-IDSS alert triggered by a single macr
 Once Layer 1 detects a shift in country macro risk, Layer 2 must translate that shift into **valuation and hurdle-rate math** deterministically (never via LLM estimation, per Ch. 9). **Aswath Damodaran's (NYU Stern)** country risk framework (`E-CH05-02`) provides the canonical mechanism.
 
 ### 4.1 Estimating Sovereign Default Spread & Country Risk Premium (CRP)
-To price sovereign risk into equity discount rates, Damodaran (`E-CH05-02`) identifies three market-based ways to estimate a country's **Sovereign Default Spread**:
-1. **USD-denominated sovereign bond spread** over a risk-free benchmark (e.g., US Treasuries).
-2. **10-year sovereign CDS spread**, adjusted for the US sovereign CDS spread.
-3. **Local-currency sovereign rating default spread**, when liquid USD sovereign bonds or CDS are unavailable.
+To price sovereign risk into equity discount rates, Damodaran (`E-CH05-02`) anchors on three market-based estimates of a country's **Sovereign Default Spread**: (1) USD-denominated sovereign bond spreads over a risk-free benchmark, (2) 10-year sovereign CDS spreads (adjusted for the US CDS spread), or (3) local-currency sovereign rating default spreads when liquid USD bonds are unavailable.
 
-Because equity markets are typically more volatile than sovereign bond markets, Damodaran scales the default spread by relative volatility to obtain the **Country Equity Risk Premium (CRP)** (`Evidence`, `E-CH05-02`):
-
-$$\text{CRP} = \text{Sovereign Default Spread} \times \frac{\sigma_{\text{Country Equity} } }{\sigma_{\text{Country Bond} } }$$
-
-$$\text{Total Equity Risk Premium} = \text{Mature Market ERP} + \text{CRP}$$
+**Executive Interpretation:** Because equity markets swing harder than sovereign bonds, Layer 2 deterministic valuation models scale that sovereign default spread by the country's equity-to-bond volatility ratio to produce the **Country Equity Risk Premium (CRP)**, then add it to the mature-market equity risk premium (`Evidence`, `E-CH05-02`). As an Investment Director, you do not need to compute the volatility ratio by hand—you need to verify **which sovereign spread source was used**, **when it was last refreshed**, and **whether equity volatility scaling was applied consistently** across peer deals.
 
 ### 4.2 Rejecting the "Headquarters Fallacy": Company-Specific Exposure ($\lambda$)
-A pervasive valuation error in regional investment committees is applying the exact same Country Risk Premium to every company incorporated in a given country. Damodaran (`E-CH05-02`) demonstrates that country risk exposure depends on **where a company operates and generates cash flows**, not merely where its headquarters sits:
-
-$$E(\text{Return}) = R_f + \beta(\text{Mature Market ERP}) + \lambda(\text{CRP})$$
-
-A tractable revenue-based proxy for company-specific exposure ($\lambda$) is:
-
-$$\lambda = \frac{\% \text{ Domestic Revenue}_{\text{firm} } }{\% \text{ Domestic Revenue}_{\text{average firm in country} } }$$
+A pervasive valuation error in regional investment committees is applying the exact same Country Risk Premium to every company incorporated in a given country. Damodaran (`E-CH05-02`) demonstrates that country risk exposure depends on **where a company operates and generates cash flows**, not merely where its headquarters sits. In deterministic valuation models, a company-specific exposure factor ($\lambda$) scales the Country Risk Premium relative to the average domestic firm in that market.
 
 **Verified Empirical Illustration (`E-CH05-02`):** Both **Tata Motors** and **Tata Consultancy Services (TCS)** are headquartered in India. Yet Tata Motors derived **91%** of its revenue domestically ($\lambda = 1.14$), whereas TCS derived only **7.62%** domestically ($\lambda = 0.09$). Assigning both firms the same Indian CRP severely overstates TCS's domestic macro risk while understating Tata Motors' exposure.
 
 **Critical Operational Nuance (`E-CH05-02`):** Revenue geography alone is incomplete when a firm relies on **immovable physical production assets** (such as mines, refineries, power plants, or regulated telecom concessions) inside a country. Even if 100% of output is exported in USD, domestic tax changes, export bans, or licensing interventions still create material country-risk exposure—meaning $\lambda$ must reflect both **revenue geography** and **asset/regulatory immobility**.
 
 ### 4.3 Currency Consistency in Valuation (No Mixing Cash Flows & Discount Rates)
-A frequent Layer 2 modeling defect in cross-border Asian deals is **currency mismatch**: discounting local-currency cash flows (e.g., IDR or VND) using a USD WACC, which artificially inflates valuation by failing to price expected local inflation and currency depreciation. Advisors must enforce one of two consistent methods (`Operational Principle`):
-1. **USD Basis:** Convert projected local-currency cash flows into USD using forward FX or inflation-differential depreciation paths, and discount them with a **USD WACC** (built from a USD risk-free rate + $\lambda \cdot \text{CRP}$).
-2. **Local-Currency Basis:** Keep cash flows in nominal local currency and discount them with a **local-currency WACC**, where the local risk-free rate is derived consistently via either the **differential inflation (Fisher) conversion**—$(1 + r_{\text{local} }) = (1 + r_{\text{USD} }) \times \frac{1 + \pi_{\text{local} } }{1 + \pi_{\text{USD} } }$—or the local sovereign bond yield minus the sovereign default spread (avoiding double-counting default risk in both $R_f$ and $\text{CRP}$).
+A frequent Layer 2 modeling defect in cross-border Asian deals is **currency mismatch**: discounting local-currency cash flows (e.g., IDR or VND) using a USD WACC, which artificially inflates valuation by failing to price expected local inflation and currency depreciation. Advisors must verify that the deterministic model enforces one of two consistent methods (`Operational Principle`):
+1. **USD Basis:** Convert projected local-currency cash flows into USD using forward FX or inflation-differential depreciation paths, and discount them with a **USD WACC** (USD risk-free rate + company-scaled CRP).
+2. **Local-Currency Basis:** Keep cash flows in nominal local currency and discount them with a **local-currency WACC**, deriving the local risk-free rate consistently via inflation-differential (Fisher) conversion or by stripping sovereign default risk out of local bond yields (preventing double-counting default risk in both the risk-free rate and CRP).
+
+::: details Optional Mathematical Audit Reference (Layer 2 Deterministic Formulas — Ch. 3)
+*For analysts, model validators, and IT/vendor engineers auditing Layer 2 deterministic calculations (`E-CH05-02`):*
+- **Country Equity Risk Premium (CRP):**
+  $$\text{CRP} = \text{Sovereign Default Spread} \times \frac{\sigma_{\text{Country Equity} } }{\sigma_{\text{Country Bond} } }, \qquad \text{Total ERP} = \text{Mature Market ERP} + \text{CRP}$$
+- **Company-Specific Cost of Equity & Exposure ($\lambda$):**
+  $$E(\text{Return}) = R_f + \beta(\text{Mature Market ERP}) + \lambda(\text{CRP}), \qquad \lambda \approx \frac{\% \text{ Domestic Revenue}_{\text{firm} } }{\% \text{ Domestic Revenue}_{\text{average firm in country} } }$$
+  *Limitation:* Pure revenue-ratio $\lambda$ must be adjusted upward when immovable physical assets or local regulatory concessions create country exposure despite export revenues.
+- **Fisher Differential-Inflation Rate Conversion (Local-Currency Basis):**
+  $$(1 + r_{\text{local} }) = (1 + r_{\text{USD} }) \times \frac{1 + \pi_{\text{local} } }{1 + \pi_{\text{USD} } }$$
+  *Audit Guardrail:* Never mix nominal local-currency cash flows with a USD discount rate, and never double-count sovereign default spread inside both $R_f$ and $\text{CRP}$.
+:::
 
 ---
 
