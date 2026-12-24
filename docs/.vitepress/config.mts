@@ -18,6 +18,7 @@ export default defineConfig({
       {
         text: 'More',
         items: [
+          { text: 'Controlled Pilot Guide', link: '/pilot/controlled-pilot-guide' },
           { text: 'Book Foundation', link: '/foundation/book-foundation' },
           { text: 'Editorial Audit (Task 12)', link: '/reviews/task-12-executive-summary' },
           { text: 'Decision Records (ADR 0004)', link: '/decisions/0004-executive-first-12-chapter-architecture' },
@@ -28,6 +29,18 @@ export default defineConfig({
       }
     ],
     sidebar: {
+      '/pilot/': [
+        {
+          text: 'Controlled Pilot & Field-Test Design',
+          items: [
+            { text: 'Controlled Pilot Guide (60-Day)', link: '/pilot/controlled-pilot-guide' },
+            { text: 'W5H1 Solution Brief Template', link: '/templates/w5h1-solution-brief' },
+            { text: 'Chapter 12: 90-Day Roadmap', link: '/chapters/chapter-12/' },
+            { text: 'Chapter 11: HITL & Accountability', link: '/chapters/chapter-11/' },
+            { text: 'Executive Pocket Playbook', link: '/playbook/' }
+          ]
+        }
+      ],
       '/playbook/': [
         {
           text: 'Executive Pocket Playbook (5 Cards)',
