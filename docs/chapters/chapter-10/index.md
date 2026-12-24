@@ -72,14 +72,14 @@ Even cleanly formatted databases silently corrupt AI-IDSS recommendations throug
 
 ## 4. Confidentiality Classification & Asia Cross-Border AI Routing
 
-Under **OWASP `LLM02:2025` (*Sensitive Information Disclosure*)**, instructing an LLM via system prompt *"do not leak confidential data"* is unreliable because prompt controls can be bypassed. Governance must begin with a **4-Tier Data Classification Matrix** enforced at the infrastructure routing layer:
+Under **OWASP `LLM02:2025` (*Sensitive Information Disclosure*)**, instructing an LLM via system prompt *"do not leak confidential data"* is unreliable because prompt controls can be bypassed. Governance must begin with a **4-Tier Data Confidentiality Classification Matrix (`Data Tier 1`–`Data Tier 4`)** enforced at the infrastructure routing layer *(distinct from the 3-level **Decision Materiality / HITL Gate Tiers** `Gate Tier 1`–`Gate Tier 3` in Chapter 11)*:
 
-| Tier | Examples | Permitted AI Routing | Mandatory Controls |
+| Data Confidentiality Tier | Examples | Permitted AI Routing | Mandatory Controls |
 |---|---|---|---|
-| **Tier 1 — Public** | Published filings, central-bank releases, public news | Approved cloud or internal LLMs | Standard provenance & date tagging |
-| **Tier 2 — Internal** | Non-sensitive SOPs, general market research, internal training decks | Enterprise-contracted AI (zero-data-retention / no-training SLA) | Authentication + standard audit logs |
-| **Tier 3 — Deal-Confidential** | Term sheets, due-diligence memos, IC decks, proprietary valuations | Private VPC / enterprise zero-retention endpoint + strict deal-team ACLs | Pre-retrieval ACLs, watermarking, immutable access logs |
-| **Tier 4 — Restricted (MNPI & PII)** | Material Non-Public Information (live M&A), guarantor/client PII, KYC records | **Restricted VPC / approved local jurisdiction only**; PII redacted/tokenized before external API calls | Pre-retrieval ACLs, PII scrubbing, legal/compliance cross-border sign-off |
+| **Data Tier 1 — Public** | Published filings, central-bank releases, public news | Approved cloud or internal LLMs | Standard provenance & date tagging |
+| **Data Tier 2 — Internal** | Non-sensitive SOPs, general market research, internal training decks | Enterprise-contracted AI (zero-data-retention / no-training SLA) | Authentication + standard audit logs |
+| **Data Tier 3 — Deal-Confidential** | Term sheets, due-diligence memos, IC decks, proprietary valuations | Private VPC / enterprise zero-retention endpoint + strict deal-team ACLs | Pre-retrieval ACLs, watermarking, immutable access logs |
+| **Data Tier 4 — Restricted (MNPI & PII)** | Material Non-Public Information (live M&A), guarantor/client PII, KYC records | **Restricted VPC / approved local jurisdiction only**; PII redacted/tokenized before external API calls | Pre-retrieval ACLs, PII scrubbing, legal/compliance cross-border sign-off |
 
 ### Asia Cross-Border Privacy & Regulatory Reality *(Non-Legal Governance Reference)*
 Routing raw deal documents containing client, director, or guarantor PII to an offshore LLM API is a **cross-border personal data transfer**. Consistent with Chapter 8's **four-tier classification** (full primary-source registry in [International & Asia AI Governance Landscape](/research/regulatory-and-standards-landscape)):

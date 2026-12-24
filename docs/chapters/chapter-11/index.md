@@ -39,13 +39,13 @@ Automation is not an all-or-nothing toggle. **Parasuraman, Sheridan & Wickens (2
 ### 3.2 Why Ceremonial HITL Fails (Ben Green, 2022) & The 3-Tier Gate Model
 In a landmark review of 40 algorithmic-oversight policies, **Ben Green (2022)** (`E-CH09-02`) demonstrated that simply inserting a human approval click fails in two ways: humans struggle to catch hidden algorithmic flaws (producing **rubber-stamping**), and ceremonial human sign-off creates an **illusion of safety** that lets institutions shirk accountability.
 
-To make human oversight real rather than theatrical, pair **SR 11-7 Effective Challenge** (`E-CH09-03`)—reviewers with competence, dedicated time, and independence from deal sponsors—with a **3-Tier Gate Model**:
+To make human oversight real rather than theatrical, pair **SR 11-7 Effective Challenge** (`E-CH09-03`)—reviewers with competence, dedicated time, and independence from deal sponsors—with a **3-Tier Decision Materiality / HITL Gate Model (`Gate Tier 1`–`Gate Tier 3`)** *(distinct from the 4-level **Data Confidentiality Tiers** `Data Tier 1`–`Data Tier 4` in Chapter 10)*:
 
-| Gate Tier | Oversight Mode | Scope (Materiality & Irreversibility) | Required Human Control |
+| Decision Materiality / HITL Gate | Oversight Mode | Scope (Materiality & Irreversibility) | Required Human Control |
 |---|---|---|---|
-| **Tier 1 — Monitored Automation** | **Human-on-the-Loop (HOTL)** | Low-risk, reversible information tasks (public-news tagging, macro feed ingestion, routine peer-table refresh) | Automated execution with periodic sampling audit & drift monitoring (Ch. 10) |
-| **Tier 2 — Advisor Effective Challenge** | **Human-in-the-Loop (HITL)** | Medium-materiality analytical outputs (deal screening shortlists, Amber EWS portfolio reviews, valuation stress updates) | **Advisor** independently audits lineage, assumptions, and counterevidence before forwarding to leadership |
-| **Tier 3 — Executive / IC Sign-Off** | **Formal Multi-Person HITL** | High-materiality or hard-to-reverse commitments (capital deployment, covenant waivers, restructuring, exits, Tier 3 Red alerts) | **Regional Director / Investment Committee** formal vote after dedicated pre-read, explicit red-team challenge (Ch. 7), and logged **Decision Record** |
+| **Gate Tier 1 — Monitored Automation** | **Human-on-the-Loop (HOTL)** | Low-risk, reversible information tasks (public-news tagging, macro feed ingestion, routine peer-table refresh) | Automated execution with periodic sampling audit & drift monitoring (Ch. 10) |
+| **Gate Tier 2 — Advisor Effective Challenge** | **Human-in-the-Loop (HITL)** | Medium-materiality analytical outputs (deal screening shortlists, Amber EWS portfolio reviews, valuation stress updates) | **Advisor** independently audits lineage, assumptions, and counterevidence before forwarding to leadership |
+| **Gate Tier 3 — Executive / IC Sign-Off** | **Formal Multi-Person HITL** | High-materiality or hard-to-reverse commitments (capital deployment, covenant waivers, restructuring, exits, Red EWS escalations) | **Regional Director / Investment Committee** formal vote after dedicated pre-read, explicit red-team challenge (Ch. 7), and logged **Decision Record** |
 
 ```mermaid
 flowchart LR
@@ -92,19 +92,24 @@ Human leaders *should* override AI-IDSS recommendations whenever off-model conte
 ```markdown
 # Decision Record — [ID: DR-YYYY-NNN]
 - **Date & Data Cut-off:** [Timestamp] | **W3C PROV-DM Lineage ID:** [PROV-YYYY-NNN]
-- **Gate Tier:** Tier 2 / Tier 3
-- **Named Accountable Owner (A):** [Full Name & Title]
+- **Decision Materiality Gate:** Gate Tier 2 (Advisor HITL) / Gate Tier 3 (Regional Director-IC HITL) | **Data Classification:** Data Tier 1–4 (Ch. 10)
+- **Named Accountable Owner (A — Gate 5):** [Full Name & Title]
 - **Decision Chosen:** [Exact Option Selected from Ch. 6 Memo]
 - **AI-IDSS Signal / Model Output:** [Summary + Layer 2 Version + Epistemic Tags]
-- **Reference Class Benchmark & Probabilistic Forecast:** [Outside-view base rate + ICD-203 Likelihood band & midpoint for Brier scoring]
+- **Reference Class Benchmark:** [Outside-view base rate from Reference-Class Store]
+- **Brier-Scorable Forecast Specification (No Vague "Investment Success" Labels):**
+  - *Falsifiable Binary Event:* [e.g., "Trailing TTM DSCR remains >= 1.15x across all 8 quarters post-close"]
+  - *Resolution Criteria & Source:* [e.g., Audited/reconciled quarterly lender compliance certificates]
+  - *Evaluation Date / Window:* [Exact calendar date, e.g., T + 24 months]
+  - *Stated Probability:* [ICD-203 Likelihood band + midpoint `p`, e.g., Likely (55–80%), midpoint 0.675]
 - **Override Status:** [Aligned / Modified / Overridden]
 - **Rationale & Counterevidence Considered:** [Why chosen over alternatives; off-model facts if overridden]
 - **Open Unknowns Accepted (with VoI Status):** [What remains Unknown, VoI triage verdict, and how it is priced/mitigated]
-- **Pre-Committed Kill / Review Triggers:** [Measurable thresholds & review date]
-- **Post-Vote Operational Handoff:** [If Approved: Freeze IC baseline in Layer 2 for Ch. 5 telemetry | If Passed/Closed: Trigger Legal/Compliance (`A`) NDA Data Purge per Ch. 8 & Ch. 10]
-- **Outcome Resolution & Calibration Check (Logged at +12–24M):** [Realized outcome (0/1), Brier Score, Override Value-Add]
+- **Pre-Committed Kill / Review Triggers:** [Measurable operational thresholds & review date — distinct from initial entry mandate floor]
+- **Post-Vote Operational Handoff:** [If Approved: Freeze IC baseline in Layer 2 for Ch. 5 telemetry | If Passed/Closed: Trigger Legal/Compliance (`A` Gate 1) NDA Data Purge per Ch. 8 & Ch. 10]
+- **Outcome Resolution & Calibration Check (Logged on Evaluation Date):** [Binary outcome `o` (`1` = event occurred, `0` = did not occur); Brier Score `(p - o)^2`; Override Value-Add]
 - **Independent Risk / Challenger Sign-Off (`A` Gate 4):** [Independent Risk / Challenger Name]
-- **Legal & Compliance Gate Sign-Off (`A` Gate 1 — Tier 3/4 Deals):** [Legal / Compliance Officer Name or N/A]
+- **Legal & Compliance Gate Sign-Off (`A` Gate 1 — Data Tier 3/4 Deals):** [Legal / Compliance Officer Name or N/A]
 ```
 
 ---

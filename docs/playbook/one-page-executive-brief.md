@@ -17,7 +17,7 @@ If a brief exceeds **450 words**, move detailed valuation grids, data-room excer
 
 - **Decision ID:** [DR-YYYY-NNN]
 - **Date & Data Cut-off:** [YYYY-MM-DD HH:MM TZ] | **Oldest Material Feed:** [YYYY-MM-DD]
-- **Materiality Gate:** [Tier 1 HOTL / Tier 2 Advisor HITL / Tier 3 Regional Director-IC HITL]
+- **Materiality Gate:** [Gate Tier 1 HOTL / Gate Tier 2 Advisor HITL / Gate Tier 3 Regional Director-IC HITL] | **Data Class:** [Data Tier 1–4]
 - **Accountable Owner (`A`):** [Single Named Human & Title]
 - **Responsible Advisor (`R`):** [Name & Title]
 
@@ -48,7 +48,7 @@ If a brief exceeds **450 words**, move detailed valuation grids, data-room excer
 - **AI-IDSS Pre-Vote Audit:**
   - [ ] Zero LLM arithmetic (all WACC/CRP/λ/DSCR/IRR computed in Layer 2 deterministic model)
   - [ ] Primary sources & final signed contract versions verified (no draft RAG collision)
-  - [ ] Tier 3/4 confidentiality, external-AI permission & NDA status cleared by Legal/Compliance (`A`, Ch. 8 & 10)
+  - [ ] Data Tier 3/4 confidentiality, external-AI permission & NDA status cleared by Legal/Compliance (`A`, Ch. 8 & 10)
   - [ ] Independent human risk view recorded before reviewing AI output (Ch. 7)
   - [ ] Single named Accountable (`A`) human owner logged in Decision Record (Ch. 11)
 ```
@@ -63,7 +63,7 @@ If a brief exceeds **450 words**, move detailed valuation grids, data-room excer
 
 - **Decision ID:** `DR-DRY-001` `[ILLUSTRATIVE ONLY]`
 - **Date & Data Cut-off:** 2026-12-23 09:00 WIB | **Oldest Material Feed:** 2026-12-18 (BI FX & JIBOR curve)
-- **Materiality Gate:** `Tier 3` — Regional IC Formal HITL Sign-Off
+- **Materiality Gate:** `Gate Tier 3` — Regional IC Formal HITL Sign-Off | **Data Class:** `Data Tier 3` (Deal-Confidential)
 - **Accountable Owner (`A`):** Regional Director, ASEAN Infrastructure & Private Credit
 - **Responsible Advisor (`R`):** Special Assistant — AI-IDSS Strategy & Intelligence Advisor
 
@@ -89,11 +89,11 @@ Approve **Option A (Modified 60% IDR-Hedged Tranche 1)** rather than the sponsor
 
 #### 5. Recommendation, Safeguard, Kill Trigger & AI-IDSS Audit
 - **Recommendation & Safeguard:** Approve **Option A** with mandatory Conditions Precedent: (1) executed final Surabaya lease addendum, (2) independent RICS/MAPPI land valuation, and (3) 6-month Debt Service Reserve Account funded at close.
-- **Pre-Committed Kill Trigger:** Freeze Tranche 2 drawdown and convene emergency IC restructuring review if **trailing DSCR drops below 1.15x for 2 consecutive quarters** or **top-3 tenant churn exceeds 8%** (`[ILLUSTRATIVE ONLY]`).
+- **Pre-Committed Kill Trigger:** Freeze Tranche 2 drawdown and convene emergency IC restructuring review if **realized trailing TTM DSCR drops below 1.15x for 2 consecutive quarters** or **top-3 tenant churn exceeds 8%** (`[ILLUSTRATIVE ONLY]`). *(Threshold distinction: the `>= 1.25x` entry mandate floor tests forward/stressed DSCR before capital close, whereas the `< 1.15x` for 2 quarters kill trigger tests realized trailing DSCR post-close—set below entry floor to filter single-quarter noise, yet above `1.00x` technical default.)*
 - **AI-IDSS Pre-Vote Audit:**
   - [x] Zero LLM arithmetic (stressed DSCR 0.94x / 1.28x verified in Layer 2 deterministic model)
   - [x] Primary sources & final signed contract versions checked (unsigned Surabaya addendum isolated)
-  - [x] Tier 3 confidentiality & external-AI gate cleared by Legal/Compliance (`A`)
+  - [x] Data Tier 3 confidentiality & external-AI gate cleared by Legal/Compliance (`A`)
   - [x] Independent human risk views logged prior to viewing AI brief (Ch. 7)
   - [x] Single named Accountable (`A`) owner recorded in `DR-DRY-001` (Ch. 11)
 

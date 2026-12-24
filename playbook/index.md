@@ -8,7 +8,7 @@
 
 The [AI-IDSS Handbook](/chapters/chapter-01/) spans **12 chapters across 5 parts** (per [ADR 0004](/decisions/0004-executive-first-12-chapter-architecture))—built for executive decision framing, macro-micro and investment intelligence, intelligent advisory, W5H1 solution translation, and regulatory alignment. Before a live Investment Committee (IC) vote, portfolio covenant review, or IT/vendor commissioning meeting, however, an advisor rarely has an hour to re-read full chapters.
 
-This **Executive Pocket Playbook** distills the handbook's highest-leverage controls into **five plug-and-play field cards** designed for **2–4 minute pre-meeting execution**. Every card enforces the full Book OS epistemic taxonomy (`Fact`, `Assumption`, `Evidence`, `Inference`, `Interpretation`, `Judgment`, `Recommendation`, `Unknown`), the 3-tier governance model (`Tier 1` / `Tier 2` / `Tier 3`), and single-owner human accountability (`A`).
+This **Executive Pocket Playbook** distills the handbook's highest-leverage controls into **five plug-and-play field cards** designed for **2–4 minute pre-meeting execution**. Every card enforces the full Book OS epistemic taxonomy (`Fact`, `Assumption`, `Evidence`, `Inference`, `Interpretation`, `Judgment`, `Recommendation`, `Unknown`), clear separation between **Decision Materiality Gates (`Gate Tier 1–3`, Ch. 11)** and **Data Confidentiality Classes (`Data Tier 1–4`, Ch. 10)**, and single-owner human accountability (`A`).
 
 ---
 

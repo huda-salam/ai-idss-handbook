@@ -13,7 +13,7 @@
 - **Prepared By (`R` — Author & Coordinator):** `[Strategy & Intelligence Advisor]`
 - **Commercial Sponsor (`A` — Commercial, Capital & Portfolio-Intervention Gate):** `[Investment Director / IC Chair — single named human]`
 - **Legal / Compliance Gate (`A` — Privacy, External-AI Permission & NDA Purge Gate):** `[General Counsel / Chief Compliance Officer — separate named human]`
-- **Materiality Tier:** `[Tier 1 (HOTL) / Tier 2 (Advisor HITL) / Tier 3 (Regional Director / IC HITL)]`
+- **Materiality Gate:** `[Gate Tier 1 (HOTL) / Gate Tier 2 (Advisor HITL) / Gate Tier 3 (Regional Director-IC HITL)]` *(distinct from Data Confidentiality Tiers below)*
 - **Lifecycle Stage:** `[Strategic Posture / Pre-Investment / Post-Investment / Governance]`
 - **Date & Version:** `[YYYY-MM-DD | v1.0]`
 
@@ -54,7 +54,7 @@
 ### 4. WHERE — Workflow Context, Confidentiality Tier & Regulatory Scope
 - **Exact Workflow Insertion Point:** `[e.g., Pre-IC Underwriting Stage 2–3 / Monthly Portfolio Review]`
 - **Geographic & Regulatory Scope:** `[Distinguish applicable (1) binding laws (e.g., Indonesia UU PDP, Singapore PDPA, South Korea AI Basic Act effective 22 Jan 2026 where triggered), (2) binding sectoral regulations (e.g., Indonesia POJK 11/2022 — IT governance for commercial banks, not AI-specific), (3) regulator-issued supervisory guidance (e.g., OJK Apr 2025 AI Governance guidance for Indonesian banks, HKMA GenAI Circular/ART, MAS FEAT, Japan FSA), and (4) voluntary frameworks (e.g., ASEAN AI Guide, Japan METI/MIC) per jurisdiction]`
-- **Data Classification Tier (Ch. 10):** `[Tier 1 Public / Tier 2 Internal / Tier 3 Deal-Confidential / Tier 4 Restricted & MNPI]`
+- **Data Confidentiality Classification (Ch. 10):** `[Data Tier 1 Public / Data Tier 2 Internal / Data Tier 3 Deal-Confidential / Data Tier 4 Restricted & MNPI]`
 - **External-AI & NDA Boundary:** `[Default External-AI Egress = DENIED unless explicitly cleared in writing by Legal; specify NDA purge window]`
 
 ### 5. WHEN — Cadence, Signal Freshness & Phased Transition Gates

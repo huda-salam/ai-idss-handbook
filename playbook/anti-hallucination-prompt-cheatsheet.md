@@ -6,7 +6,7 @@
 
 ::: warning Mandatory Data-Safety & Regulatory Gate (Read Before Pasting)
 **NEVER paste confidential deal memos, Virtual Data Room (VDR) files, MNPI, client PII, or proprietary portfolio terms into unapproved public LLM interfaces.**
-Only run these prompts inside enterprise-approved, zero-data-retention environments with strict Access Control Lists (Ch. 10) compliant with applicable Asian and international regimes—including Indonesia's *UU PDP* (`UU No. 27/2022`) and OJK's *Tata Kelola Kecerdasan Artifisial Perbankan Indonesia*, Singapore's PDPA and MAS FEAT, and HKMA governance rules. Redact names and sensitive identifiers whenever operating outside a dedicated `Tier 3` Deal-Confidential enclave.
+Only run these prompts inside enterprise-approved, zero-data-retention environments with strict Access Control Lists (Ch. 10) compliant with applicable Asian and international regimes—including Indonesia's *UU PDP* (`UU No. 27/2022`) and OJK's *Tata Kelola Kecerdasan Artifisial Perbankan Indonesia*, Singapore's PDPA and MAS FEAT, and HKMA governance rules. Redact names and sensitive identifiers whenever operating outside a dedicated `Data Tier 3` Deal-Confidential enclave.
 :::
 
 ---
