@@ -35,6 +35,9 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      - name: Verify EAET synthetic scenario calculator
+        run: python3 reviews/artifacts/eaet_scenario_calculator.py
+
       - name: Build with VitePress
         run: npm run docs:build
 
