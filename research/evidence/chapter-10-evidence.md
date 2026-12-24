@@ -24,12 +24,12 @@
 
 ### `E-CH10-02` — Prospective Hindsight & The Project Premortem (Mitchell, Russo & Pennington, 1989; Klein, 2007)
 - **Citations:**
-  - **Underlying Empirical Study:** Mitchell, D. J., Russo, J. E., & Pennington, N. (1989). *Back to the Future: Temporal Perspective in the Explanation of Events*. *Journal of Behavioral Decision Making*, Vol. 2, No. 1, pp. 25–38.
+  - **Underlying Behavioral Study:** Mitchell, D. J., Russo, J. E., & Pennington, N. (1989). *Back to the Future: Temporal Perspective in the Explanation of Events*. *Journal of Behavioral Decision Making*, Vol. 2, No. 1, pp. 25–38.
   - **Practitioner Application:** Klein, G. (September 2007). *Performing a Project Premortem*. *Harvard Business Review*.
-- **Key Verified Findings:**
-  - In **laboratory prospective-hindsight experiments** (`Mitchell, Russo & Pennington, 1989`), framing a future event as if it had *already* occurred increased participants' generation of explanatory reasons by roughly **30%** compared to standard forward-looking framing.
-  - Klein (2007) adapted this laboratory finding into the organizational **project premortem**, assuming a project *"has already failed"* to counter optimism bias and make candid critique socially safe inside hierarchical teams.
-- **Evidence Boundary (Fact vs. Institutional Inference):** The ~30% figure is an empirical finding from **laboratory prospective-hindsight experiments**, **not** an empirical investment-committee or private-equity field benchmark. Applying premortems to Investment Committee red-teaming is a well-grounded **institutional inference** whose effectiveness depends on psychological safety and independent facilitation.
+- **Key Verified Findings (Research vs. Practitioner Technique):**
+  - **Research Finding (`Mitchell, Russo & Pennington, 1989`):** In laboratory experiments evaluating temporal perspective vs. outcome uncertainty, **temporal perspective itself showed relatively little independent influence**, whereas **outcome uncertainty** strongly affected event explanations: framing an outcome as *certain* (rather than uncertain) led participants to generate longer, more episodic (specific detail-oriented) explanations. *(Note: No specific percentage uplift—such as "30%"—is claimed here without direct primary-text verification of the underlying study.)*
+  - **Practitioner Technique (`Klein, 2007`):** Adapts certainty-framed prospective hindsight into the organizational **project premortem**—asking a team to assume a proposed decision *"has already failed"* so candid risk identification becomes socially safe inside hierarchical groups.
+- **Evidence Boundary (Research Finding vs. Institutional Inference):** Mitchell et al. (1989) is a laboratory behavioral study on explanation generation, **not** an empirical investment-committee field trial. Adopting premortems as a structured Investment Committee red-team protocol is a practical **institutional inference** whose effectiveness depends on psychological safety and independent facilitation.
 - **Used in Chapter 7 (Legacy Ch. 10) for:** Designing the structured **Premortem & Red-Team Protocol** before Tier 3 capital decisions.
 
 ### `E-CH10-03` — Concept Drift vs. Structural Economic Regime Shifts (Gama et al., 2014; Hamilton, 1989)
@@ -58,5 +58,5 @@
 
 ## 2. Explicit Unknowns & Boundaries
 
-1. **Exact Quantitative Failure Reduction from Red-Teaming Inside a Specific Asian Investment Office (`Unknown`):** While prospective hindsight improved failure-cause identification by 30% in controlled studies (`E-CH10-02`), firm-specific loss avoidance depends on portfolio risk profile and team candor. *How your office can know it:* log red-team findings inside Decision Records (Ch. 9) and audit over 4–8 quarters how many pre-identified failure modes later materialized.
+1. **Exact Quantitative Failure Reduction from Red-Teaming Inside a Specific Asian Investment Office (`Unknown`):** While behavioral research shows certainty-framed explanation generates more specific failure reasons (`E-CH10-02`), no universal empirical loss-avoidance benchmark exists for private-market Investment Committees; firm-specific results depend on portfolio risk profile and team candor. *How your office can know it:* log red-team findings inside Decision Records (Ch. 11) and audit over 4–8 quarters how many pre-identified failure modes later materialized.
 2. **Timing of Future Unprecedented ("Black Swan") Regime Shifts (`Unknown`):** Neither statistical drift detectors nor historical backtests can forecast novel geopolitical or regulatory shocks. *How your office can know it:* focus red-teaming on **survivability and break-point stress** (Ch. 5–7) rather than attempting to assign fake probabilities to unprecedented events.

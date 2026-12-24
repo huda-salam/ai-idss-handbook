@@ -4,7 +4,7 @@
 - **Repository:** `huda-salam/ai-idss-handbook` (`main`)
 - **Baseline Commit:** `31885c1` (Task 22 — Executive Readability & Technical Boundaries)
 - **Audit References:** [`reviews/task-20-whole-book-audit.md`](./task-20-whole-book-audit.md) (`A-08`, `A-09`) & [`reviews/task-22-executive-readability-qa.md`](./task-22-executive-readability-qa.md)
-- **Acceptance Verdict:** **PASS — EVIDENCE QUALITY & 4-TIER REGULATORY PRECISION VERIFIED**
+- **Acceptance Verdict:** **SUPERSEDED / CORRECTED BY TASK 24** *(See [`reviews/task-24-evidence-attribution-qa.md`](./task-24-evidence-attribution-qa.md) for three mandatory precision corrections: removal of unverified 30% premortem uplift from Mitchell et al. 1989, downgrading Indonesia PP 33/2026 from primary-verified to secondary-reported pending official JDIH gazette text, and tightening South Korea AI Basic Act Art. 4(1) extraterritorial & Art. 2(4)(g) individual-rights scope.)*
 
 ---
 

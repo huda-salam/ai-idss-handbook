@@ -58,7 +58,7 @@ AI does not eliminate human bias—poorly designed AI interfaces **turbocharge**
 
 ## 5. The Structured Red-Team & Premortem Protocol
 
-Drawing on **Gary Klein's Project Premortem** (2007, *Harvard Business Review*, `E-CH10-02`)—which adapts **laboratory prospective-hindsight experiments** (Mitchell, Russo & Pennington, 1989, *Journal of Behavioral Decision Making*) where framing a future outcome as already certain increased generated failure reasons by roughly **30%**—and **NIST AI RMF / AI 600-1** adversarial testing (`E-CH10-04`), every Tier 3 decision (Ch. 11) must pass a repeatable **4-Step Red-Team Protocol** *(note: applying this laboratory finding to Investment Committee red-teaming is a well-grounded institutional inference, not an empirical investment-industry benchmark)*:
+Drawing on **Gary Klein's Project Premortem** (2007, *Harvard Business Review*, `E-CH10-02`)—a practical risk technique informed by laboratory behavioral research on prospective hindsight (**Mitchell, Russo & Pennington, 1989**, *Journal of Behavioral Decision Making*, which found that while temporal perspective alone had relatively little independent influence, framing an outcome as *certain* rather than uncertain produced longer, more specific explanations)—and **NIST AI RMF / AI 600-1** adversarial testing (`E-CH10-04`), every Tier 3 decision (Ch. 11) must pass a repeatable **4-Step Red-Team Protocol** *(note: applying premortems to Investment Committee red-teaming is a practical institutional inference, not an empirical investment-industry benchmark)*:
 
 ```mermaid
 flowchart LR
@@ -140,7 +140,7 @@ Growth-oriented partners sometimes argue: *"If you always imagine failure first,
 ## 9. Evidence Boundaries, Open Unknowns & Cross-References
 
 ### Open Unknowns (*And How Your Office Can Know Them*)
-- **Empirical Loss-Avoidance ROI of Red-Teaming in Your Specific Portfolio (`Unknown`):** While laboratory prospective-hindsight experiments (Mitchell, Russo & Pennington, 1989, cited in Klein, 2007, `E-CH10-02`) showed ~30% more generated failure reasons, no universal empirical benchmark exists for private-market Investment Committees—exact loss avoidance varies by mandate and team candor. *How to know it:* track pre-identified red-team risks against realized 12–24 month portfolio outcomes in Decision Records (Ch. 12).
+- **Empirical Loss-Avoidance ROI of Red-Teaming in Your Specific Portfolio (`Unknown`):** While behavioral research shows certainty-framed explanation generates more specific failure reasons (Mitchell, Russo & Pennington, 1989; adapted into project premortems by Klein, 2007, `E-CH10-02`), no universal empirical loss-avoidance benchmark exists for private-market Investment Committees—actual impact varies by mandate and team candor. *How to know it:* track pre-identified red-team risks against realized 12–24 month portfolio outcomes in Decision Records (Ch. 12).
 - **Timing of Novel Geopolitical or Regulatory Shocks (`Unknown`):** Unprecedented shocks cannot be predicted from historical data. *How to know it:* test *portfolio survivability* and liquidity buffers rather than chasing point probabilities.
 
 ### Cross-References
