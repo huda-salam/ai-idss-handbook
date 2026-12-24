@@ -22,14 +22,15 @@
 - **Evidence Boundary:** Original experiments used controlled probability tasks; in real investment committees, organizational incentives and AI output framing interact with these cognitive heuristics to amplify or dampen errors.
 - **Used in Chapter 10 for:** Explaining how AI-IDSS amplifies executive anchoring, confirmation bias, and redundant-signal overconfidence.
 
-### `E-CH10-02` — Prospective Hindsight & The Project Premortem (Klein, 2007)
-- **Citation:** Klein, G. (September 2007). *Performing a Project Premortem*. Harvard Business Review.
-- **Primary URL:** `https://lmscontent.embanet.com/USC/PPD554/Week10/PPD554_W10_HBR_Klein_Performaing_a_Project_Premortem.pdf`
+### `E-CH10-02` — Prospective Hindsight & The Project Premortem (Mitchell, Russo & Pennington, 1989; Klein, 2007)
+- **Citations:**
+  - **Underlying Empirical Study:** Mitchell, D. J., Russo, J. E., & Pennington, N. (1989). *Back to the Future: Temporal Perspective in the Explanation of Events*. *Journal of Behavioral Decision Making*, Vol. 2, No. 1, pp. 25–38.
+  - **Practitioner Application:** Klein, G. (September 2007). *Performing a Project Premortem*. *Harvard Business Review*.
 - **Key Verified Findings:**
-  - Citing prospective hindsight research (Mitchell, Russo & Pennington), **imagining that a future failure has already occurred** increases a team's ability to correctly identify reasons for future outcomes by **30%** compared to standard forward-looking risk reviews.
-  - Because the exercise assumes the investment or project *"has already failed,"* it breaks optimism bias and makes candid critique socially safe inside hierarchical teams.
-- **Evidence Boundary:** Effectiveness depends on psychological safety and independent facilitation; if leadership punishes dissenters, premortems degenerate into "theater red-teaming."
-- **Used in Chapter 10 for:** Designing the structured **Premortem & Red-Team Protocol** before Tier 3 capital decisions.
+  - In **laboratory prospective-hindsight experiments** (`Mitchell, Russo & Pennington, 1989`), framing a future event as if it had *already* occurred increased participants' generation of explanatory reasons by roughly **30%** compared to standard forward-looking framing.
+  - Klein (2007) adapted this laboratory finding into the organizational **project premortem**, assuming a project *"has already failed"* to counter optimism bias and make candid critique socially safe inside hierarchical teams.
+- **Evidence Boundary (Fact vs. Institutional Inference):** The ~30% figure is an empirical finding from **laboratory prospective-hindsight experiments**, **not** an empirical investment-committee or private-equity field benchmark. Applying premortems to Investment Committee red-teaming is a well-grounded **institutional inference** whose effectiveness depends on psychological safety and independent facilitation.
+- **Used in Chapter 7 (Legacy Ch. 10) for:** Designing the structured **Premortem & Red-Team Protocol** before Tier 3 capital decisions.
 
 ### `E-CH10-03` — Concept Drift vs. Structural Economic Regime Shifts (Gama et al., 2014; Hamilton, 1989)
 - **Citations:**

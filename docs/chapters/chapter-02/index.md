@@ -24,7 +24,7 @@ Three mechanisms interact in modern executive offices:
 
 1. **Processing fluency (*fluency bias*):** Psychological research demonstrates that the subjective ease with which humans read or process information systematically elevates perceived truth and lowers perceived risk (Alter & Oppenheimer, 2009). Bullet-pointed, grammatically flawless AI briefings trigger maximum cognitive ease.
 2. **Generative confabulation:** NIST AI 600-1 (2024) defines *confabulation* as the production of confidently stated erroneous or false content—including outputs that diverge from source documents or contradict earlier statements in the same context. Crucially, the tone of a confabulation is indistinguishable from the tone of a verified fact.
-3. **Uncalibrated model confidence:** Empirical evaluations in high-stakes domains (such as medical VQA benchmarks; *arXiv:2604.02543v1*, 2026) show that overconfidence is pervasive across modern models, larger model scale does not reliably fix calibration, and prompt engineering alone does not consistently calibrate outputs. *Inference for capital offices:* asking an LLM *"How confident are you on a scale of 0–100%?"* produces a plausible-sounding number, not a calibrated probability.
+3. **Uncalibrated model confidence:** Peer-reviewed empirical evaluation across commercial and open LLMs (`Xiong et al., ICLR 2024`, `E-CH02-05`) proves that models exhibit **pervasive overconfidence** when asked to verbalize their own confidence, scaling alone fails to achieve ideal calibration, and black-box confidence elicitation degrades sharply on challenging domain/professional knowledge tasks—corroborated by domain-specific medical VQA benchmarks (`Byun et al., 2026`, `arXiv:2604.02543`) and NIST AI 600-1 (`E-CH02-04`). *Institutional inference for capital offices:* asking an LLM *"How confident are you on a scale of 0–100%?"* produces a plausible-sounding number, not a calibrated probability.
 
 > **Core Epistemic Rule:** **Confidence is not evidence.** How strongly a model—or a senior analyst—states a conclusion tells you nothing about the strength of the underlying proof.
 
@@ -193,13 +193,13 @@ Before forwarding any AI-assisted brief to the Regional Director, run this check
 ## 8. Evidence Boundaries, Unknowns & Cross-References
 
 - **What this chapter establishes:**
-  - The cognitive and technical mechanism behind executive over-trust of fluent AI outputs (Alter & Oppenheimer, 2009; NIST AI 600-1, 2024; empirical VQA calibration evidence, 2026).
+  - The cognitive and technical mechanism behind executive over-trust of fluent AI outputs (Alter & Oppenheimer, 2009; NIST AI 600-1, 2024; peer-reviewed LLM confidence-elicitation evaluation in Xiong et al., ICLR 2024, corroborated by Byun et al., 2026).
   - The 8-class Canonical Claim Typing standard aligned with Book OS (`core/epistemic-model.md`).
   - The two-axis Likelihood vs. Analytic Confidence discipline adapted from Sherman Kent (1964) and ODNI ICD 203 (2015/2022).
   - The 5-Point Evidence Boundary Audit and 10-Minute Epistemic Audit protocol.
-- **Evidence boundaries on source transfer:**
+- **Evidence boundaries on source transfer (Fact vs. Institutional Inference):**
   - ICD 203 was created for national-security intelligence; applying its tradecraft to regional investment committees is an **institutional adaptation**, not a regulatory mandate.
-  - Empirical overconfidence findings from `arXiv:2604.02543v1` (2026) were measured on medical VQA benchmarks; extending them to financial LLM workflows is a **precautionary inference** until domain-specific calibration is measured internally.
+  - Empirical overconfidence findings in Xiong et al. (ICLR 2024, general/professional QA) and Byun et al. (2026, medical VQA) are **empirical facts** in their tested domains; extending them to private-market investment memos is a **well-grounded institutional inference** paired with NIST AI 600-1 until domain-specific calibration is measured internally.
 - **Explicit Unknowns & How to Know Them:**
   - *Exact error-reduction rate from epistemic tagging inside Asian investment committees:* **Unknown** in open peer-reviewed literature. **How your office can know it:** audit Decision Records across 4–6 quarters comparing post-mortem surprise rates and covenant/forecast misses on epistemically audited briefs versus legacy untagged decks (Chapter 12).
 - **Cross-references:**

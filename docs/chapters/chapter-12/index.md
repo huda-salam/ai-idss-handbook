@@ -50,7 +50,7 @@ flowchart LR
 
 #### Phase 1 (Days 1–30): Audit, Baseline, W5H1 Brief & Pre-Pilot Sign-Off
 1. **Negotiate the Mandate (Ch. 1 & Ch. 11):** Align explicitly with the Investment Director (`A` for commercial/capital/portfolio-intervention decisions) and Legal/Compliance (`A` for privacy, external-AI permission & NDA purge) on gate-separated Decision Rights RACI (Ch. 8 & Ch. 11).
-2. **Inventory Data & Regulatory Boundaries (Ch. 10):** Map which data sources are confidential, cross-border restricted (e.g., Indonesia UU PDP, Singapore PDPA, South Korea AI Basic Act, China PIPL/CAC), or stale.
+2. **Inventory Data & 4-Tier Regulatory Boundaries (Ch. 8 & Ch. 10):** Map confidential/stale data sources and distinguish applicable **binding laws** (e.g., Indonesia UU PDP & PP 33/2026 eff. 16 Jan 2027, Singapore PDPA, South Korea AI Basic Act Act No. 20676 eff. 22 Jan 2026, China PIPL/CAC), **binding sectoral regulations** (e.g., POJK 11/2022 commercial-bank IT governance), **regulator-issued supervisory guidance** (OJK Apr 2025, MAS FEAT, HKMA ART), and **voluntary frameworks** via [International & Asia AI Governance Landscape](/research/regulatory-and-standards-landscape).
 3. **Lock the Pre-Deployment Baseline (`E-CH11-02`):** Following Kaplan & Norton's baseline-before-target rule, measure 30 days of *current* IC operations before introducing AI: average memo turnaround time, IC rework/clarification cycles, EWS false-alarm rate, and completeness of risk documentation. Without a baseline, post-launch ROI claims are unfalsifiable.
 4. **Select One Narrow High-Signal Pilot & Sign the W5H1 Solution Brief (Ch. 8):** Choose a medium-frequency, bounded-risk (Tier 2) workflow — such as automated covenant-headroom extraction for monthly portfolio monitoring (Ch. 5) or structured country-macro stress briefs (Ch. 3) — rather than an irreversible Tier 3 deal-approval engine. Before engaging IT or vendors, author and sign a technology-neutral **W5H1 Solution Brief** ([Ch. 8](/chapters/chapter-08/), [W5H1 Template](/templates/w5h1-solution-brief), [Pocket Card 5](/playbook/w5h1-solution-brief-card)) and formally close firm-specific **Open Decisions (`OD-01`–`OD-07`)** (Delegated Authority Matrix mapping, IPS hard rules, External-AI Permission Policy, freshness limits, numeric rounding tolerances, legally cleared replay cases, and NDA purge standards per [`references/technical-reference-index.md`](/references/technical-reference-index)).
 
@@ -116,7 +116,7 @@ Do **not** wait for the quarterly review when any of the following four events o
 
 1. **Model or Concept Drift Trigger (Ch. 7):** Out-of-sample error breaches tolerance, or a foundation-model provider deprecates/updates a model checkpoint. *Action:* Freeze automated scoring, run regression benchmarks, and update prompt/model cards.
 2. **Macro or Sector Regime Shift Trigger (Ch. 3, Ch. 7):** Central-bank policy shock, sovereign rating action, currency crisis, or sudden regulatory overhaul in a core Asian market. *Action:* Re-test portfolio stress assumptions and suspend historical correlation defaults.
-3. **Regulatory or Compliance Update Trigger (Ch. 10, Ch. 11):** New binding rule or supervisory circular from OJK, MAS, HKMA, or local data-protection authorities. *Action:* Map delta against current data-residency, audit-trail, and HITL controls within 15 business days.
+3. **Regulatory or Compliance Update Trigger (Ch. 10, Ch. 11):** New binding law, sectoral regulation, or regulator-issued supervisory circular (see [Regulatory Landscape](/research/regulatory-and-standards-landscape)). *Action:* Map delta against current data-residency, audit-trail, and HITL controls within 15 business days with Legal/Compliance (`A`).
 4. **Post-Mortem / Near-Miss Trigger (Ch. 11, Ch. 7):** A realized investment loss, missed covenant breach, or severe AI hallucination caught late in IC review. *Action:* Log a root-cause Decision Record amendment and update the relevant chapter checklist so the failure cannot recur.
 
 ---
@@ -152,7 +152,7 @@ Do **not** wait for the quarterly review when any of the following four events o
 ### Phase 1: Days 1–30 (Audit, Baseline & Alignment)
 - [ ] Classify regional office maturity using the **STARS** diagnosis (`E-CH11-03`).
 - [ ] Sign off on the **Decision Rights RACI** and Tier 1/2/3 materiality boundaries with the Regional Director (Ch. 11).
-- [ ] Complete **Data Classification & Cross-Border Regulatory Audit** (Ch. 10: UU PDP, PDPA, MAS, OJK, HKMA).
+- [ ] Complete **Data Classification & 4-Tier Cross-Border Regulatory Audit** (Ch. 8 & Ch. 10; see [Regulatory Landscape](/research/regulatory-and-standards-landscape)).
 - [ ] Lock the **30-Day Pre-Deployment Baseline** (IC rework rate, EWS false-alarm rate, time-to-verified-brief).
 - [ ] Select **one narrow Tier 2 pilot**, sign its **W5H1 Solution Brief** ([Ch. 8](/chapters/chapter-08/) / [Template](/templates/w5h1-solution-brief)), formally close firm-specific **Open Decisions (`OD-01`–`OD-07`)**, and pre-publish its **Day-60 Scale-or-Kill Criteria**.
 
