@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Task 32C — Reproducible Deterministic Layer 2 Scenario Calculator
+Task 32D — Reproducible Deterministic Layer 2 Scenario Calculator
 Synthetic Case: PT Pelabuhan Energi Timur (EAET) [SYNTHETIC / ILLUSTRATIVE ONLY]
 
 Zero LLM arithmetic: all DSCR, debt service, FX pass-through, hedging,
@@ -8,8 +8,15 @@ amortization deferral, debt paydown, one-time working-capital requirement,
 and recurring cash-burn calculations execute deterministically from explicit
 inputs and assumptions.
 
-Scope note:
+Scope & convention notes:
 - Synthetic tabletop calculator only (not a full 3-statement financial model).
+- S1 (Synthetic Q3-Q4 Proxy, DSCR 1.14x) is a synthetic scenario output, NOT a
+  reconstruction of historical financial statements.
+- cash_unrestricted_usd_m ($6.80m) is explicitly defined as the PRE-DSO-shock
+  unrestricted cash balance (before one-time WC absorption), so one-time WC
+  is deducted once in post_wc_cash_usd_m with zero double-counting.
+- credit_sales_share (100%) is an explicit proxy assumption for one-time WC
+  estimation; it ignores VAT, withholding taxes, and billing-cycle nuances.
 - Option A and Option C remain [Provisional] pending external counterparty
   approvals (offtaker pass-through, USD and IDR lender amortization deferral
   consents, and non-core asset sale valuation/closing).
@@ -41,9 +48,10 @@ class BaseInputs:
     idr_fixed_rate: float = 0.095
     amort_idr_bn_per_yr: float = 48.0
 
-    cash_unrestricted_usd_m: float = 6.80
-    dsra_restricted_usd_m: float = 4.50  # excluded from unrestricted liquidity
-    dso_base_days: float = 42.0          # T0 baseline DSO
+    cash_unrestricted_usd_m: float = 6.80  # pre-DSO-shock unrestricted cash (before one-time WC absorption)
+    dsra_restricted_usd_m: float = 4.50    # excluded from unrestricted liquidity
+    dso_base_days: float = 42.0            # T0 baseline DSO
+    credit_sales_share: float = 1.0        # explicit proxy assumption: 100% credit sales (ignores VAT/billing nuances)
 
 
 @dataclass(frozen=True)
@@ -129,9 +137,12 @@ def evaluate_scenario(base: BaseInputs, s: ScenarioInput) -> ScenarioResult:
     dscr = cfads_usd_m / total_ds_usd_m
 
     net_cash_usd_m_per_mo = (cfads_usd_m - total_ds_usd_m) / 12.0
-    # One-time working-capital funding requirement from a DSO level shift: Rev * (Delta_DSO / 365)
-    one_time_wc_req_usd_m = (rev_idr_bn * (s.dso_delta_days / 365.0)) / (fx / 1000.0)
-    # Illustrative cash headroom if the full one-time WC shift is funded from unrestricted cash
+    # One-time working-capital proxy from a DSO level shift:
+    # Rev * credit_sales_share * (Delta_DSO / 365), where credit_sales_share = 100% (explicit proxy assumption)
+    one_time_wc_req_usd_m = (
+        rev_idr_bn * base.credit_sales_share * (s.dso_delta_days / 365.0)
+    ) / (fx / 1000.0)
+    # Deducted once from pre-DSO-shock unrestricted cash ($6.80m) — no double counting
     post_wc_cash_usd_m = base.cash_unrestricted_usd_m - one_time_wc_req_usd_m
 
     # Recurring burn excludes one-time WC shift; recurring_wc_drain defaults to 0.0
@@ -139,8 +150,9 @@ def evaluate_scenario(base: BaseInputs, s: ScenarioInput) -> ScenarioResult:
     recurring_burn_usd_m_per_mo = max(
         0.0, -net_cash_usd_m_per_mo + recurring_wc_drain_usd_m_per_mo
     )
+    # Runway uses post-WC unrestricted cash consistently (never pre-WC cash)
     runway_months = (
-        base.cash_unrestricted_usd_m / recurring_burn_usd_m_per_mo
+        max(0.0, post_wc_cash_usd_m) / recurring_burn_usd_m_per_mo
         if recurring_burn_usd_m_per_mo > 0.0
         else None
     )
@@ -189,7 +201,7 @@ SCENARIOS = [
     ),
     ScenarioInput(
         code="S1",
-        name="Q3-Q4 Trailing Actual (EWS Tier 2)",
+        name="Synthetic Q3-Q4 Proxy (EWS Tier 2)",
         fx_shock_pct=0.08,
         rate_shock_bps=50.0,
         vol_shock_pct=-0.10,
@@ -200,7 +212,7 @@ SCENARIOS = [
         usd_debt_paydown_m=0.0,
         dso_delta_days=32.0,
         recurring_wc_drain_usd_m_per_mo=0.0,
-        verification_status="Reproducible (Synthetic)",
+        verification_status="Reproducible (Synthetic Proxy)",
     ),
     ScenarioInput(
         code="S2",
@@ -347,7 +359,13 @@ def main() -> None:
     opt_c_6m_blended_ds = 0.5 * s2.total_ds_usd_m + 0.5 * s5.total_ds_usd_m
     opt_c_6m_blended_dscr = s2.cfads_usd_m / opt_c_6m_blended_ds
     print(
-        f"\nOPTION C TRANSITION NOTE (Illustrative 6-month closing lag): "
+        f"\nLIQUIDITY & PROXY NOTES: "
+        f"Unrestricted cash (${base.cash_unrestricted_usd_m:.2f}m) is PRE-DSO-shock (before one-time WC absorption; no double counting); "
+        f"1x WC uses explicit proxy credit_sales_share={base.credit_sales_share*100:.0f}% (ignores VAT/billing nuances); "
+        f"S1 (DSCR {by_code['S1'].dscr:.2f}x) is a synthetic Q3-Q4 proxy scenario, not a historical financial-statement reconstruction."
+    )
+    print(
+        f"OPTION C TRANSITION NOTE (Illustrative 6-month closing lag): "
         f"Pre-closing (4-6m) DSCR = {s2.dscr:.2f}x (S2); "
         f"Simple 6m-blended current-year DS = ${opt_c_6m_blended_ds:.2f}m, "
         f"DSCR = {opt_c_6m_blended_dscr:.2f}x; "

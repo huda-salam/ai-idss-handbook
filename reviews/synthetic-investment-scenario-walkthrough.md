@@ -1,7 +1,7 @@
-# Task 32 / 32A / 32B / 32C — Synthetic Investment Scenario Walkthrough & Usability Audit
+# Task 32 / 32A / 32B / 32C / 32D — Synthetic Investment Scenario Walkthrough & Usability Audit
 
 - **Repository:** `huda-salam/ai-idss-handbook` (`main`)
-- **Tanggal Audit:** 2026-12-24 *(Diperbarui pada Task 32A, 32B & 32C — Artefak Kalkulator Reproduksibel Mandiri [`reviews/artifacts/eaet_scenario_calculator.py`](artifacts/eaet_scenario_calculator.py))*
+- **Tanggal Audit:** 2026-12-24 *(Diperbarui pada Task 32A, 32B, 32C & 32D — Artefak Kalkulator Reproduksibel Mandiri [`reviews/artifacts/eaet_scenario_calculator.py`](artifacts/eaet_scenario_calculator.py))*
 - **Mode:** Validasi End-to-End *(Read-Only — nol perubahan pada bab, ADR, arsitektur, template resmi, Pocket Playbook, atau governance)*
 - **Tujuan:** Menguji apakah AI-IDSS Handbook (12 bab / 5 bagian per ADR-0004, Executive Pocket Playbook 5 kartu, W5H1 Template, dan Controlled Pilot Guide) dapat memandu satu kasus investasi portofolio secara utuh — serta memisahkan secara jujur bagian yang **tervalidasi di tingkat tabletop** dari bagian yang **belum tervalidasi sampai pilot lapangan dijalankan**.
 
@@ -16,8 +16,8 @@
 | **Entitas Portofolio** | **PT Pelabuhan Energi Timur (`EAET`)** — terminal LNG & penyimpanan bahan bakar pesisir (Indonesia); kepemilikan dana infrastruktur 40% ekuitas + *board seat*. |
 | **Struktur Pendapatan & Biaya Dasar (`T0`)** | 100% denominasi **IDR**: `Rev_0 = IDR 1.600,0 miliar/tahun`; margin EBITDA tetap `36%` (`EBITDA_0 = IDR 576,0 miliar`); pajak tunai + *maintenance capex* tetap `IDR 128,0 miliar/tahun`. |
 | **Struktur Utang (`T0`)** | **Utang USD:** `USD 80,0 juta` *senior floating-rate* (`SOFR_0 = 4,50% + spread 3,00% = 7,50%`, amortisasi tahunan `USD 8,0 juta`, belum ter-hedging). **Utang IDR:** `IDR 480,0 miliar` *fixed-rate* (`9,50%`, amortisasi tahunan `IDR 48,0 miliar`). |
-| **Likuiditas & Modal Kerja (`Q4`)** | Kas tak terbatas (*unrestricted cash*) `USD 6,80 juta` (+ DSRA terbatas `USD 4,50 juta`); *DSO* offtaker utilitas negara melonjak `42 → 74 hari` (`+32 hari`), menimbulkan **one-time working-capital funding requirement** sebesar `USD 7,31 juta` pada Q3–Q4 (`USD 6,71 juta` pada kurs stres), bukan *recurring monthly cash drain* berulang. |
-| **Kondisi Aktual Q3–Q4 (`T_now`)** | Kurs `USD/IDR 17.280` (`+8%` dari `16.000`), `SOFR +50 bps` (`USD_rate = 8,00%`), penurunan volume `-10%` akibat perawatan dermaga. `Trailing TTM DSCR = 1,14x` selama **2 kuartal berturut-turut** — menembus *operational kill trigger* (`< 1,15x` 2 kuartal), namun **masih di atas ambang `EWS Tier 3 Red` (`DSCR < 1,10x`)** pada [Ch. 6 §4.2](../chapters/chapter-06/index.md). |
+| **Likuiditas & Modal Kerja (Basis Pra-Lonjakan DSO)** | Kas tak terbatas (*unrestricted cash*) `USD 6,80 juta` adalah **saldo kas sebelum penyerapan lonjakan DSO (`pre-DSO-shock cash balance`)** (+ DSRA terbatas `USD 4,50 juta`). Kenaikan *DSO* offtaker utilitas negara `42 → 74 hari` (`+32 hari`) memicu **one-time working-capital funding requirement** (proksi dengan asumsi eksplisit `credit_sales_share = 100%`) sebesar `USD 7,31 juta` pada skenario proksi Q3–Q4 (`S1`) atau `USD 6,71 juta` pada kurs stres (`S2`), dikurangkan **satu kali** dari saldo `USD 6,80 juta` tanpa penghitungan ganda — bukan *recurring monthly cash drain* berulang. |
+| **Kondisi Proksi Sintetis Q3–Q4 (`S1` — Synthetic Proxy)** | Kurs `USD/IDR 17.280` (`+8%` dari `16.000`), `SOFR +50 bps` (`USD_rate = 8,00%`), penurunan volume `-10%` akibat perawatan dermaga. **`DSCR = 1,14x` merupakan hasil skenario sintetis (`S1`), bukan rekonstruksi laporan keuangan historis.** Dalam simulasi ini, profil proksi tersebut diasumsikan berlangsung **2 kuartal berturut-turut** — menembus *operational kill trigger* (`< 1,15x` 2 kuartal), namun **masih di atas ambang `EWS Tier 3 Red` (`DSCR < 1,10x`)** pada [Ch. 6 §4.2](../chapters/chapter-06/index.md). |
 
 ---
 
@@ -38,15 +38,16 @@
 - **Klasifikasi Data & Freshness (Ch. 10):** Data makro/kurs (`Data Tier 1 — Public`, segar < 24 jam); paket operasi bulanan EAET & perjanjian fasilitas sindikasi (`Data Tier 3 — Deal-Confidential`, *External-AI Egress = DENIED* secara default tanpa izin tertulis Legal/Compliance `A` Gate 1).
 - **Pemisahan Epistemik (`[SYNTHETIC]`):**
   - **`[Synthetic Scenario Input]` *(mensimulasikan kategori klaim `Fact` dalam latihan ini — bukan bukti empiris nyata)*:**
-    1. `Trailing TTM DSCR = 1,14x` (Q3–Q4, hasil kalkulasi deterministik Layer 2 dari paket manajemen sintetis).
-    2. *DSO* offtaker meningkat dari `42` ke `74 hari` (buku besar piutang sintetis Q4).
-    3. Kas tak terbatas `USD 6,80 juta` per cut-off Q4.
+    1. `DSCR = 1,14x` pada `S1 (Synthetic Q3–Q4 Proxy)` — hasil kalkulasi deterministik skenario sintetis Layer 2, **bukan rekonstruksi laporan keuangan historis**.
+    2. *DSO* offtaker meningkat dari `42` ke `74 hari` (`+32 hari`, parameter skenario sintetis).
+    3. Kas tak terbatas `USD 6,80 juta` sebagai **saldo pra-penyerapan lonjakan DSO (`pre-DSO-shock`)**.
   - **`[Assumption]` *(parameter skenario yang belum terverifikasi pihak ketiga — seluruh dampak finansial Opsi A/C berstatus `[Provisional]`)*:**
     1. Margin EBITDA bertahan di `36%` di bawah guncangan volume `-12%`.
-    2. Biaya *FX hedging carry* sebesar `2,00%/tahun` untuk porsi `50%` utang USD (`USD 40 juta`).
-    3. Penundaan amortisasi `50%` selama 12 bulan pada Opsi A mencakup **`USD 4,0 juta`** (fasilitas USD) **dan `IDR 24,0 miliar`** (fasilitas IDR, dari jadwal `IDR 48,0 miliar/tahun`) — keduanya merupakan asumsi `[Provisional]` yang memerlukan persetujuan tertulis dari kreditur masing-masing fasilitas.
-    4. Pemulihan parsial DSO pada Opsi A (`74 → 58 hari`, `ΔDSO = +16 hari` dari `T0`) bersifat `[Provisional]`.
-    5. Penjualan aset tangki non-inti dapat melunasi `USD 25,0 juta` utang USD dalam `4–6 bulan` (*provisional*), sehingga dampak penuh pada `S5` mencerminkan **steady-state pasca-closing**, bukan proyeksi tahun berjalan penuh.
+    2. Proporsi *credit sales* (`credit_sales_share`) sebesar `100%` sebagai asumsi proksi eksplisit dalam estimasi *one-time working capital* (mengabaikan PPN, pemotongan pajak, dan nuansa siklus penagihan).
+    3. Biaya *FX hedging carry* sebesar `2,00%/tahun` untuk porsi `50%` utang USD (`USD 40 juta`).
+    4. Penundaan amortisasi `50%` selama 12 bulan pada Opsi A mencakup **`USD 4,0 juta`** (fasilitas USD) **dan `IDR 24,0 miliar`** (fasilitas IDR, dari jadwal `IDR 48,0 miliar/tahun`) — keduanya merupakan asumsi `[Provisional]` yang memerlukan persetujuan tertulis dari kreditur masing-masing fasilitas.
+    5. Pemulihan parsial DSO pada Opsi A (`74 → 58 hari`, `ΔDSO = +16 hari` dari `T0`) bersifat `[Provisional]`.
+    6. Penjualan aset tangki non-inti dapat melunasi `USD 25,0 juta` utang USD dalam `4–6 bulan` (*provisional*), sehingga dampak penuh pada `S5` mencerminkan **steady-state pasca-closing**, bukan proyeksi tahun berjalan penuh.
   - **`[Unknown]` + Uji VoI Decision-Flip (Card 4):**
     1. *Apakah offtaker utilitas negara akan menghormati klausul penyesuaian tarif FX (`40% pass-through`) tanpa penundaan arbitrase?* → **High VoI (Decision-Flipping):** Wajib verifikasi tertulis sebelum *signing* Opsi A.
     2. *Apakah sindikasi kreditur USD (`USD 4,0 juta`) **dan kreditur fasilitas IDR yang relevan (`IDR 24,0 miliar`)** bersedia menyetujui penundaan amortisasi `50%` selama 12 bulan tanpa default-interest step-up?* → **High VoI (Decision-Flipping):** Wajib *term-sheet* / persetujuan indikatif dari kedua kelompok kreditur sebagai Condition Precedent.
@@ -62,7 +63,8 @@
 #### 3.1 Koreksi Klasifikasi EWS Tier 2 vs. EWS Tier 3 (Mengacu Ketat pada Ch. 6 §4.2)
 Berdasarkan tabel [Ch. 6 §4.2](../chapters/chapter-06/index.md), ambang **EWS Tier 2 (Amber)** adalah `>= 2` indikator pendukung yang menyimpang (diulas Advisor + Deal Lead dalam **48 jam**), sedangkan ambang **EWS Tier 3 (Red)** mensyaratkan pelanggaran komposit krisis (`>= 3` sinyal makro KLR, **`DSCR < 1,10x`**, atau **guncangan likuiditas/regulasi akut**) dengan **3-Bullet Flash Alert dalam 2 jam** + triase darurat dalam **24 jam**.
 
-- **Status Aktual Q3–Q4 (`Trailing TTM DSCR = 1,14x`, DSO `+32 hari`, FX `+8%`, one-time WC req `USD 7,31 juta`, recurring operating burn `$0,00/bln`):**
+- **Status Skenario Proksi Q3–Q4 (`S1 — Synthetic Proxy`: `DSCR = 1,14x`, DSO `+32 hari`, FX `+8%`, one-time WC req `USD 7,31 juta`, post-WC cash `-$0,51 juta`, recurring operating burn `$0,00/bln`):**
+  - **Catatan Status S1:** `DSCR = 1,14x` adalah hasil skenario sintetis proksi (`S1`), bukan rekonstruksi laporan keuangan historis.
   - **Klasifikasi EWS:** **`EWS Tier 2 — Amber / Advisor Review`** *(BUKAN EWS Tier 3 Red)*, karena `DSCR 1,14x` masih berada di atas ambang `DSCR < 1,10x` dan belum terjadi guncangan likuiditas akut.
   - **Klasifikasi Kill Trigger:** Secara paralel, `1,14x` selama 2 kuartal menembus **firm-specific operational kill trigger (`< 1,15x` selama 2 kuartal)** — yang memicu **tinjauan IC terstruktur / pembekuan komitmen modal tambahan** (Ch. 6 & Card 2), **berbeda dari** protokol *2-hour Flash Alert* EWS Tier 3.
 - **Status Skenario Stres Berat (`+15% FX`, `+150 bps`, `-12% vol` → `Projected DSCR = 1,02x`):**
@@ -77,7 +79,7 @@ Seluruh angka pada tabel berikut dihitung oleh skrip Python mandiri **[`reviews/
 | Kode | Skenario | `fx_shock` | `rate_shock` | `vol_shock` | `tariff_passthrough` | `fx_hedge` | `usd_amort_defer` | `idr_amort_defer` | `usd_paydown` | `dso_delta` | `rec_wc_drain` |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | `S0` | T0 Entry Baseline | +0% | +0 bps | +0% | 0% | 0% | $0,0 jt | IDR 0,0 bn | $0,0 jt | +0 hari | $0,00/bln |
-| `S1` | Q3–Q4 Actual (EWS Tier 2) | +8% | +50 bps | -10% | 0% | 0% | $0,0 jt | IDR 0,0 bn | $0,0 jt | +32 hari | $0,00/bln |
+| `S1` | Synthetic Q3–Q4 Proxy (EWS Tier 2) | +8% | +50 bps | -10% | 0% | 0% | $0,0 jt | IDR 0,0 bn | $0,0 jt | +32 hari | $0,00/bln |
 | `S2` | Severe Stress (EWS Tier 3) | +15% | +150 bps | -12% | 0% | 0% | $0,0 jt | IDR 0,0 bn | $0,0 jt | +32 hari | $0,00/bln |
 | `S3` | Opsi A *(Provisional)* | +15% | +150 bps | -12% | 40% | 50% | $4,0 jt | IDR 24,0 bn | $0,0 jt | +16 hari | $0,00/bln |
 | `S4` | Opsi B (Status Quo) | +15% | +150 bps | -12% | 0% | 0% | $0,0 jt | IDR 0,0 bn | $0,0 jt | +32 hari | $0,00/bln |
@@ -93,9 +95,9 @@ Seluruh angka pada tabel berikut dihitung oleh skrip Python mandiri **[`reviews/
 - `IDR_DS_USD = [480,0 × 9,50% + (48,0 − IDR_amort_defer)] / (FX / 1.000)` *(catatan: `IDR_amort_defer = IDR 24,0 bn` pada Opsi A adalah asumsi `[Provisional]` yang mensyaratkan persetujuan kreditur fasilitas IDR)*
 - `Total_DS_USD = USD_DS_total + IDR_DS_USD`; **`DSCR = CFADS_USD / Total_DS_USD`**
 - `Net_Cash_m = (CFADS_USD − Total_DS_USD) / 12` *(arus kas bersih operasional bulanan rata-rata setelah debt service)*
-- `One_Time_WC_USD = (Rev_IDR × ΔDSO / 365) / (FX / 1.000)` *(kebutuhan pendanaan modal kerja **satu kali** akibat kenaikan DSO; bukan drain berulang bulanan)*
-- `Post_WC_Cash = 6,80 − One_Time_WC_USD` *(headroom kas tak terbatas ilustratif jika seluruh kenaikan DSO didanai dari saldo kas awal `$6,80 jt`)*
-- `Recurring_WC_Drain_m = $0,00/bln` *(eksplisit nol — tidak mengasumsikan drain modal kerja berulang tanpa dasar)*; `Recurring_Burn_m = max(0, −Net_Cash_m + Recurring_WC_Drain_m)` *(seluruh 6 skenario = `$0,00/bln` karena `DSCR >= 1,02x` → `Runway = N/A (No Recurring Burn)`)*
+- `One_Time_WC_USD = (Rev_IDR × credit_sales_share × ΔDSO / 365) / (FX / 1.000)` dengan asumsi proksi eksplisit `credit_sales_share = 100%` *(estimasi proksi kebutuhan pendanaan modal kerja **satu kali** akibat kenaikan DSO; mengabaikan PPN, pajak, dan nuansa siklus penagihan; bukan drain berulang bulanan)*
+- `Post_WC_Cash = 6,80 − One_Time_WC_USD` *(saldo kas tak terbatas `$6,80 jt` ditetapkan secara konsisten sebagai saldo **sebelum penyerapan kenaikan DSO / pre-DSO-shock**; `One_Time_WC_USD` dikurangkan **satu kali** tanpa penghitungan ganda)*
+- `Recurring_WC_Drain_m = $0,00/bln` *(eksplisit nol — tidak mengasumsikan drain modal kerja berulang tanpa dasar)*; `Recurring_Burn_m = max(0, −Net_Cash_m + Recurring_WC_Drain_m)`; `Runway = max(0, Post_WC_Cash) / Recurring_Burn_m` bila `Recurring_Burn_m > 0` *(konsisten menggunakan kas pasca-WC; karena seluruh 6 skenario memiliki `DSCR >= 1,02x` dan `Recurring_Burn_m = $0,00/bln`, maka `Runway = N/A (No Recurring Burn)`)*
 
 #### 3.3 Tabel Kalkulasi Antara & Output Skenario (`[SYNTHETIC / ILLUSTRATIVE ONLY]`)
 
@@ -104,13 +106,15 @@ Seluruh angka pada tabel berikut dihitung oleh skrip Python mandiri **[`reviews/
 | Skenario / Opsi | FX | Rev (IDR bn) | EBITDA (IDR bn) | CFADS ($) | USD Rate | USD DS ($) | IDR DS ($) | Tot DS ($) | **DSCR** | Net ($/bln) | 1x WC ($) | Post-WC ($) | Rec. Burn ($/bln) | Status Verifikasi |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
 | **0. T0 Entry Baseline** | 16.000 | 1.600,0 | 576,0 | $28,00 | 7,50% | $14,00 | $5,85 | $19,85 | **1,41x** | +$0,68 | $0,00 | +$6,80 | $0,00 | Reproducible (Synthetic) |
-| **1. Q3–Q4 Actual (EWS Tier 2)** | 17.280 | 1.440,0 | 518,4 | $22,59 | 8,00% | $14,40 | $5,42 | $19,82 | **1,14x** | +$0,23 | $7,31 | -$0,51 | $0,00 | Reproducible (Synthetic) |
+| **1. Synthetic Q3–Q4 Proxy (EWS Tier 2)** | 17.280 | 1.440,0 | 518,4 | $22,59 | 8,00% | $14,40 | $5,42 | $19,82 | **1,14x** | +$0,23 | $7,31 | -$0,51 | $0,00 | Reproducible (Synthetic Proxy) |
 | **2. Severe Stress (EWS Tier 3)** | 18.400 | 1.408,0 | 506,9 | $20,59 | 9,00% | $15,20 | $5,09 | $20,29 | **1,02x** | +$0,03 | $6,71 | +$0,09 | $0,00 | Reproducible (Synthetic) |
 | **3. Opsi A (Intervensi Terstruktur)** | 18.400 | 1.492,5 | 537,3 | $22,24 | 9,00% | $11,27 | $3,78 | $15,05 | **1,48x** | +$0,60 | $3,56 | +$3,24 | $0,00 | **Provisional** *(menunggu Pass-Through & Persetujuan Kreditur USD/IDR)* |
 | **4. Opsi B (Status Quo)** | 18.400 | 1.408,0 | 506,9 | $20,59 | 9,00% | $15,20 | $5,09 | $20,29 | **1,02x** | +$0,03 | $6,71 | +$0,09 | $0,00 | Reproducible (Synthetic) |
 | **5. Opsi C (Post-Closing Steady-State)** | 18.400 | 1.408,0 | 506,9 | $20,59 | 9,00% | $10,45 | $5,09 | $15,54 | **1,33x** | +$0,42 | $6,71 | +$0,09 | $0,00 | **Provisional** *(Steady-State; jeda closing 4–6 bln)* |
 
-> **Catatan Likuiditas (One-Time WC Funding vs. Recurring Burn):** Kenaikan DSO `42 → 74 hari` (`+32 hari`) menciptakan **kebutuhan pendanaan modal kerja satu kali (*one-time*)** sebesar `$7,31 jt` (`S1`) dan `$6,71 jt` (`S2/S4/S5`), **bukan** *recurring monthly cash drain*. Karena seluruh skenario masih memiliki `DSCR >= 1,02x`, *recurring operating burn* adalah `$0,00/bln` (tidak ada angka *monthly burn runway* berulang). Bila `$6,80 jt` adalah kas pra-penyerapan lonjakan DSO, kebutuhan *one-time WC* tersebut hampir menghabiskan seluruh kas tak terbatas (`-$0,51 jt` pada `S1`; `+$0,09 jt` pada `S2/S4`). Bila `$6,80 jt` sudah mencerminkan saldo kas *pasca* lonjakan DSO Q4, tidak ada drain tambahan selama DSO stabil di 74 hari—namun risiko likuiditas jangka pendek tetap kritis karena margin arus kas operasional stres nyaris nol (`+$0,03 jt/bln`) terhadap *timing mismatch* pembayaran kupon/amortisasi.
+> **Catatan Likuiditas & Konvensi Saldo Kas (Tanpa Penghitungan Ganda):** Saldo kas tak terbatas `USD 6,80 juta` ditetapkan secara tegas dan konsisten sebagai **saldo kas sebelum penyerapan kenaikan DSO (`pre-DSO-shock`)**. Kenaikan DSO `42 → 74 hari` (`+32 hari`) memicu kebutuhan pendanaan modal kerja **satu kali (*one-time*)** — dihitung menggunakan proksi `Rev × 100% credit_sales_share × ΔDSO / 365` — sebesar `$7,31 jt` (`S1`) dan `$6,71 jt` (`S2/S4/S5`), yang dikurangkan **satu kali** untuk menghasilkan `Post-WC Cash` (`-$0,51 jt` berupa *one-time funding shortfall* pada `S1`; `+$0,09 jt` pada `S2/S4/S5`). Tidak ada penghitungan ganda (*zero double counting*) dan tidak ada *recurring monthly WC drain* (`$0,00/bln`). Karena seluruh skenario memiliki `DSCR >= 1,02x`, *recurring operating burn* adalah `$0,00/bln` (`Runway = N/A — No Recurring Burn`; bila terjadi burn berulang positif, rumus runway konsisten menggunakan `max(0, Post-WC Cash)`). Risiko likuiditas jangka pendek tetap kritis akibat tipis/negatifnya `Post-WC Cash` serta *timing mismatch* pembayaran kupon/amortisasi.
+>
+> **Catatan S1 (Synthetic Q3–Q4 Proxy):** Baris `S1` (`DSCR 1,14x`) adalah **skenario proksi sintetis Q3–Q4** yang dihasilkan dari parameter `fx_shock +8%`, `rate_shock +50 bps`, `vol_shock -10%`, dan `ΔDSO +32 hari` — **bukan** rekonstruksi laporan keuangan historis aktual.
 >
 > **Catatan Opsi C (Steady-State Pasca-Closing vs. Proyeksi Tahun Berjalan):** Angka **`DSCR 1,33x`** (`Total DS $15,54 jt`) pada `S5` adalah profil **steady-state tahunan setelah penjualan aset selesai (*post-closing*)**. Karena penjualan aset tangki non-inti diperkirakan membutuhkan waktu *closing* `4–6 bulan` (`[Provisional]`), pada **tahun berjalan (masa transisi)** EAET tetap memikul utang penuh `USD 80,0 juta` selama 4–6 bulan pra-closing (setara `S2: DSCR 1,02x`). Secara pro-rata sederhana bila *closing* tercapai pada bulan ke-6, beban utang tahun berjalan *blended* menjadi **`$17,91 jt`** dengan **`DSCR tahun berjalan ~1,15x`** (belum memperhitungkan biaya transaksi, pajak penjualan aset, atau potensi hilangnya kontribusi EBITDA dari aset tangki non-inti yang dijual).
 >
@@ -196,14 +200,15 @@ Seluruh angka pada tabel berikut dihitung oleh skrip Python mandiri **[`reviews/
 
 ---
 
-## 5. Kesimpulan, Keterbatasan Model & Verdict Akhir (Task 32C)
+## 5. Kesimpulan, Keterbatasan Model & Verdict Akhir (Task 32D)
 
 **Verdict Walkthrough:** **`PARTIAL PASS — TABLETOP VALIDATED (CONDITIONAL ON CONTROLLED FIELD PILOT)`**
 
-- **Tervalidasi di Tingkat Tabletop (Teruji Lokal):** Alur konseptual dan tata kelola handbook bekerja koheren dari Stage 0 Framing Charter (Ch. 1) → Epistemic/VoI Audit (Ch. 2) → Kalkulasi Deterministik Layer 2 reproduksibel (`python3 reviews/artifacts/eaet_scenario_calculator.py` lolos 24 assertions untuk 6 skenario × 4 metrik output utama) & pemisahan ketat `EWS Tier 2` vs. *kill trigger* `<1,15x` vs. `EWS Tier 3` `<1,10x` (Ch. 5–6, Ch. 9) → Red-Team Premortem (Ch. 7) → Draft W5H1 (`Requirement Level 1/2/3`, Ch. 8) → 1-Page Executive Brief & Decision Record (Ch. 6, Ch. 11) → Gate-Separated RACI Gates 1–5 (Ch. 11). Langkah pengujian Python otomatis ditambahkan ke [`.github/workflows/deploy.yml`](../.github/workflows/deploy.yml) agar perubahan skrip tidak lolos CI tanpa teruji *(eksekusi CI remote terverifikasi setelah push ke `main`)*.
+- **Tervalidasi di Tingkat Tabletop (Teruji Lokal):** Alur konseptual dan tata kelola handbook bekerja koheren dari Stage 0 Framing Charter (Ch. 1) → Epistemic/VoI Audit (Ch. 2) → Kalkulasi Deterministik Layer 2 reproduksibel (`python3 reviews/artifacts/eaet_scenario_calculator.py` lolos 24 assertions untuk 6 skenario × 4 metrik output utama) & pemisahan ketat `EWS Tier 2` vs. *kill trigger* `<1,15x` vs. `EWS Tier 3` `<1,10x` (Ch. 5–6, Ch. 9) → Red-Team Premortem (Ch. 7) → Draft W5H1 (`Requirement Level 1/2/3`, Ch. 8) → 1-Page Executive Brief & Decision Record (Ch. 6, Ch. 11) → Gate-Separated RACI Gates 1–5 (Ch. 11). Pengujian Python otomatis dan VitePress build terintegrasi di [`.github/workflows/deploy.yml`](../.github/workflows/deploy.yml) *(eksekusi CI remote terverifikasi setelah push ke `main`)*.
 - **Keterbatasan Model Sintetis (Tabletop Calculator Only):**
   1. Skrip `eaet_scenario_calculator.py` hanyalah **synthetic tabletop calculator**, bukan *3-statement financial model* profesional; skrip tidak memodelkan jadwal pembayaran kupon/amortisasi intra-tahun (mis. semi-annual), *cash sweep*, pajak/biaya transaksi penjualan aset, atau potensi hilangnya EBITDA dari aset tangki non-inti yang dijual pada Opsi C.
-  2. **24 assertions** pada skrip hanya menguji 6 skenario × 4 metrik output utama (`CFADS`, `Total DS`, `DSCR`, `One-Time WC Req`), **bukan** seluruh nilai kalkulasi antara (*intermediate calculations*).
-  3. Seluruh data berstatus `[SYNTHETIC / ILLUSTRATIVE ONLY]`, dan seluruh dampak intervensi pada **Opsi A** (`pass-through` 40%, penundaan amortisasi USD `$4,0 jt` + IDR `IDR 24,0 bn`, pemulihan DSO) serta **Opsi C** (valuasi `$25,0 jt`, jeda *closing* 4–6 bulan) berstatus **`[Provisional]`** sampai dikonfirmasi pihak eksternal terkait.
+  2. Estimasi *one-time working capital* menggunakan rumus proksi `Rev × credit_sales_share × ΔDSO / 365` dengan asumsi eksplisit `credit_sales_share = 100%` (mengabaikan PPN, pemotongan pajak, dan nuansa siklus penagihan); saldo kas `USD 6,80 juta` ditetapkan secara konsisten sebagai saldo **pra-lonjakan DSO** agar tidak terjadi penghitungan ganda.
+  3. **24 assertions** pada skrip hanya menguji 6 skenario × 4 metrik output utama (`CFADS`, `Total DS`, `DSCR`, `One-Time WC Req`), **bukan** seluruh nilai kalkulasi antara (*intermediate calculations*).
+  4. Seluruh data berstatus `[SYNTHETIC / ILLUSTRATIVE ONLY]`, termasuk `S1` (`DSCR 1,14x`) yang merupakan **synthetic Q3–Q4 proxy** (bukan rekonstruksi laporan keuangan historis), serta dampak **Opsi A** (`pass-through` 40%, penundaan amortisasi USD `$4,0 jt` + IDR `IDR 24,0 bn`, pemulihan DSO) dan **Opsi C** (valuasi `$25,0 jt`, jeda *closing* 4–6 bulan) yang berstatus **`[Provisional]`**.
 - **Belum Tervalidasi (Syarat Uji Lapangan):** Evaluasi proposal vendor (Ch. 8 §5.1), penutupan hukum `OD-01`–`OD-07`, eksekusi Stage A Replay & Stage B Shadow Mode ([Controlled Pilot Guide](../pilot/controlled-pilot-guide.md)), verifikasi pihak ketiga atas asumsi *provisional* restrukturisasi, serta resolusi kalibrasi Brier jangka panjang.
 - **Tindakan Terbatas yang Direkomendasikan (Bila Disetujui):** Fokus hanya pada **`Gap 2`** (template standalone `templates/investment-decision-record.md` terpisah dari ADR Book OS) dan **`Gap 3`** (penyesuaian 1 baris Pre-Vote Audit pasca-investasi di Pocket Card 2) — tanpa menambah mekanisme baru ataupun mengubah arsitektur ADR-0004.
