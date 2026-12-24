@@ -11,7 +11,7 @@
 If you have 60 seconds before commissioning an internal IT team, external vendor, or AI solution provider, lock in three rules:
 
 1. **Define, evaluate, and govern the solution — never code the solution.** An Investment Director or Strategy Advisor should never specify programming languages, vector databases, or API schemas. Your job is to define the exact investment decision, required intelligence behaviors, governance guardrails, and proof of acceptance.
-2. **Separate three requirement tiers strictly.** Keep **Business & Decision Requirements** (owned by leadership) and **Functional Solution Requirements** (co-authored via W5H1) cleanly separate from **Technical Implementation Specifications** (owned by IT and vendors). Mixing these tiers causes either unused AI demos or executive micromanagement of engineering.
+2. **Separate three requirement levels strictly.** Keep **Requirement Level 1: Business & Decision Requirements** (owned by leadership) and **Requirement Level 2: Functional Solution Requirements** (co-authored via W5H1) cleanly separate from **Requirement Level 3: Technical Implementation Specifications** (owned by IT and vendors). Mixing these levels causes either unused AI demos or executive micromanagement of engineering.
 3. **Never buy a black box on vendor slides alone.** Every commissioned AI-IDSS capability—whether built in-house or procured externally—must pass a **W5H1 Solution Brief**, close firm-specific legal/data gates (`OD-01`–`OD-07`), and prove itself in **historical replay** and **non-binding shadow mode** before touching a live Investment Committee vote.
 
 ---
@@ -29,19 +29,19 @@ Yet when an investment office attempts to turn those advisory needs into an oper
 
 ---
 
-## 2. The Three-Tier Requirement Separation
+## 2. The Three-Level Requirement Separation
 
 International requirements-engineering and business-analysis standards—specifically **ISO/IEC/IEEE 29148:2018** (`E-W5H1-01`) and **IIBA BABOK Guide v3** (`E-W5H1-02`)—establish a rigorous principle: well-formed business and stakeholder requirements must be **implementation-free**, **unambiguous**, and **verifiable**, with clear traceability from organizational goal down to technical testing.
 
-> **Editorial Provenance Note:** While the three-tier requirement separation and implementation-free verifiability rules below draw on ISO/IEC/IEEE 29148:2018 and IIBA BABOK v3, the **W5H1 Solution Brief** itself is **this handbook's practical executive synthesis**, not a formal ISO or IIBA standard.
+> **Editorial Provenance Note:** While the three-level requirement separation and implementation-free verifiability rules below draw on ISO/IEC/IEEE 29148:2018 and IIBA BABOK v3, the **W5H1 Solution Brief** itself is **this handbook's practical executive synthesis**, not a formal ISO or IIBA standard.
 
-For an investment organization commissioning AI-IDSS capabilities, this translates into **three non-overlapping requirement tiers**:
+For an investment organization commissioning AI-IDSS capabilities, this translates into **three non-overlapping requirement levels** *(kept semantically distinct from `Gate Tier 1–3`, `EWS Tier 1–3`, and `Data Tier 1–4`)*:
 
-| Requirement Tier | Primary Owner (RACI) | What It Defines | What Stays Strictly Out | Executive Example (*Early Warning Intelligence*) |
+| Requirement Level | Primary Owner (RACI) | What It Defines | What Stays Strictly Out | Executive Example (*Early Warning Intelligence*) |
 |---|---|---|---|---|
-| **Tier 1: Business & Decision Requirements** | **Investment Director (`A` — Commercial, Capital & Portfolio-Intervention Gate)**; **Strategy Advisor (`R`)** *(Primary Audience)* | *Why* the capability exists, *which* investment decision changes, materiality tier, gate-separated human accountability (`A`), risk appetite, and decision-outcome success criteria. | Software tools, workflows, data schemas, vendor names. | *"Detect portfolio liquidity and FX refinancing stress 1–2 quarters ahead of covenant breach so the IC can intervene proactively; the Investment Director retains sole accountability (`A`) for commercial, capital, and portfolio-intervention decisions."* |
-| **Tier 2: Functional Solution Requirements** *(W5H1 Solution Brief)* | **Strategy Advisor (`R` — Author & Coordinator)** with **Legal/Compliance (`A` — Privacy, External-AI Permission & NDA Purge Gate)**, Risk (`C`), and IT BA (`C`) *(Bridge)* | *What* the solution must do and *how* it must behave for users and governance: required inputs/outputs, source citations, `Fact/Assumption/Unknown` separation, deterministic financial math rules, freshness/staleness flags, confidentiality boundaries, escalation tiers, **transition requirements** (replay/shadow runs), and **testable acceptance criteria**. | Programming languages, cloud topologies, database engines, prompt syntax, API JSON payloads. | *"Ingest monthly portfolio cash/working-capital metrics and daily FX/sovereign feeds; compute DSCR headroom deterministically (zero LLM arithmetic) within sponsor-agreed rounding tolerances (`OD-05`); trigger Tier 2 Amber review only when >=2 corroborating signals breach thresholds; flag `STALE / UNKNOWN` if feeds expire; enforce deal-level access control; pass historical replay and 60-day shadow mode."* |
-| **Tier 3: Technical Implementation Specifications** | **IT Department, External Vendors & AI Solution Providers** *(Supporting Audience — `R` for Engineering)* | *How* the software is engineered, integrated, secured, and operated: domain models, port/interface contracts, storage/search architecture, identity/ACL enforcement, model adapters, CI/CD, and automated test harnesses. | Redefining investment logic, overriding HITL gates, or changing materiality/risk thresholds without sponsor sign-off. | *"Clean Architecture domain contracts, typed REST interfaces, pre-retrieval RBAC predicate filters across hybrid search indexes, immutable audit logs, containerized deployment, and automated unit/integration test suites."* |
+| **Requirement Level 1: Business & Decision Requirements** | **Investment Director (`A` — Commercial, Capital & Portfolio-Intervention Gate)**; **Strategy Advisor (`R`)** *(Primary Audience)* | *Why* the capability exists, *which* investment decision changes, materiality gate tier, gate-separated human accountability (`A`), risk appetite, and decision-outcome success criteria. | Software tools, workflows, data schemas, vendor names. | *"Detect portfolio liquidity and FX refinancing stress 1–2 quarters ahead of covenant breach so the IC can intervene proactively; the Investment Director retains sole accountability (`A`) for commercial, capital, and portfolio-intervention decisions."* |
+| **Requirement Level 2: Functional Solution Requirements** *(W5H1 Solution Brief)* | **Strategy Advisor (`R` — Author & Coordinator)** with **Legal/Compliance (`A` — Privacy, External-AI Permission & NDA Purge Gate)**, Risk (`C`), and IT BA (`C`) *(Bridge)* | *What* the solution must do and *how* it must behave for users and governance: required inputs/outputs, source citations, `Fact/Assumption/Unknown` separation, deterministic financial math rules, freshness/staleness flags, confidentiality boundaries, escalation tiers, **transition requirements** (replay/shadow runs), and **testable acceptance criteria**. | Programming languages, cloud topologies, database engines, prompt syntax, API JSON payloads. | *"Ingest monthly portfolio cash/working-capital metrics and daily FX/sovereign feeds; compute DSCR headroom deterministically (zero LLM arithmetic) within sponsor-agreed rounding tolerances (`OD-05`); trigger EWS Tier 2 Amber review only when >=2 corroborating signals breach thresholds; flag `STALE / UNKNOWN` if feeds expire; enforce deal-level access control; pass historical replay and 60-day shadow mode."* |
+| **Requirement Level 3: Technical Implementation Specifications** | **IT Department, External Vendors & AI Solution Providers** *(Supporting Audience — `R` for Engineering)* | *How* the software is engineered, integrated, secured, and operated: domain models, port/interface contracts, storage/search architecture, identity/ACL enforcement, model adapters, CI/CD, and automated test harnesses. | Redefining investment logic, overriding HITL gates, or changing materiality/risk thresholds without sponsor sign-off. | *"Clean Architecture domain contracts, typed REST interfaces, pre-retrieval RBAC predicate filters across hybrid search indexes, immutable audit logs, containerized deployment, and automated unit/integration test suites."* |
 
 ### Why Transition Requirements Matter (IIBA BABOK v3, `E-W5H1-02`)
 Many executive briefs specify only the steady-state tool and forget **Transition Requirements**—the temporary capabilities needed to move safely from today's workflow to the new capability (such as historical replay datasets stripped of hindsight, parallel non-binding shadow runs, analyst verification training, and NDA-compliant data purge procedures). In AI-IDSS, transition requirements are where safety is proven; Chapter 8 embeds them directly inside the **WHEN** and **HOW** sections of every W5H1 brief.
@@ -52,7 +52,7 @@ Many executive briefs specify only the steady-state tool and forget **Transition
 
 The **W5H1 Framework** (*What, Why, Who, Where, When, How*) is **this handbook's practical executive synthesis**—adapting requirements-engineering discipline into a repeatable, 1–3 page structure that enables the Strategy Advisor to translate any advisory need from Parts I–III into a technology-neutral **Solution Brief**.
 
-| W5H1 Element | Executive Question Answered | Must Specify *(Technology-Neutral)* | Must NOT Specify Here *(Belongs to Tier 3 IT/Vendor)* |
+| W5H1 Element | Executive Question Answered | Must Specify *(Technology-Neutral)* | Must NOT Specify Here *(Belongs to Requirement Level 3 IT/Vendor)* |
 |---|---|---|---|
 | **1. WHAT** | *What intelligence or decision-support capability is required?* | The exact target decision, specific problem solved, required analytical/advisory outputs, and explicit **Out-of-Scope / Human-Only** boundaries. | Specific LLMs, software frameworks, vector databases, or UI libraries. |
 | **2. WHY** | *Why is this capability needed now, and what decision value does it create?* | The concrete executive pain point (lagging visibility, advocacy bias, VDR blind spots), cost of inaction, and **decision-outcome success criteria** (not vanity usage counts). | Generic AI hype, unverified vendor ROI claims, or prompt-count targets. |
@@ -63,7 +63,7 @@ The **W5H1 Framework** (*What, Why, Who, Where, When, How*) is **this handbook's
 
 ### Five Quality Tests Before Signing Any W5H1 Brief (`E-W5H1-01`)
 Before handing a W5H1 Solution Brief to IT or issuing it to vendors, verify five quality checks adapted from ISO/IEC/IEEE 29148 principles:
-1. **Implementation-Free:** Could two competent vendors propose different technical stacks and both fully satisfy this brief? *(If not, you over-specified Tier 3.)*
+1. **Implementation-Free:** Could two competent vendors propose different technical stacks and both fully satisfy this brief? *(If not, you over-specified Requirement Level 3.)*
 2. **Decision-Anchored:** Does `WHAT` and `WHY` name the exact Investment Committee or portfolio decision that changes?
 3. **Gate-Separated Human Accountability:** Does `WHO` assign **exactly one human `A` per specific decision or governance gate** (separating Investment Director commercial authority, Legal/Compliance approval, and Strategy Advisor `R` execution) and keep AI strictly as a tool?
 4. **Failure-Aware:** Does `HOW` state what the tool must do when data is missing, stale, conflicting, or outside NDA permissions?
@@ -116,7 +116,7 @@ Evaluate every internal IT proposal or external vendor bid against six plain-lan
 
 | Evaluation Gate | Executive Question to Ask IT / Vendor | Pass Standard |
 |---|---|---|
-| **1. W5H1 Requirement Fit** | *Does the proposal directly answer our `WHAT / WHY / WHEN` decision need—or is it a generic chatbot repackaged for our RFP?* | Maps explicitly to every Tier 1–2 requirement without inventing unwanted autonomous features. |
+| **1. W5H1 Requirement Fit** | *Does the proposal directly answer our `WHAT / WHY / WHEN` decision need—or is it a generic chatbot repackaged for our RFP?* | Maps explicitly to every Requirement Level 1–2 requirement without inventing unwanted autonomous features. |
 | **2. Zero-LLM-Arithmetic Integrity** | *Where exactly do financial ratios, valuations, and stress tests execute?* | Deterministic calculation engine strictly separated from generative text synthesis (cross-check with Ch. 9). |
 | **3. Provenance & Staleness Honesty** | *How does the system prove every `Fact` citation and behave when data is stale, missing, or contradictory?* | Exact source/version traceability; automatic `STALE / UNKNOWN` flagging; surfaces contradictions rather than smoothing them. |
 | **4. Confidentiality, ACL & NDA Purge** | *How are Deal-Confidential / MNPI files isolated before retrieval, and how is full NDA destruction certified?* | Pre-retrieval access control (Ch. 10), explicit external-AI egress control (default `DENIED`), and verifiable purge across derived indexes/backups. |
@@ -136,7 +136,7 @@ Chapter 8 completes the executive commissioning loop by connecting three distinc
 
 ```text
 [CORE — Ch. 8: Signed W5H1 Solution Brief]
-        │  Defines Tier 1 (Business/Decision) & Tier 2 (Functional/Governance) requirements
+        │  Defines Requirement Level 1 (Business/Decision) & Level 2 (Functional/Governance) requirements
         ▼
 [ENABLER — Ch. 9 & Ch. 10: Conceptual Executive Verification]
         │  Advisor runs 10-Question Architecture Audit (Ch. 9) & 8-Point Data Readiness Gate (Ch. 10)
@@ -177,9 +177,9 @@ No technical document in [`references/technical-reference-index.md`](/references
 Before commissioning any internal build, vendor RFP, or AI pilot, execute these six steps in order:
 
 1. **Confirm Stage 0 Decision Need (Ch. 1):** Verify the target investment decision, named human owner (`A`), and why standard BI or deterministic spreadsheets are insufficient.
-2. **Draft the W5H1 Solution Brief:** Complete all six fields (*What, Why, Who, Where, When, How*) using [`templates/w5h1-solution-brief.md`](/templates/w5h1-solution-brief) (or [Pocket Card 5](/playbook/w5h1-solution-brief-card) for rapid scoping). Strip out any accidental Tier 3 software/vendor prescriptions.
+2. **Draft the W5H1 Solution Brief:** Complete all six fields (*What, Why, Who, Where, When, How*) using [`templates/w5h1-solution-brief.md`](/templates/w5h1-solution-brief) (or [Pocket Card 5](/playbook/w5h1-solution-brief-card) for rapid scoping). Strip out any accidental Requirement Level 3 software/vendor prescriptions.
 3. **Lock Legal, Risk & Confidentiality Boundaries:** Obtain early sign-off from Risk and Legal/Compliance on `WHERE` (confidentiality tier, cross-border/NDA rules) and `WHO` (external-AI permission policy and purge responsibility).
-4. **Sponsor Sign-Off:** Present the 1–3 page brief to the Investment Director (`A`) to sign off on Tier 1 Business/Decision Requirements and Tier 2 Acceptance Criteria.
+4. **Sponsor Sign-Off:** Present the 1–3 page brief to the Investment Director (`A`) to sign off on Requirement Level 1 Business/Decision Requirements and Requirement Level 2 Acceptance Criteria.
 5. **Evaluate Proposals & Hand Over Cleanly:** Score IT or vendor proposals against the 6-Point Scorecard (§5.1) and the ENABLER audits in [Chapter 9](/chapters/chapter-09/) and [Chapter 10](/chapters/chapter-10/). Only then share the supporting handover specs in [`references/technical-reference-index.md`](/references/technical-reference-index).
 6. **Gate Rollout Through Replay & Shadow Mode:** Require empirical proof on historical replay (`Stage A`) and parallel non-binding shadow execution (`Stage B`) before granting live Investment Committee adoption (detailed in [Chapter 12](/chapters/chapter-12/)).
 

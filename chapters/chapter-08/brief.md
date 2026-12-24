@@ -13,7 +13,7 @@
 
 ### Canonical concepts
 - **W5H1 Solution Translation Framework** (*What, Why, Who, Where, When, How* — **this handbook's practical executive synthesis**, not an ISO or IIBA standard)
-- **Three-Tier Requirement Separation** (*Business & Decision Requirements* vs. *Functional Solution Requirements* vs. *Technical Implementation Specifications*)
+- **Three-Level Requirement Separation** (*Requirement Level 1: Business & Decision Requirements* vs. *Requirement Level 2: Functional Solution Requirements* vs. *Requirement Level 3: Technical Implementation Specifications*)
 - **Gate-Separated RACI Accountability** (strictly one human `A` per specific decision/domain: Investment Director `A` strictly for commercial, capital & portfolio-intervention decisions; Legal/Compliance `A` for privacy, external-AI permission & NDA purge; Strategy Advisor `R` for drafting & audits)
 - **Transition Requirements** (Stage A Retrospective Replay → Stage B Non-Binding Shadow Mode → Live Go/Kill)
 - **W5H1 Solution Brief** (technology-neutral executive commissioning & acceptance artifact)
@@ -26,7 +26,7 @@
 | ISO/IEC 42001:2023 Clause 8.1 & risk-selected Annex A.10 controls (interpreted alongside NIST AI RMF, SR 11-7, and Asia's 4-tier landscape: binding laws incl. South Korea AI Basic Act eff. 22 Jan 2026, binding sectoral regulations incl. POJK 11/2022 IT governance for commercial banks, regulator-issued supervisory guidance incl. OJK Apr 2025 banking guidance, and voluntary frameworks) require controlling external AI providers, independent validation, and replay/shadow testing | Authoritative Standard / Binding Law / Sectoral Regulation / Supervisory Guidance | ISO/IEC 42001:2023; NIST AI RMF 1.0 & 600-1; Federal Reserve/OCC SR 11-7; Asia 4-tier primary baseline | `research/evidence/w5h1-solution-translation-evidence.md` (`E-W5H1-03`–`E-W5H1-06`) |
 
 ### Mechanism
-An executive who hands IT or a vendor a vague AI wish list invites generic demos; an executive who dictates software stacks micromanages engineering and absorbs technical risk. The W5H1 framework locks the boundary: leadership owns **Tier 1 (Business & Decision Requirements)**, co-authors **Tier 2 (Functional Solution Requirements & Transition Gates)** via W5H1, and verifies **Tier 3 (Technical Implementation Specifications)** delivered by IT/vendors against explicit governance and acceptance criteria.
+An executive who hands IT or a vendor a vague AI wish list invites generic demos; an executive who dictates software stacks micromanages engineering and absorbs technical risk. The W5H1 framework locks the boundary: leadership owns **Requirement Level 1 (Business & Decision Requirements)**, co-authors **Requirement Level 2 (Functional Solution Requirements & Transition Gates)** via W5H1, and verifies **Requirement Level 3 (Technical Implementation Specifications)** delivered by IT/vendors against explicit governance and acceptance criteria.
 
 ### Worked Examples (`[ILLUSTRATIVE ONLY]`)
 1. **Investment Early Warning Intelligence (`SB-EWI-001`)** — Post-investment portfolio telemetry and macro/FX early warning.
@@ -35,7 +35,7 @@ An executive who hands IT or a vendor a vague AI wish list invites generic demos
 ### Trade-offs, Failure Modes & Counterarguments
 - **Trade-offs:** Upfront clarity (2–4 hours) vs. months of misaligned prototype rework; locking outcomes/guardrails vs. leaving technical design open.
 - **Failure modes:** Shelfware Briefs (not scoring proposals against `HOW`), demo-season scope creep, unowned Legal/Compliance gates.
-- **Counterargument:** Waterfall over-specification bureaucracy — mitigated by keeping W5H1 briefs to 1–3 pages and scaling rigor by materiality tier (`Tier 1` lightweight vs. `Tier 2/3` full replay/shadow gating).
+- **Counterargument:** Waterfall over-specification bureaucracy — mitigated by keeping W5H1 briefs to 1–3 pages and scaling rigor by materiality gate (`Gate Tier 1` lightweight vs. `Gate Tier 2/3` full replay/shadow gating).
 
 ## Evidence boundary
 - **Established:** Requirements-separation principles, non-delegable third-party AI accountability, independent validation expectations, and Asian supervisory convergence (`E-W5H1-01`–`E-W5H1-06`).
@@ -48,7 +48,7 @@ An executive who hands IT or a vendor a vague AI wish list invites generic demos
 
 ## Retrieval metadata
 - **Questions:** How do I specify an AI-IDSS tool for IT or a vendor without writing code? What is a W5H1 Solution Brief? How do Business, Functional, and Technical requirements differ? How do I evaluate an AI vendor pitch?
-- **Concepts:** W5H1 Solution Translation Framework, Three-Tier Requirement Separation, Transition Requirements, W5H1 Solution Brief, Executive Proposal Scorecard, IT/Vendor Handover Bridge
+- **Concepts:** W5H1 Solution Translation Framework, Three-Level Requirement Separation, Transition Requirements, W5H1 Solution Brief, Executive Proposal Scorecard, IT/Vendor Handover Bridge
 - **Cases:** Commissioning an Early Warning Intelligence (`SB-EWI-001`) or Pre-Investment Deal Diligence (`SB-DD-002`) capability from IT or an external vendor
 - **Red flags:** Buying vendor AI demos without a target decision; executives specifying databases/LLMs; vendors claiming LLMs compute financial ratios or refusing independent replay validation
 

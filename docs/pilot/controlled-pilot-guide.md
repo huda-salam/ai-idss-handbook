@@ -66,7 +66,7 @@ Pick **one** of these two candidate Gate Tier 2 archetypes (detailed in [Chapter
 This pilot strictly preserves the **Chapter 8 & Chapter 11 Gate-Separated RACI**:
 - **Strictly one named human holds Accountable (`A`) per governance gate.**
 - **The AI-IDSS system is strictly a tool/telemetry component — never `R` or `A`.**
-- **Internal IT and external vendors may hold `R` strictly for technical delivery and technical security controls (`Requirement Tier 3` / Gate 1 controls), but are never `A` for any governance, legal, risk, or investment decision.**
+- **Internal IT and external vendors may hold `R` strictly for technical delivery and technical security controls (`Requirement Level 3` / Gate 1 controls), but are never `A` for any governance, legal, risk, or investment decision.**
 
 | Pilot Role | Primary Pilot Responsibilities | Gate Accountability (`A` / `R` / `C` / `I`) | Hard Boundary |
 |---|---|---|---|
@@ -75,7 +75,7 @@ This pilot strictly preserves the **Chapter 8 & Chapter 11 Gate-Separated RACI**
 | **Deal / Portfolio Lead** *(with Analysts `R`)* | Provides realistic workflow inputs (or legally cleared public/synthetic packs); verifies extracted facts against primary documents; executes deterministic financial models; logs baseline vs. pilot effort. | **`A`** — **Gate 3** (Analytical Work-Product Delivery; Analysts `R`); **`C`** — Gates 2 & 4 | Never validates their own risk model or self-audits rework rates. |
 | **Independent Risk / Model Validation** | Independently checks deterministic calculation tolerances (`OD-05`), citation accuracy (random 10–20% blind spot-check), red-team stress results, and override-KRI patterns. | **`A`** — **Gate 4** (Independent Risk, Validation & Override-KRI Audit); **`C`** — Gates 1 & 2 | Must remain reporting-line independent from the deal/portfolio sponsor (SR 11-7 Effective Challenge). |
 | **Legal & Compliance** | Classifies data (`Data Tier 1–4`); issues explicit written **External-AI Permission** (`OD-03`, default `DENIED`) and public/synthetic dataset clearance (`OD-06`); verifies jurisdictional 4-tier regulatory boundaries; certifies post-pilot data/NDA purge (`OD-07`). | **`A`** — **Gate 1** (Privacy, External-AI Permission, NDA Purge & ACL Policy); **`C`** — Gate 2 | Sole authority to clear data usage, vendor terms, or external-AI egress—even for public-data pilots. |
-| **IT / External Vendor** | Configures bounded pilot access, pre-retrieval ACLs (where applicable), freshness timestamps, and audit logging per **Requirement Tier 3**; provides model/version change notices and clean export/purge execution. | **`R`** — Technical Implementation & Security Controls (Gate 1 & Requirement Tier 3); **`C`** — Feasibility (Gate 2) & Telemetry (Gate 4) | May be **`R` for technical delivery**, **never `A`** for governance or investment decisions; cannot alter investment thresholds, HITL gates, or refuse replay testing. |
+| **IT / External Vendor** | Configures bounded pilot access, pre-retrieval ACLs (where applicable), freshness timestamps, and audit logging per **Requirement Level 3**; provides model/version change notices and clean export/purge execution. | **`R`** — Technical Implementation & Security Controls (Gate 1 & Requirement Level 3); **`C`** — Feasibility (Gate 2) & Telemetry (Gate 4) | May be **`R` for technical delivery**, **never `A`** for governance or investment decisions; cannot alter investment thresholds, HITL gates, or refuse replay testing. |
 | **AI-IDSS System** | Performs bounded Stage 1–2 extraction, contradiction flagging, and structured drafting around deterministic outputs. | **Never `R` or `A`** *(Tool / Telemetry Only)* | Zero autonomous decision or execution authority. |
 
 ---
@@ -85,7 +85,7 @@ This pilot strictly preserves the **Chapter 8 & Chapter 11 Gate-Separated RACI**
 Complete all **Mandatory Prerequisites** during **Days 1–30 (Chapter 12 Phase 1)** before starting Day-31 field testing. **Optional Enhancements** may be deferred to Wave 2 without blocking launch.
 
 ### 4.1 Mandatory Prerequisites (Hard Go/No-Go Blockers — Chapter 12 Gate 1)
-1. **Signed 1–3 Page W5H1 Solution Brief ([Template](/templates/w5h1-solution-brief)):** Approved by Investment Director (`A`, Gate 2) and reviewed by Legal (`A`, Gate 1) and Risk (`A`, Gate 4) with zero software/LLM prescriptions in Requirement Tiers 1–2.
+1. **Signed 1–3 Page W5H1 Solution Brief ([Template](/templates/w5h1-solution-brief)):** Approved by Investment Director (`A`, Gate 2) and reviewed by Legal (`A`, Gate 1) and Risk (`A`, Gate 4) with zero software/LLM prescriptions in Requirement Levels 1–2.
 2. **Closed Firm Open Decisions (`OD-01`–`OD-07`):**
    - `OD-01`: Gate Tier 2 boundary mapped to the office's Delegated Authority Matrix.
    - `OD-02`: Relevant Investment Policy hard rules (e.g., entry mandate floor vs. operational kill trigger) documented.

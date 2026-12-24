@@ -1,16 +1,16 @@
 # Pocket Card 5: W5H1 Solution Brief & Vendor Evaluation Field Card
 
-> **Use Case:** 3-minute pre-commissioning check to scope an AI-IDSS need without writing code, screen vendor pitches, and gate IT/vendor handovers | **Prep Window:** 2–4 Minutes | **Backbone:** Ch. 8 (W5H1 & 3-Tier Requirements), Ch. 9 (ENABLER Architecture Audit), Ch. 10 (ENABLER Data & Confidentiality), Ch. 11 (Human Accountability), Ch. 12 (90-Day Rollout)
+> **Use Case:** 3-minute pre-commissioning check to scope an AI-IDSS need without writing code, screen vendor pitches, and gate IT/vendor handovers | **Prep Window:** 2–4 Minutes | **Backbone:** Ch. 8 (W5H1 & 3-Level Requirements), Ch. 9 (ENABLER Architecture Audit), Ch. 10 (ENABLER Data & Confidentiality), Ch. 11 (Human Accountability), Ch. 12 (90-Day Rollout)
 
 ---
 
-## 1. The Three-Tier Boundary Rule (Keep Executive & Engineering Separate)
+## 1. The Three-Level Requirement Boundary Rule (Keep Executive & Engineering Separate)
 
-| Requirement Tier | Who Owns It (Gate-Separated RACI) | What Belongs Here |
+| Requirement Level | Who Owns It (Gate-Separated RACI) | What Belongs Here |
 |---|---|---|
-| **Requirement Tier 1: Business & Decision** | **Investment Director (`A` — Commercial, Capital & Portfolio-Intervention Gate)**; **Advisor (`R`)** | Target investment decision, pain point, risk appetite, gate-separated `A`, outcome criteria |
-| **Requirement Tier 2: Functional & Transition (W5H1)** | **Advisor (`R`)** + **Legal/Compliance (`A` — Privacy, External-AI Permission & NDA Purge Gate)** + Risk (`C`) + IT BA (`C`) | Inputs/outputs, citations, zero-LLM math within rounding tolerances (`OD-05`), `STALE` handling, Data Classification Tier, replay/shadow gates, testable acceptance criteria |
-| **Requirement Tier 3: Technical Implementation** | **IT Department & External Vendors (`R` — Engineering)** | Code, databases, APIs, LLM adapters, cloud topology, RBAC implementation, automated test harnesses |
+| **Requirement Level 1: Business & Decision** | **Investment Director (`A` — Commercial, Capital & Portfolio-Intervention Gate)**; **Advisor (`R`)** | Target investment decision, pain point, risk appetite, gate-separated `A`, outcome criteria |
+| **Requirement Level 2: Functional & Transition (W5H1)** | **Advisor (`R`)** + **Legal/Compliance (`A` — Privacy, External-AI Permission & NDA Purge Gate)** + Risk (`C`) + IT BA (`C`) | Inputs/outputs, citations, zero-LLM math within rounding tolerances (`OD-05`), `STALE` handling, Data Classification Tier, replay/shadow gates, testable acceptance criteria |
+| **Requirement Level 3: Technical Implementation** | **IT Department & External Vendors (`R` — Engineering)** | Code, databases, APIs, LLM adapters, cloud topology, RBAC implementation, automated test harnesses |
 
 *Golden Rule:* **Define, evaluate, and govern the solution — never code the solution.** *(The W5H1 Solution Brief is this handbook's practical executive synthesis, not a formal ISO or IIBA standard.)*
 

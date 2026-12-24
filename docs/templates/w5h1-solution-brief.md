@@ -19,13 +19,13 @@
 
 ---
 
-## Tier 1 — Business & Decision Requirements *(Accountable `A`: Investment Director — Commercial, Capital & Portfolio-Intervention Decisions; Responsible `R`: Strategy & Intelligence Advisor)*
+## Requirement Level 1 — Business & Decision Requirements *(Accountable `A`: Investment Director — Commercial, Capital & Portfolio-Intervention Decisions; Responsible `R`: Strategy & Intelligence Advisor)*
 
 ### 1. WHAT — Capability Required & Explicit Out-of-Scope Boundaries
 - **Target Investment Decision Supported:** `[Name the exact IC, deal, or portfolio decision that changes if this capability exists.]`
 - **Core Intelligence / Advisory Outputs Required:**
   - `[Output 1 — e.g., 1–2 page anti-advocacy Pre-IC Decision Brief with verified citations]`
-  - `[Output 2 — e.g., Composite Tier 2/3 Early Warning Alert with named owner & action window]`
+  - `[Output 2 — e.g., Composite EWS Tier 2/3 Early Warning Alert with named owner & action window]`
 - **Explicitly Out of Scope (Human-Only Authorities):**
   - `[e.g., Autonomous capital approval, bid pricing, lender notices, legal interpretation, or overriding HITL gates]`
 
@@ -38,7 +38,7 @@
 
 ---
 
-## Tier 2 — Functional Solution & Transition Requirements *(Co-Authored Bridge)*
+## Requirement Level 2 — Functional Solution & Transition Requirements *(Co-Authored Bridge)*
 
 ### 3. WHO — Users, Contributors, Gate-Separated RACI & Access Boundaries
 - **Primary Decision Consumers:** `[Investment Director, IC Members, Strategy Advisor]`
@@ -60,7 +60,7 @@
 ### 5. WHEN — Cadence, Signal Freshness & Phased Transition Gates
 - **Operating Rhythm:** `[Pull-mode on demand / Scheduled monthly or daily / Event-driven push]`
 - **Signal Freshness Limits:** `[Normal cadence vs. acute market stress refresh; expiry threshold triggering STALE flag]`
-- **Escalation Response Windows:** `[e.g., Tier 2 Amber reviewed within 48h; Tier 3 Red Flash Alert within 2h]`
+- **Escalation Response Windows:** `[e.g., EWS Tier 2 Amber reviewed within 48h; EWS Tier 3 Red Flash Alert within 2h]`
 - **Transition Requirements (Phased Rollout Gates):**
   - **Stage A — Retrospective Replay:** `[Number of legally cleared past deals/stress episodes stripped of hindsight files]`
   - **Stage B — Non-Binding Shadow Mode:** `[Duration running parallel to current workflow with zero binding authority]`
@@ -80,7 +80,7 @@
 
 ---
 
-## Pre-Handover Sign-Off Gate *(Complete Before Sharing Tier 3 Technical Specs)*
+## Pre-Handover Sign-Off Gate *(Complete Before Sharing Requirement Level 3 Technical Specs)*
 
 - [ ] **Implementation-Free Check:** Zero software stacks, LLMs, cloud regions, or code schemas prescribed above.
 - [ ] **ENABLER Alignment:** Proposal scheduled for [Ch. 9 Architecture Audit](/chapters/chapter-09/) and [Ch. 10 Data Readiness Check](/chapters/chapter-10/).
