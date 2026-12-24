@@ -101,8 +101,10 @@ Human leaders *should* override AI-IDSS recommendations whenever off-model conte
 - **Rationale & Counterevidence Considered:** [Why chosen over alternatives; off-model facts if overridden]
 - **Open Unknowns Accepted (with VoI Status):** [What remains Unknown, VoI triage verdict, and how it is priced/mitigated]
 - **Pre-Committed Kill / Review Triggers:** [Measurable thresholds & review date]
+- **Post-Vote Operational Handoff:** [If Approved: Freeze IC baseline in Layer 2 for Ch. 5 telemetry | If Passed/Closed: Trigger Legal/Compliance (`A`) NDA Data Purge per Ch. 8 & Ch. 10]
 - **Outcome Resolution & Calibration Check (Logged at +12–24M):** [Realized outcome (0/1), Brier Score, Override Value-Add]
-- **Independent Challenger Sign-off:** [Advisor / Risk Reviewer Name]
+- **Independent Risk / Challenger Sign-Off (`A` Gate 4):** [Independent Risk / Challenger Name]
+- **Legal & Compliance Gate Sign-Off (`A` Gate 1 — Tier 3/4 Deals):** [Legal / Compliance Officer Name or N/A]
 ```
 
 ---

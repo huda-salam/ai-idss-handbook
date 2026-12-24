@@ -131,7 +131,7 @@ Compress the inputs strictly into the 5-section Pocket Card 2 Executive Brief st
 - 2. Three Highest-Signal Facts & Indicators (with exact source & timestamp)
 - 3. Core Tension, Critical Assumption, and Biggest Open Unknown
 - 4. Options & Trade-Offs Table (Option A Recommended | Option B Alternative | Option C Defer/Pass)
-- 5. Recommendation, Binding Safeguard, Pre-Committed Kill Trigger, and the 4-item AI-IDSS Pre-Vote Audit checklist
+- 5. Recommendation, Binding Safeguard, Pre-Committed Kill Trigger, and the 5-item AI-IDSS Pre-Vote Audit checklist
 
 HARD CONSTRAINTS:
 - Total body length MUST stay under 350 words.
@@ -146,3 +146,5 @@ HARD CONSTRAINTS:
 - [Executive Pocket Playbook Overview](/playbook/)
 - [Pocket Card 1: IC & Due Diligence Question Bank](/playbook/ic-question-bank)
 - [Pocket Card 2: 1-Page Executive Brief Template](/playbook/one-page-executive-brief)
+- [Pocket Card 4: Strategic Framing, VoI & Bayesian Calibration](/playbook/framing-voi-bayesian-card)
+- [Pocket Card 5: W5H1 Solution Brief & Vendor Evaluation](/playbook/w5h1-solution-brief-card)

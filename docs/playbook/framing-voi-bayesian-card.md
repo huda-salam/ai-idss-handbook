@@ -58,3 +58,4 @@ Eliminate strictly dominated options and state remaining trade-offs in plain lan
 - [Pocket Card 1: IC & Due Diligence Question Bank](/playbook/ic-question-bank)
 - [Pocket Card 2: 1-Page Executive Brief Template](/playbook/one-page-executive-brief)
 - [Pocket Card 3: Anti-Hallucination Prompting Cheatsheet](/playbook/anti-hallucination-prompt-cheatsheet)
+- [Pocket Card 5: W5H1 Solution Brief & Vendor Evaluation](/playbook/w5h1-solution-brief-card)

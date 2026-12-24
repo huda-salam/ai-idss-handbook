@@ -48,6 +48,7 @@ If a brief exceeds **450 words**, move detailed valuation grids, data-room excer
 - **AI-IDSS Pre-Vote Audit:**
   - [ ] Zero LLM arithmetic (all WACC/CRP/λ/DSCR/IRR computed in Layer 2 deterministic model)
   - [ ] Primary sources & final signed contract versions verified (no draft RAG collision)
+  - [ ] Tier 3/4 confidentiality, external-AI permission & NDA status cleared by Legal/Compliance (`A`, Ch. 8 & 10)
   - [ ] Independent human risk view recorded before reviewing AI output (Ch. 7)
   - [ ] Single named Accountable (`A`) human owner logged in Decision Record (Ch. 11)
 ```
@@ -92,6 +93,7 @@ Approve **Option A (Modified 60% IDR-Hedged Tranche 1)** rather than the sponsor
 - **AI-IDSS Pre-Vote Audit:**
   - [x] Zero LLM arithmetic (stressed DSCR 0.94x / 1.28x verified in Layer 2 deterministic model)
   - [x] Primary sources & final signed contract versions checked (unsigned Surabaya addendum isolated)
+  - [x] Tier 3 confidentiality & external-AI gate cleared by Legal/Compliance (`A`)
   - [x] Independent human risk views logged prior to viewing AI brief (Ch. 7)
   - [x] Single named Accountable (`A`) owner recorded in `DR-DRY-001` (Ch. 11)
 
@@ -102,3 +104,4 @@ Approve **Option A (Modified 60% IDR-Hedged Tranche 1)** rather than the sponsor
 - [Pocket Card 1: IC & Due Diligence Question Bank](/playbook/ic-question-bank)
 - [Pocket Card 3: Anti-Hallucination Prompting Cheatsheet](/playbook/anti-hallucination-prompt-cheatsheet)
 - [Pocket Card 4: Strategic Framing, VoI & Bayesian Calibration](/playbook/framing-voi-bayesian-card)
+- [Pocket Card 5: W5H1 Solution Brief & Vendor Evaluation](/playbook/w5h1-solution-brief-card)

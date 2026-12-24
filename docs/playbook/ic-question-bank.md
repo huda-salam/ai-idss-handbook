@@ -64,3 +64,5 @@ Pick **3 to 5 questions** matching the live decision stage—never read all 15 l
 - [Executive Pocket Playbook Overview](/playbook/)
 - [Pocket Card 2: 1-Page Executive Brief Template](/playbook/one-page-executive-brief)
 - [Pocket Card 3: Anti-Hallucination Prompting Cheatsheet](/playbook/anti-hallucination-prompt-cheatsheet)
+- [Pocket Card 4: Strategic Framing, VoI & Bayesian Calibration](/playbook/framing-voi-bayesian-card)
+- [Pocket Card 5: W5H1 Solution Brief & Vendor Evaluation](/playbook/w5h1-solution-brief-card)
